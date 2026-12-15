@@ -1,0 +1,57 @@
+<definition type="element" hotspot_x="615" height="510" link_type="simple" width="820" version="0.100.0" hotspot_y="255">
+    <uuid uuid="{15af8b24-15e6-4c0b-8919-6348413a060b}"/>
+    <names>
+        <name lang="pt">Painel 500 x400 cpm placa</name>
+    </names>
+    <elementInformations>
+        <elementInformation show="1" name="manufacturer_auxiliary3"></elementInformation>
+        <elementInformation show="1" name="location"></elementInformation>
+        <elementInformation show="1" name="plant"></elementInformation>
+        <elementInformation show="1" name="manufacturer_reference"></elementInformation>
+        <elementInformation show="1" name="label"></elementInformation>
+        <elementInformation show="1" name="description_auxiliary3"></elementInformation>
+        <elementInformation show="1" name="unity_auxiliary4"></elementInformation>
+        <elementInformation show="1" name="manufacturer_auxiliary2"></elementInformation>
+        <elementInformation show="1" name="machine_manufacturer_reference_auxiliary2"></elementInformation>
+        <elementInformation show="1" name="description_auxiliary1"></elementInformation>
+        <elementInformation show="1" name="comment"></elementInformation>
+        <elementInformation show="1" name="description_auxiliary2"></elementInformation>
+        <elementInformation show="1" name="auxiliary3"></elementInformation>
+        <elementInformation show="1" name="designation"></elementInformation>
+        <elementInformation show="1" name="manufacturer_reference_auxiliary4"></elementInformation>
+        <elementInformation show="1" name="quantity"></elementInformation>
+        <elementInformation show="1" name="auxiliary1"></elementInformation>
+        <elementInformation show="1" name="manufacturer_reference_auxiliary3"></elementInformation>
+        <elementInformation show="1" name="manufacturer_reference_auxiliary2"></elementInformation>
+        <elementInformation show="1" name="machine_manufacturer_reference"></elementInformation>
+        <elementInformation show="1" name="unity_auxiliary3"></elementInformation>
+        <elementInformation show="1" name="manufacturer_reference_auxiliary1"></elementInformation>
+        <elementInformation show="1" name="unity"></elementInformation>
+        <elementInformation show="1" name="auxiliary2"></elementInformation>
+        <elementInformation show="1" name="function"></elementInformation>
+        <elementInformation show="1" name="manufacturer"></elementInformation>
+        <elementInformation show="1" name="supplier"></elementInformation>
+        <elementInformation show="1" name="auxiliary4"></elementInformation>
+        <elementInformation show="1" name="manufacturer_auxiliary4"></elementInformation>
+        <elementInformation show="1" name="description"></elementInformation>
+        <elementInformation show="1" name="manufacturer_auxiliary1"></elementInformation>
+        <elementInformation show="1" name="unity_auxiliary1"></elementInformation>
+        <elementInformation show="1" name="unity_auxiliary2"></elementInformation>
+        <elementInformation show="1" name="description_auxiliary4"></elementInformation>
+    </elementInformations>
+    <informations></informations>
+    <description>
+        <rect ry="2" x="-610" rx="2" height="500" y="-250" width="400" antialias="false" style="line-style:normal;line-weight:eleve;filling:HTMLGrayGainsboro;color:black"/>
+        <rect ry="2" x="-200" rx="2" height="500" y="-250" width="400" antialias="false" style="line-style:normal;line-weight:eleve;filling:HTMLGrayGainsboro;color:black"/>
+        <rect ry="0" x="-212" rx="0" height="50" y="-220" width="14" antialias="false" style="line-style:normal;line-weight:normal;filling:black;color:black"/>
+        <rect ry="2" x="-175" rx="2" height="450" y="-225" width="350" antialias="false" style="line-style:normal;line-weight:eleve;filling:HTMLOrangeDarkOrange;color:black"/>
+        <rect ry="0" x="-212" rx="0" height="50" y="165" width="14" antialias="false" style="line-style:normal;line-weight:normal;filling:black;color:black"/>
+        <circle x="-206" diameter="2" y="-170" antialias="false" style="line-style:normal;line-weight:normal;filling:black;color:black"/>
+        <circle x="-590" diameter="30" y="-10" antialias="false" style="line-style:normal;line-weight:eleve;filling:black;color:black"/>
+        <circle x="-206" diameter="2" y="215" antialias="false" style="line-style:normal;line-weight:normal;filling:black;color:black"/>
+        <circle x="-585" diameter="20" y="-6" antialias="false" style="line-style:normal;line-weight:normal;filling:white;color:white"/>
+        <circle x="-206" diameter="2" y="163" antialias="false" style="line-style:normal;line-weight:normal;filling:black;color:black"/>
+        <rect ry="0" x="-585" rx="0" height="5" y="2" width="20" antialias="false" style="line-style:normal;line-weight:normal;filling:black;color:black"/>
+        <circle x="-206" diameter="2" y="-222" antialias="false" style="line-style:normal;line-weight:normal;filling:black;color:black"/>
+    </description>
+</definition>

@@ -1,0 +1,37 @@
+<definition height="50" hotspot_y="25" type="element" link_type="thumbnail" width="50" hotspot_x="25" version="0.100.0">
+    <uuid uuid="{9e90865b-a261-4c14-89bf-6f66e9f612b3}"/>
+    <names>
+        <name lang="nl">Knop Noodstop draai reset</name>
+        <name lang="pl">Łącznik awaryjny odblokowywany przez obracanie</name>
+        <name lang="it">Arresto d'emergenza, sblocco a rotazione</name>
+        <name lang="en">Emergency stop turned unlocked</name>
+        <name lang="de">Not-Aus Taster mit Drehentriegelung</name>
+        <name lang="fr">Arret d'urgence tourné dévérouillé</name>
+        <name lang="cs">Nouzové zastavení odblokované otočením</name>
+        <name lang="ar">توقيف طوارئ - دوران للإطلاق</name>
+    </names>
+    <kindInformations/>
+    <elementInformations/>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <ellipse height="38.8851" y="-19.6119" style="line-style:normal;line-weight:normal;filling:red;color:black" x="-19.9198" width="38.8738" antialias="true"/>
+        <dynamic_text y="-50" z="2" Halignment="AlignLeft" uuid="{6ce2274c-270c-4cac-8c2a-6f36984581c8}" Valignment="AlignTop" text_width="-1" x="-25" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" font="Sans Serif,6,-1,5,50,0,0,0,0,0">
+            <text></text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <dynamic_text y="25" z="2" Halignment="AlignLeft" uuid="{6ce2274c-270c-4cac-8c2a-6f36984581c8}" Valignment="AlignTop" text_width="-1" x="-30" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" font="Sans Serif,6,-1,5,50,0,0,0,0,0">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <arc y="-12.321" height="24.3032" angle="-100" style="line-style:normal;line-weight:normal;filling:none;color:black" x="-12.6309" start="-60" width="24.2961" antialias="true"/>
+        <arc y="-12.321" height="24.3032" angle="-100" style="line-style:normal;line-weight:normal;filling:none;color:black" x="-12.6309" start="60" width="24.2961" antialias="true"/>
+        <arc y="-12.321" height="24.3032" angle="-100" style="line-style:normal;line-weight:normal;filling:none;color:black" x="-12.6309" start="-180" width="24.2961" antialias="true"/>
+        <ellipse height="34.9966" y="-17.6677" style="line-style:normal;line-weight:thin;filling:none;color:black" x="-17.9761" width="34.9864" antialias="true"/>
+        <ellipse height="36.9408" y="-18.6398" style="line-style:normal;line-weight:thin;filling:none;color:black" x="-18.9479" width="36.9301" antialias="true"/>
+        <ellipse height="11.6655" y="-6.00217" style="line-style:dotted;line-weight:thin;filling:HTMLRedDarkRed;color:black" x="-6.31395" width="11.6621" antialias="true"/>
+        <line length1="1.5" x1="1.0895" length2="1.5" end2="triangle" x2="2.54726" end1="none" y1="-12.2269" style="line-style:normal;line-weight:thin;filling:black;color:black" y2="-11.9839" antialias="false"/>
+        <line length1="1.5" x1="-11.331" length2="1.5" end2="triangle" x2="-12.2057" end1="none" y1="5.79716" style="line-style:normal;line-weight:thin;filling:black;color:black" y2="3.07521" antialias="false"/>
+        <line length1="1.5" x1="9.24018" length2="1.5" end2="triangle" x2="8.26834" end1="none" y1="6.91662" style="line-style:normal;line-weight:thin;filling:black;color:black" y2="8.37481" antialias="false"/>
+    </description>
+</definition>

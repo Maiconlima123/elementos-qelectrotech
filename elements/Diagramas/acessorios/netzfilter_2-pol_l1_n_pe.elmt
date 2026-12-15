@@ -1,0 +1,41 @@
+<definition hotspot_x="37" height="110" type="element" width="80" hotspot_y="35" version="0.80" link_type="simple">
+    <uuid uuid="{02636dbf-d903-4e3c-90b0-b7dbfa7dae37}"/>
+    <names>
+        <name lang="de">Netzfilter 2-polig</name>
+    </names>
+    <elementInformations/>
+    <informations></informations>
+    <description>
+        <circle antialias="false" diameter="5" style="line-style:normal;line-weight:normal;filling:none;color:black" x="-2.5" y="22.5"/>
+        <text text="L" x="-24" y="18" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000"/>
+        <line length1="1.5" antialias="false" y2="24.9311" length2="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="3.0698" y1="25" end2="none" x2="17.0336"/>
+        <line length1="1.5" antialias="false" y2="24.9311" length2="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-16.9302" y1="25" end2="none" x2="-2.96639"/>
+        <line length1="1.5" antialias="false" y2="-25.0689" length2="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="3.0698" y1="-25" end2="none" x2="17.0336"/>
+        <circle antialias="false" diameter="5" style="line-style:normal;line-weight:normal;filling:none;color:black" x="-2.5" y="-27.5"/>
+        <text text="_" x="-26" y="67" rotation="0" font="Sans Serif,9,-1,5,50,0,0,0,0,0" color="#000000"/>
+        <text text="N" x="-3" y="18" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000"/>
+        <text text="PE" x="16" y="-13" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000"/>
+        <text text="L" x="-25" y="-13" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000"/>
+        <text text="N" x="-3" y="-13" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000"/>
+        <circle antialias="false" diameter="5" style="line-style:normal;line-weight:normal;filling:none;color:black" x="17.5" y="-27.5"/>
+        <circle antialias="false" diameter="5" style="line-style:normal;line-weight:normal;filling:none;color:black" x="-22.5" y="22.5"/>
+        <circle antialias="false" diameter="5" style="line-style:normal;line-weight:normal;filling:none;color:black" x="17.5" y="22.5"/>
+        <text text="PE" x="16" y="18" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000"/>
+        <circle antialias="false" diameter="5" style="line-style:normal;line-weight:normal;filling:none;color:black" x="-22.5" y="-27.5"/>
+        <polygon y3="25" y5="25" x4="-23" x6="-23" closed="false" antialias="false" x3="-35" y2="-25" y4="25" x5="-23" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-23" y1="-25" y6="25" x2="-35"/>
+        <polygon y3="25" y5="25" x4="23" closed="false" antialias="false" x3="23" y2="25" y4="25" x5="23" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="40" y1="-25" x2="40"/>
+        <line length1="1.5" antialias="false" y2="5" length2="1.5" end1="none" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="3" y1="-5" end2="none" x2="-3"/>
+        <arc height="8" start="90" angle="90" antialias="true" width="10" style="line-style:normal;line-weight:thin;filling:none;color:black" x="-9" y="-3"/>
+        <arc height="6" start="0" angle="90" antialias="true" width="8" style="line-style:normal;line-weight:thin;filling:none;color:black" x="-8" y="-3"/>
+        <arc height="6" start="180" angle="90" antialias="true" width="8" style="line-style:normal;line-weight:thin;filling:none;color:black" x="0" y="-3"/>
+        <arc height="8" start="270" angle="90" antialias="true" width="10" style="line-style:normal;line-weight:thin;filling:none;color:black" x="-1" y="-5"/>
+        <line length1="1.5" antialias="false" y2="-25.0616" length2="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="39.9808" y1="-25.0616" end2="none" x2="22.9023"/>
+        <line length1="1.5" antialias="false" y2="-25.0689" length2="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-16.9302" y1="-25" end2="none" x2="-2.96639"/>
+        <terminal name="" orientation="s" uuid="{ea1ca50c-a553-4112-a5c0-5a7319e68f2a}" x="-20" y="28"/>
+        <terminal name="" orientation="n" uuid="{05a98679-aa48-4f5f-9441-9de7b088d20e}" x="20" y="-28"/>
+        <terminal name="" orientation="n" uuid="{fac89e23-227b-4dc8-abf2-f7f99aae5b54}" x="-20" y="-28"/>
+        <terminal name="" orientation="n" uuid="{f48fe7ad-e45f-4942-bc5b-9cd50197fa12}" x="-0.0925782" y="-28.5653"/>
+        <terminal name="" orientation="s" uuid="{866f5d26-32cb-4cf8-bfa5-2fdfb60e043d}" x="20" y="28"/>
+        <terminal name="" orientation="s" uuid="{2bb4cbb7-a40f-4dd2-b7c5-bee76d81efb0}" x="0" y="28"/>
+    </description>
+</definition>

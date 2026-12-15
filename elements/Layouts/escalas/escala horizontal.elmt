@@ -1,0 +1,46 @@
+<definition hotspot_y="15" height="50" width="410" version="0.90" hotspot_x="195" link_type="thumbnail" type="element">
+    <uuid uuid="{dbd08d23-eb67-4ea6-8c4e-09714cf0b77d}"/>
+    <names>
+        <name lang="pt">escala horizontal</name>
+    </names>
+    <kindInformations/>
+    <elementInformations>
+        <elementInformation show="1" name="machine_manufacturer_reference"></elementInformation>
+        <elementInformation show="1" name="plant"></elementInformation>
+        <elementInformation show="1" name="manufacturer"></elementInformation>
+        <elementInformation show="1" name="manufacturer_reference"></elementInformation>
+        <elementInformation show="1" name="label"></elementInformation>
+        <elementInformation show="1" name="description"></elementInformation>
+        <elementInformation show="1" name="designation"></elementInformation>
+        <elementInformation show="1" name="supplier"></elementInformation>
+        <elementInformation show="1" name="comment"></elementInformation>
+        <elementInformation show="1" name="quantity"></elementInformation>
+        <elementInformation show="1" name="unity"></elementInformation>
+    </elementInformations>
+    <informations></informations>
+    <description>
+        <polygon x4="-80" y22="30" x7="-70" y13="10" y25="30" x16="-40" y28="30" x25="-10" closed="false" y6="30" x20="-30" y5="30" y9="30" x28="0" x1="-90" x19="-30" y27="30" x13="-50" y23="20" x33="10" x6="-70" antialias="false" y1="0" y17="30" y16="20" x30="0" x29="0" x12="-50" y2="30" y33="30" x22="-20" y10="20" y32="-10" y21="30" y20="30" x3="-80" y29="20" y19="10" y3="30" x9="-60" x2="-90" y34="30" y7="10" y30="30" x34="10" x14="-50" y15="30" x18="-30" x15="-40" y11="30" y31="30" y12="30" x26="-10" x23="-20" x32="10" y18="30" y8="30" style="line-style:normal;line-weight:normal;filling:none;color:black" x31="10" x21="-20" y24="30" x8="-70" x27="-10" y26="10" x10="-60" x11="-60" x24="-20" x17="-40" y4="20" x5="-80" y14="30"/>
+        <polygon x4="-180" y22="30" x7="-170" y13="10" y25="30" x16="-140" y28="30" x25="-110" closed="false" y6="30" x20="-130" y5="30" y9="30" x28="-100" x1="-190" x19="-130" y27="30" x13="-150" y23="20" x33="-90" x6="-170" antialias="false" y1="-10" y17="30" y16="20" x30="-100" x29="-100" x12="-150" y2="30" y33="30" x22="-120" y10="20" y32="0" y21="30" y20="30" x3="-180" y29="20" y19="10" y3="30" x9="-160" x2="-190" y34="30" y7="10" y30="30" x34="-90" x14="-150" y15="30" x18="-130" x15="-140" y11="30" y31="30" y12="30" x26="-110" x23="-120" x32="-90" y18="30" y8="30" style="line-style:normal;line-weight:normal;filling:none;color:black" x31="-90" x21="-120" y24="30" x8="-170" x27="-110" y26="10" x10="-160" x11="-160" x24="-120" x17="-140" y4="20" x5="-180" y14="30"/>
+        <dynamic_text keep_visual_rotation="true" Halignment="AlignLeft" text_from="UserText" x="-100" uuid="{9f0cedcd-ea56-42e5-9c44-9caf8d0bc369}" frame="false" Valignment="AlignTop" z="2" text_width="-1" rotation="0" font="Arial Narrow,9,-1,5,75,0,0,0,0,0,Negrito" y="-40">
+            <text>5</text>
+        </dynamic_text>
+        <dynamic_text keep_visual_rotation="true" Halignment="AlignLeft" text_from="UserText" x="-10" uuid="{9f0cedcd-ea56-42e5-9c44-9caf8d0bc369}" frame="false" Valignment="AlignTop" z="2" text_width="-1" rotation="0" font="Arial Narrow,9,-1,5,75,0,0,0,0,0,Negrito" y="-40">
+            <text>10</text>
+        </dynamic_text>
+        <dynamic_text keep_visual_rotation="true" Halignment="AlignLeft" text_from="UserText" x="100" uuid="{9f0cedcd-ea56-42e5-9c44-9caf8d0bc369}" frame="false" Valignment="AlignTop" z="2" text_width="-1" rotation="0" font="Arial Narrow,9,-1,5,75,0,0,0,0,0,Negrito" y="-40">
+            <text>15</text>
+        </dynamic_text>
+        <dynamic_text keep_visual_rotation="true" Halignment="AlignLeft" text_from="UserText" x="-200" uuid="{9f0cedcd-ea56-42e5-9c44-9caf8d0bc369}" frame="false" Valignment="AlignTop" z="2" text_width="-1" rotation="0" font="Arial Narrow,9,-1,5,75,0,0,0,0,0,Negrito" y="-40">
+            <text>0</text>
+        </dynamic_text>
+        <dynamic_text keep_visual_rotation="true" Halignment="AlignLeft" text_from="UserText" x="190" uuid="{9f0cedcd-ea56-42e5-9c44-9caf8d0bc369}" frame="false" Valignment="AlignTop" z="2" text_width="-1" rotation="0" font="Arial Narrow,9,-1,5,75,0,0,0,0,0,Negrito" y="-40">
+            <text>20</text>
+        </dynamic_text>
+        <polygon x4="120" y22="30" x7="130" y13="10" y25="30" x16="160" y28="30" x25="190" closed="false" y6="30" x20="170" y5="30" y9="30" x28="200" x1="110" x19="170" y27="30" x13="150" y23="20" x33="210" x6="130" antialias="false" y1="0" y17="30" y16="20" x30="200" x29="200" x12="150" y2="30" y33="30" x22="180" y10="20" y32="-10" y21="30" y20="30" x3="120" y29="20" y19="10" y3="30" x9="140" x2="110" y34="30" y7="10" y30="30" x34="210" x14="150" y15="30" x18="170" x15="160" y11="30" y31="30" y12="30" x26="190" x23="180" x32="210" y18="30" y8="30" style="line-style:normal;line-weight:normal;filling:none;color:black" x31="210" x21="180" y24="30" x8="130" x27="190" y26="10" x10="140" x11="140" x24="180" x17="160" y4="20" x5="120" y14="30"/>
+        <polygon x4="20" y22="30" x7="30" y13="10" y25="30" x16="60" y28="30" x25="90" closed="false" y6="30" x20="70" y5="30" y9="30" x28="100" x1="10" x19="70" y27="30" x13="50" y23="20" x33="110" x6="30" antialias="false" y1="-10" y17="30" y16="20" x30="100" x29="100" x12="50" y2="30" y33="30" x22="80" y10="20" y32="0" y21="30" y20="30" x3="20" y29="20" y19="10" y3="30" x9="40" x2="10" y34="30" y7="10" y30="30" x34="110" x14="50" y15="30" x18="70" x15="60" y11="30" y31="30" y12="30" x26="90" x23="80" x32="110" y18="30" y8="30" style="line-style:normal;line-weight:normal;filling:none;color:black" x31="110" x21="80" y24="30" x8="30" x27="90" y26="10" x10="40" x11="40" x24="80" x17="60" y4="20" x5="20" y14="30"/>
+        <dynamic_text keep_visual_rotation="false" Halignment="AlignLeft" text_from="ElementInfo" x="-180" uuid="{380a7c50-46c8-44e6-a8e3-d69953a211f0}" frame="false" Valignment="AlignTop" z="10" text_width="0" rotation="0" font="Sans Serif,9,-1,5,50,0,0,0,0,0" y="-38.5">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

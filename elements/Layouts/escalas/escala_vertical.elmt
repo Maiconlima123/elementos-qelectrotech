@@ -1,0 +1,44 @@
+<definition hotspot_y="205" height="410" width="50" version="0.90" hotspot_x="15" link_type="thumbnail" type="element">
+    <uuid uuid="{f18b6758-1126-4e50-bac5-1486e0e6a603}"/>
+    <names>
+        <name lang="pt">Nome do novo elemento</name>
+    </names>
+    <kindInformations/>
+    <elementInformations>
+        <elementInformation show="1" name="machine_manufacturer_reference"></elementInformation>
+        <elementInformation show="1" name="plant"></elementInformation>
+        <elementInformation show="1" name="manufacturer"></elementInformation>
+        <elementInformation show="1" name="manufacturer_reference"></elementInformation>
+        <elementInformation show="1" name="label"></elementInformation>
+        <elementInformation show="1" name="description"></elementInformation>
+        <elementInformation show="1" name="designation"></elementInformation>
+        <elementInformation show="1" name="supplier"></elementInformation>
+        <elementInformation show="1" name="comment"></elementInformation>
+        <elementInformation show="1" name="quantity"></elementInformation>
+        <elementInformation show="1" name="unity"></elementInformation>
+    </elementInformations>
+    <informations></informations>
+    <description>
+        <polygon x4="20" y22="70" x37="30" x7="10" y13="40" y36="110" y61="200" y25="80" x35="20" y59="190" x16="20" y28="90" x25="30" y58="190" closed="false" y52="170" y54="170" y57="180" y6="20" x20="30" x40="30" y46="150" y51="160" y5="10" y9="30" y62="200" x28="30" x36="30" x1="-10" x54="30" x19="10" y27="80" x13="10" y23="70" x33="30" y50="160" y55="180" x39="30" x45="30" y56="180" y40="130" x6="30" y43="140" antialias="false" y1="0" y47="150" y17="50" x38="10" y16="50" x30="30" x29="20" x48="30" x59="20" y48="150" x12="30" y2="0" x57="30" y33="100" x22="20" y10="30" x60="30" y32="100" y21="70" y35="110" x55="30" y20="60" x3="30" x61="30" y29="90" y19="60" y41="130" y3="10" x9="30" y49="160" x51="30" x2="30" y34="110" x41="20" y7="20" x46="30" y30="90" x34="30" y39="120" x53="20" x14="30" y15="50" x58="30" x18="30" x15="30" y11="30" y37="120" y31="100" y12="40" x26="10" x23="30" y45="140" x32="0" y18="60" y8="20" style="line-style:normal;line-weight:hight;filling:none;color:black" x31="30" x49="30" x42="30" y44="140" y60="190" x56="10" x21="30" x44="10" x50="10" y42="130" y24="80" x43="30" y53="170" x8="30" x27="30" y26="80" x10="20" x11="30" y38="120" x52="30" x24="30" x17="30" y4="10" x5="30" x62="-10" y14="40" x47="20"/>
+        <polygon x4="20" y22="-130" x37="30" x7="10" y13="-160" y36="-90" y61="0" y25="-120" x35="20" y59="-10" x16="20" y28="-110" x25="30" y58="-10" closed="false" y52="-30" y54="-30" y57="-20" y6="-180" x20="30" x40="30" y46="-50" y51="-40" y5="-190" y9="-170" y62="0" x28="30" x36="30" x1="-10" x54="30" x19="10" y27="-120" x13="10" y23="-130" x33="30" y50="-40" y55="-20" x39="30" x45="30" y56="-20" y40="-70" x6="30" y43="-60" antialias="false" y1="-200" y47="-50" y17="-150" x38="10" y16="-150" x30="30" x29="20" x48="30" x59="20" y48="-50" x12="30" y2="-200" x57="30" y33="-100" x22="20" y10="-170" x60="30" y32="-100" y21="-130" y35="-90" x55="30" y20="-140" x3="30" x61="30" y29="-110" y19="-140" y41="-70" y3="-190" x9="30" y49="-40" x51="30" x2="30" y34="-90" x41="20" y7="-180" x46="30" y30="-110" x34="30" y39="-80" x53="20" x14="30" y15="-150" x58="30" x18="30" x15="30" y11="-170" y37="-80" y31="-100" y12="-160" x26="10" x23="30" y45="-60" x32="0" y18="-140" y8="-180" style="line-style:normal;line-weight:hight;filling:none;color:black" x31="30" x49="30" x42="30" y44="-60" y60="-10" x56="10" x21="30" x44="10" x50="10" y42="-70" y24="-120" x43="30" y53="-30" x8="30" x27="30" y26="-120" x10="20" x11="30" y38="-80" x52="30" x24="30" x17="30" y4="-190" x5="30" x62="-10" y14="-160" x47="20"/>
+        <dynamic_text keep_visual_rotation="true" Halignment="AlignLeft" text_from="UserText" x="-50" uuid="{2c296b8f-c1e1-47d6-9562-8b5f9d12173d}" frame="false" Valignment="AlignTop" z="2" text_width="-1" rotation="0" font="Arial Narrow,9,-1,5,75,0,0,0,0,0,Negrito" y="180">
+            <text>20</text>
+        </dynamic_text>
+        <dynamic_text keep_visual_rotation="true" Halignment="AlignLeft" text_from="UserText" x="-40" uuid="{2c296b8f-c1e1-47d6-9562-8b5f9d12173d}" frame="false" Valignment="AlignTop" z="2" text_width="-1" rotation="0" font="Arial Narrow,9,-1,5,75,0,0,0,0,0,Negrito" y="80">
+            <text>15</text>
+        </dynamic_text>
+        <dynamic_text keep_visual_rotation="true" Halignment="AlignLeft" text_from="UserText" x="-40" uuid="{2c296b8f-c1e1-47d6-9562-8b5f9d12173d}" frame="false" Valignment="AlignTop" z="2" text_width="-1" rotation="0" font="Arial Narrow,9,-1,5,75,0,0,0,0,0,Negrito" y="-120">
+            <text>5</text>
+        </dynamic_text>
+        <dynamic_text keep_visual_rotation="true" Halignment="AlignLeft" text_from="UserText" x="-50" uuid="{2c296b8f-c1e1-47d6-9562-8b5f9d12173d}" frame="false" Valignment="AlignTop" z="2" text_width="-1" rotation="0" font="Arial Narrow,9,-1,5,75,0,0,0,0,0,Negrito" y="-20">
+            <text>10</text>
+        </dynamic_text>
+        <dynamic_text keep_visual_rotation="true" Halignment="AlignLeft" text_from="UserText" x="-40" uuid="{2c296b8f-c1e1-47d6-9562-8b5f9d12173d}" frame="false" Valignment="AlignTop" z="2" text_width="-1" rotation="0" font="Arial Narrow,9,-1,5,75,0,0,0,0,0,Negrito" y="-220">
+            <text>0</text>
+        </dynamic_text>
+        <dynamic_text keep_visual_rotation="false" Halignment="AlignLeft" text_from="ElementInfo" x="-40" uuid="{a376a21b-292f-464b-b410-98663d3336e5}" frame="false" Valignment="AlignTop" z="8" text_width="0" rotation="0" font="Sans Serif,9,-1,5,50,0,0,0,0,0" y="-191.5">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+    </description>
+</definition>

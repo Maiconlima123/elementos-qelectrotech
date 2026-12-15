@@ -1,0 +1,43 @@
+<definition width="50" version="0.100.0" hotspot_x="24" hotspot_y="35" link_type="thumbnail" height="70" type="element">
+    <uuid uuid="{cf857c5b-703f-44a8-90f8-68c3352806c1}"/>
+    <names>
+        <name lang="PT">Contactor 3RT 10 -12A</name>
+    </names>
+    <elementInformations/>
+    <informations/>
+    <description>
+        <dynamic_text text_from="ElementInfo" Halignment="AlignLeft" frame="false" text_width="-1" font="Sans Serif,9,-1,5,50,0,0,0,0,0" Valignment="AlignTop" uuid="{3ae6def4-872b-4323-bed0-bd8b80a4dde2}" rotation="0" keep_visual_rotation="false" y="-28" x="26" z="1">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <rect rx="0" width="45" ry="0" y="-30" style="line-style:normal;line-weight:normal;filling:gray;color:black" antialias="false" x="-22" height="60"/>
+        <ellipse width="6.68" y="20.81" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" height="6.85" x="2.27"/>
+        <ellipse width="6.68" y="20.81" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" height="6.85" x="-19.91"/>
+        <line length1="1.5" x1="-19.43" x2="-13.7" length2="1.5" end1="none" y1="24.24" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="24.24"/>
+        <line length1="1.5" x1="2.75" x2="8.48" length2="1.5" end1="none" y1="24.24" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="24.24"/>
+        <rect rx="0" width="41" ry="0" y="-17" style="line-style:normal;line-weight:normal;filling:HTMLGraySilver;color:black" antialias="false" x="-20" height="34"/>
+        <line length1="1.5" x1="-16.57" x2="-16.57" length2="1.5" end1="none" y1="22.28" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="26.19"/>
+        <line length1="1.5" x1="5.61" x2="5.61" length2="1.5" end1="none" y1="22.28" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="26.19"/>
+        <ellipse width="6.68" y="20.81" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" height="6.85" x="-8.91"/>
+        <line length1="1.5" x1="-8.43" x2="-2.7" length2="1.5" end1="none" y1="24.24" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="24.24"/>
+        <line length1="1.5" x1="-5.57" x2="-5.57" length2="1.5" end1="none" y1="22.28" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="26.19"/>
+        <ellipse width="6.68" y="20.81" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" height="6.85" x="13.09"/>
+        <line length1="1.5" x1="13.57" x2="19.3" length2="1.5" end1="none" y1="24.24" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="24.24"/>
+        <line length1="1.5" x1="16.43" x2="16.43" length2="1.5" end1="none" y1="22.28" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="26.19"/>
+        <ellipse width="6.68" y="-27.19" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" height="6.85" x="2.27"/>
+        <ellipse width="6.68" y="-27.19" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" height="6.85" x="-19.91"/>
+        <line length1="1.5" x1="-19.43" x2="-13.7" length2="1.5" end1="none" y1="-23.76" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="-23.76"/>
+        <line length1="1.5" x1="2.75" x2="8.48" length2="1.5" end1="none" y1="-23.76" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="-23.76"/>
+        <line length1="1.5" x1="-16.57" x2="-16.57" length2="1.5" end1="none" y1="-25.72" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="-21.81"/>
+        <line length1="1.5" x1="5.61" x2="5.61" length2="1.5" end1="none" y1="-25.72" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="-21.81"/>
+        <ellipse width="6.68" y="-27.19" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" height="6.85" x="-8.91"/>
+        <line length1="1.5" x1="-8.43" x2="-2.7" length2="1.5" end1="none" y1="-23.76" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="-23.76"/>
+        <line length1="1.5" x1="-5.57" x2="-5.57" length2="1.5" end1="none" y1="-25.72" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="-21.81"/>
+        <ellipse width="6.68" y="-27.19" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" height="6.85" x="13.09"/>
+        <line length1="1.5" x1="13.57" x2="19.3" length2="1.5" end1="none" y1="-23.76" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="-23.76"/>
+        <line length1="1.5" x1="16.43" x2="16.43" length2="1.5" end1="none" y1="-25.72" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="-21.81"/>
+        <rect rx="0" width="2" ry="0" y="-8" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" x="-12" height="14"/>
+        <rect rx="0" width="10" ry="0" y="-8" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" x="-4" height="15"/>
+        <rect rx="0" width="3" ry="0" y="-8" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" x="10" height="18"/>
+    </description>
+</definition>

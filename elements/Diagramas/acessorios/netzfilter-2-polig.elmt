@@ -1,0 +1,55 @@
+<definition type="element" width="80" link_type="simple" height="70" version="0.80" hotspot_x="37" hotspot_y="35">
+    <uuid uuid="{8ef5361f-4f10-4a75-9f25-3746cbb43ab5}"/>
+    <names>
+        <name lang="de">Netzfilter 2-polig</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="manufacturer_reference" show="1"></elementInformation>
+        <elementInformation name="quantity" show="1"></elementInformation>
+        <elementInformation name="description" show="1">Netzfilter 230V L1/N</elementInformation>
+        <elementInformation name="unity" show="1"></elementInformation>
+        <elementInformation name="label" show="1"></elementInformation>
+        <elementInformation name="designation" show="1"></elementInformation>
+        <elementInformation name="plant" show="1"></elementInformation>
+        <elementInformation name="comment" show="1"></elementInformation>
+        <elementInformation name="manufacturer" show="1"></elementInformation>
+        <elementInformation name="machine_manufacturer_reference" show="1"></elementInformation>
+        <elementInformation name="supplier" show="1"></elementInformation>
+    </elementInformations>
+    <informations></informations>
+    <description>
+        <circle diameter="5" y="22.5" x="-2.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <text y="18" text="PE" x="-24" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000"/>
+        <line length2="1.5" end2="none" x1="3.0698" y1="25" length1="1.5" x2="17.0336" antialias="false" y2="24.9311" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none"/>
+        <line length2="1.5" end2="none" x1="-16.9302" y1="25" length1="1.5" x2="-2.96639" antialias="false" y2="24.9311" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none"/>
+        <line length2="1.5" end2="none" x1="3.0698" y1="-25" length1="1.5" x2="17.0336" antialias="false" y2="-25.0689" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none"/>
+        <circle diameter="5" y="-27.5" x="-2.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <text y="18" text="N" x="-3" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000"/>
+        <text y="-13" text="L1" x="16" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000"/>
+        <text y="-13" text="PE" x="-25" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000"/>
+        <text y="-13" text="N" x="-3" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000"/>
+        <circle diameter="5" y="-27.5" x="17.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <circle diameter="5" y="22.5" x="-22.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <circle diameter="5" y="22.5" x="17.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <text y="18" text="L1.1" x="13" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000"/>
+        <circle diameter="5" y="-27.5" x="-22.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <polygon x3="-35" x1="-23" y1="-25" y3="25" y5="25" x2="-35" x5="-23" antialias="false" x6="-23" y2="-25" y4="25" style="line-style:normal;line-weight:normal;filling:none;color:black" closed="false" y6="25" x4="-23"/>
+        <polygon x3="23" x1="40" y1="-25" y3="25" y5="25" x2="40" x5="23" antialias="false" y2="25" y4="25" style="line-style:normal;line-weight:normal;filling:none;color:black" closed="false" x4="23"/>
+        <line length2="1.5" end2="none" x1="3" y1="-5" length1="1.5" x2="-3" antialias="false" y2="5" style="line-style:normal;line-weight:thin;filling:none;color:black" end1="none"/>
+        <arc width="10" y="-3" height="8" angle="90" x="-9" antialias="true" style="line-style:normal;line-weight:thin;filling:none;color:black" start="90"/>
+        <arc width="8" y="-3" height="6" angle="90" x="-8" antialias="true" style="line-style:normal;line-weight:thin;filling:none;color:black" start="0"/>
+        <arc width="8" y="-3" height="6" angle="90" x="0" antialias="true" style="line-style:normal;line-weight:thin;filling:none;color:black" start="180"/>
+        <arc width="10" y="-5" height="8" angle="90" x="-1" antialias="true" style="line-style:normal;line-weight:thin;filling:none;color:black" start="270"/>
+        <line length2="1.5" end2="none" x1="39.9808" y1="-25.0616" length1="1.5" x2="22.9023" antialias="false" y2="-25.0616" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none"/>
+        <line length2="1.5" end2="none" x1="-16.9302" y1="-25" length1="1.5" x2="-2.96639" antialias="false" y2="-25.0689" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none"/>
+        <dynamic_text text_width="-1" y="-5" Halignment="AlignLeft" Valignment="AlignTop" x="-55" rotation="0" frame="false" text_from="UserText" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" uuid="{67f42a57-ea13-4631-8010-2a8d5ea706e3}" z="26">
+            <text>_</text>
+        </dynamic_text>
+        <terminal y="28" orientation="s" name="" x="-20" uuid="{ea1ca50c-a553-4112-a5c0-5a7319e68f2a}"/>
+        <terminal y="-28" orientation="n" name="" x="20" uuid="{05a98679-aa48-4f5f-9441-9de7b088d20e}"/>
+        <terminal y="-28" orientation="n" name="" x="-20" uuid="{fac89e23-227b-4dc8-abf2-f7f99aae5b54}"/>
+        <terminal y="-28.5653" orientation="n" name="" x="-0.0925782" uuid="{f48fe7ad-e45f-4942-bc5b-9cd50197fa12}"/>
+        <terminal y="28" orientation="s" name="" x="20" uuid="{866f5d26-32cb-4cf8-bfa5-2fdfb60e043d}"/>
+        <terminal y="28" orientation="s" name="" x="0" uuid="{2bb4cbb7-a40f-4dd2-b7c5-bee76d81efb0}"/>
+    </description>
+</definition>

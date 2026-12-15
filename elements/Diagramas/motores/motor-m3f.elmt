@@ -1,0 +1,44 @@
+<definition hotspot_x="46" hotspot_y="106" type="element" height="110" link_type="simple" width="90" version="0.100.0">
+    <uuid uuid="{bf431ad2-452f-4528-bc3a-b5f2ff85e125}"/>
+    <names>
+        <name lang="en">Induction motor, three-phase 6 terminals</name>
+        <name lang="hu">Aszinkron motor, három fázisú 6 kivezetéssel</name>
+    </names>
+    <elementInformations/>
+    <description>
+        <text x="0" y="-85" text="U1" color="#000000" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0"/>
+        <dynamic_text z="1" text_width="-1" frame="false" x="35" y="-100" font="Sans Serif,9,-1,5,50,0,0,0,0,0" uuid="{2ba5e8ae-bad2-814a-9748-c21a7e75a01c}" Halignment="AlignLeft" rotation="0" Valignment="AlignTop" keep_visual_rotation="false" text_from="ElementInfo">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line x1="-40" end2="none" y2="-80" length2="1.5" end1="none" antialias="false" y1="-70" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-40"/>
+        <text x="-36" y="-74" text="PE" color="#000000" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0"/>
+        <text x="21" y="-85" text="W1" color="#000000" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0"/>
+        <text x="-7" y="-53" text="M" color="#000000" font="Sans Serif,14,-1,5,50,0,0,0,0,0" rotation="0"/>
+        <text x="-9" y="-40" text="3" color="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0"/>
+        <arc angle="176" x="-1" y="-46.5" antialias="true" start="4" height="5" style="line-style:normal;line-weight:normal;filling:none;color:black" width="6"/>
+        <arc angle="180" x="5" y="-46.5" antialias="true" start="180" height="5" style="line-style:normal;line-weight:normal;filling:none;color:black" width="6"/>
+        <circle x="-40" y="-80" diameter="80" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <line x1="0" end2="none" y2="-80" length2="1.5" end1="none" antialias="false" y1="-100" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="0"/>
+        <line x1="-20" end2="none" y2="-75" length2="1.5" end1="none" antialias="false" y1="-100" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-20"/>
+        <line x1="20" end2="none" y2="-75" length2="1.5" end1="none" antialias="false" y1="-100" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="20"/>
+        <dynamic_text z="15" text_width="-1" frame="false" x="-115" y="-90" font="MS Shell Dlg 2,9,-1,5,50,0,0,0,0,0,Normál" uuid="{a967a1c7-74c7-091f-fe84-d2b550bd9d98}" Halignment="AlignLeft" rotation="0" Valignment="AlignTop" keep_visual_rotation="false" text_from="ElementInfo">
+            <text></text>
+        </dynamic_text>
+        <dynamic_text z="19" text_width="-1" frame="false" x="-121" y="-71" font="MS Shell Dlg 2,9,-1,5,50,0,0,0,0,0,Normál" uuid="{87caa2c4-487c-93a2-54e5-049b8acf36c2}" Halignment="AlignLeft" rotation="0" Valignment="AlignTop" keep_visual_rotation="false" text_from="UserText">
+            <text>P= kW</text>
+        </dynamic_text>
+        <dynamic_text z="20" text_width="-1" frame="false" x="-121" y="-41" font="MS Shell Dlg 2,9,-1,5,50,0,0,0,0,0,Normál" uuid="{6328a5b4-dba3-c058-d348-5b70882c1135}" Halignment="AlignLeft" rotation="0" Valignment="AlignTop" keep_visual_rotation="false" text_from="UserText">
+            <text>I= A</text>
+        </dynamic_text>
+        <dynamic_text z="20" text_width="-1" frame="false" x="-121" y="-56" font="MS Shell Dlg 2,9,-1,5,50,0,0,0,0,0,Normál" uuid="{e3623342-2f1d-f34d-899e-4c083969c259}" Halignment="AlignLeft" rotation="0" Valignment="AlignTop" keep_visual_rotation="false" text_from="UserText">
+            <text>n= 1/min</text>
+        </dynamic_text>
+        <line x1="-32" end2="none" y2="-70" length2="1.5" end1="none" antialias="false" y1="-64" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-40"/>
+        <text x="-20" y="-85" text="U1" color="#000000" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0"/>
+        <terminal name="" x="0" y="-100" uuid="{4a040cbc-c053-4f90-9651-d0e1b92f4e94}" orientation="n" type="Generic"/>
+        <terminal name="" x="20" y="-100" uuid="{f6963c12-f5ce-4853-9086-5d47128edf29}" orientation="n" type="Generic"/>
+        <terminal name="" x="-40" y="-80" uuid="{a6fc691b-2902-4fba-ab53-fab1d26a1cb2}" orientation="n" type="Generic"/>
+        <terminal name="" x="-20" y="-100" uuid="{8dc79ac8-54fe-49f8-b27f-923d54f26ec1}" orientation="n" type="Generic"/>
+    </description>
+</definition>

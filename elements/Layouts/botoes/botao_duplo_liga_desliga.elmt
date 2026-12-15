@@ -1,0 +1,24 @@
+<definition type="element" height="60" version="0.100.0" link_type="thumbnail" width="40" hotspot_y="29" hotspot_x="20">
+    <uuid uuid="{cd1351c7-89c6-46e9-8921-b97e92a02444}"/>
+    <names>
+        <name lang="en">Botão duplo</name>
+        <name lang="pt">Botão duplo</name>
+    </names>
+    <elementInformations/>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <rect x="-15" style="line-style:normal;line-weight:normal;filling:gray;color:black" antialias="false" height="55" rx="15" y="-27.5" width="30" ry="12"/>
+        <rect x="-13" style="line-style:normal;line-weight:normal;filling:red;color:black" antialias="false" height="28" rx="15" y="-3" width="26" ry="12"/>
+        <rect x="-13" style="line-style:normal;line-weight:normal;filling:green;color:black" antialias="false" height="31" rx="15" y="-25" width="26" ry="12"/>
+        <dynamic_text x="-20" uuid="{993de23c-8795-4a35-9397-21552421c6dc}" frame="false" font="Sans Serif,6,-1,5,50,0,0,0,0,0" Valignment="AlignTop" y="16" rotation="0" text_width="-1" Halignment="AlignLeft" z="4" keep_visual_rotation="false" text_from="ElementInfo">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text x="-18" uuid="{993de23c-8795-4a35-9397-21552421c6dc}" frame="false" font="Sans Serif,6,-1,5,50,0,0,0,0,0" Valignment="AlignTop" y="-36" rotation="0" text_width="-1" Halignment="AlignLeft" z="5" keep_visual_rotation="false" text_from="ElementInfo">
+            <text></text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <rect x="-13" style="line-style:normal;line-weight:normal;filling:HTMLYellowYellow;color:black" antialias="false" height="12" rx="0" y="-5" width="26" ry="0"/>
+    </description>
+</definition>

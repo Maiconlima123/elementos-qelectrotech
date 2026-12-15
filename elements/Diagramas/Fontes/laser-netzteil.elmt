@@ -1,0 +1,53 @@
+<definition type="element" hotspot_y="75" hotspot_x="49" link_type="simple" height="150" version="0.80" width="100">
+    <uuid uuid="{8d35b34b-d275-4ca5-b67b-f784d40d1a8c}"/>
+    <names>
+        <name lang="fr">Alimentation Laser</name>
+        <name lang="de">Lasernetzteil</name>
+        <name lang="en">Laser Power Supply</name>
+    </names>
+    <elementInformations/>
+    <informations></informations>
+    <description>
+        <rect x="-40" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y="-70" height="140" ry="0" rx="0" width="80"/>
+        <dynamic_text x="20" Valignment="AlignTop" rotation="0" text_from="UserText" y="-70" z="2" Halignment="AlignLeft" text_width="-1" uuid="{3ad2c7e1-c0c6-4862-9269-b793ed475a32}" font="MS Shell Dlg 2,5,-1,5,50,0,0,0,0,0,Standard" frame="false">
+            <text>TL</text>
+        </dynamic_text>
+        <dynamic_text x="20" Valignment="AlignTop" rotation="0" text_from="UserText" y="-50" z="3" Halignment="AlignLeft" text_width="-1" uuid="{d2d1e8e9-b59c-4f82-9244-c50c7c9cfe24}" font="MS Shell Dlg 2,5,-1,5,50,0,0,0,0,0,Standard" frame="false">
+            <text>WP</text>
+        </dynamic_text>
+        <dynamic_text x="20" Valignment="AlignTop" rotation="0" text_from="UserText" y="-30" z="4" Halignment="AlignLeft" text_width="-1" uuid="{66b7be29-1084-49c7-bfe9-ee6cfb2a0a82}" font="MS Shell Dlg 2,5,-1,5,50,0,0,0,0,0,Standard" frame="false">
+            <text>G</text>
+        </dynamic_text>
+        <dynamic_text x="20" Valignment="AlignTop" rotation="0" text_from="UserText" y="-10" z="5" Halignment="AlignLeft" text_width="-1" uuid="{f4043171-4e8f-471a-860b-3a7a1c512a6d}" font="MS Shell Dlg 2,5,-1,5,50,0,0,0,0,0,Standard" frame="false">
+            <text>IN</text>
+        </dynamic_text>
+        <dynamic_text x="20" Valignment="AlignTop" rotation="0" text_from="UserText" y="10" z="6" Halignment="AlignLeft" text_width="-1" uuid="{833cdaac-87a8-4681-9818-6cd4d4b6e460}" font="MS Shell Dlg 2,5,-1,5,50,0,0,0,0,0,Standard" frame="false">
+            <text>L</text>
+        </dynamic_text>
+        <dynamic_text x="20" Valignment="AlignTop" rotation="0" text_from="UserText" y="30" z="7" Halignment="AlignLeft" text_width="-1" uuid="{edf69f7d-d391-4de0-bf1d-a38df70e3df6}" font="MS Shell Dlg 2,5,-1,5,50,0,0,0,0,0,Standard" frame="false">
+            <text>N</text>
+        </dynamic_text>
+        <dynamic_text x="20" Valignment="AlignTop" rotation="0" text_from="UserText" y="50" z="8" Halignment="AlignLeft" text_width="-1" uuid="{dce26e04-4172-4312-93b4-151a07f49d41}" font="MS Shell Dlg 2,5,-1,5,50,0,0,0,0,0,Standard" frame="false">
+            <text>PE</text>
+        </dynamic_text>
+        <dynamic_text x="-40" Valignment="AlignTop" rotation="0" text_from="UserText" y="-70" z="9" Halignment="AlignLeft" text_width="-1" uuid="{364bfca4-3f4e-4fb5-98bf-d40ef7fb955b}" font="MS Shell Dlg 2,5,-1,5,50,0,0,0,0,0,Standard" frame="false">
+            <text>Anode</text>
+        </dynamic_text>
+        <dynamic_text x="-40" Valignment="AlignTop" rotation="0" text_from="UserText" y="50" z="10" Halignment="AlignLeft" text_width="-1" uuid="{ec157832-8513-4178-bc4f-3a2e200c8d31}" font="MS Shell Dlg 2,5,-1,5,50,0,0,0,0,0,Standard" frame="false">
+            <text>Kathode</text>
+        </dynamic_text>
+        <dynamic_text x="-70" Valignment="AlignTop" rotation="0" text_from="ElementInfo" y="-10" z="11" Halignment="AlignLeft" text_width="-1" uuid="{334dd840-71ee-40d9-ba1a-6a7eb3a5d8fa}" font="MS Shell Dlg 2,9,-1,5,50,0,0,0,0,0,Standard" frame="false">
+            <text></text>
+            <info_name>formula</info_name>
+        </dynamic_text>
+        <terminal x="45" y="20" name="" orientation="e" uuid="{05c5a813-c830-4c67-ab85-78f90876a2e6}"/>
+        <terminal x="45" y="-20" name="" orientation="e" uuid="{302eec6e-f3a8-4a7a-a8b4-4ce3263a8f17}"/>
+        <terminal x="45" y="-40" name="" orientation="e" uuid="{88ee7dcf-d8af-43e0-9cd7-e703d7ae016a}"/>
+        <terminal x="45" y="60" name="" orientation="e" uuid="{34a0b208-83b1-4b0c-8ef7-2c1fb9470808}"/>
+        <terminal x="45" y="0" name="" orientation="e" uuid="{bc52a438-0c02-452c-8696-d4638e91e5b4}"/>
+        <terminal x="45" y="40" name="" orientation="e" uuid="{54445ecd-de97-4983-877c-937125b9dabd}"/>
+        <terminal x="45" y="-60" name="" orientation="e" uuid="{3d3c9933-c5a1-425d-a2a1-5245e73bb6df}"/>
+        <terminal x="-45" y="60" name="" orientation="w" uuid="{2b14d000-75e8-431a-b337-238ff9d6135e}"/>
+        <terminal x="-45" y="-60" name="" orientation="w" uuid="{f82b20a5-bd16-425e-a2b5-6fe01760fa51}"/>
+    </description>
+</definition>

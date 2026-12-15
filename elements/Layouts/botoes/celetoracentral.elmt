@@ -1,0 +1,32 @@
+<definition height="30" hotspot_y="16" type="element" link_type="thumbnail" width="40" hotspot_x="20" version="0.100.0">
+    <uuid uuid="{18d83188-2717-4da7-8ad6-29f3cbc6b22c}"/>
+    <names>
+        <name lang="nl">Knop draai stand 0</name>
+        <name lang="pl">Łącznik obrotowy w pozycji środkowej</name>
+        <name lang="it">Pulsante rotativo - centro</name>
+        <name lang="en">Turning button centered</name>
+        <name lang="de">Knebelschalter Mittelstellung</name>
+        <name lang="fr">Bouton tournant centré</name>
+        <name lang="cs">Otočný ovladač ve středové pozici</name>
+        <name lang="ar">زرّ دوّار مُتمركز</name>
+        <name lang="el">Περιστροφικός διακόπτης, κέντρο</name>
+    </names>
+    <kindInformations/>
+    <elementInformations/>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <ellipse height="25.9221" y="-13.9871" style="line-style:normal;line-weight:normal;filling:black;color:black" x="-13.8346" width="26.8346" antialias="true"/>
+        <dynamic_text y="15" z="2" Halignment="AlignLeft" uuid="{06719fd1-6d8a-41c3-aac9-f61ee9bafc3d}" Valignment="AlignTop" text_width="-1" x="-15" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" font="Sans Serif,6,-1,5,50,0,0,0,0,0">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <ellipse height="23.5655" y="-12.8088" style="line-style:normal;line-weight:thin;filling:gray;color:black" x="-12.6149" width="24.3951" antialias="true"/>
+        <rect y="-11.0414" height="21.209" rx="0" style="line-style:normal;line-weight:normal;filling:white;color:black" x="-2.85683" width="4.87903" ry="0" antialias="false"/>
+        <rect y="-12.2197" height="5.89139" rx="0" style="line-style:normal;line-weight:normal;filling:white;color:black" x="-2.85683" width="4.87903" ry="0" antialias="false"/>
+        <dynamic_text y="-35" z="6" Halignment="AlignLeft" uuid="{10d102f8-c208-402b-a5bd-6844ff3ec9f1}" Valignment="AlignTop" text_width="-1" x="-15" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" font="Sans Serif,6,-1,5,0,0,0,0,0,0,normal">
+            <text></text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+    </description>
+</definition>

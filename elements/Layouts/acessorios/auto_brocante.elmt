@@ -1,0 +1,26 @@
+<definition width="20" hotspot_x="10" type="element" height="20" version="0.100.0" link_type="thumbnail" hotspot_y="9">
+    <uuid uuid="{39803cb8-a765-41e7-8802-7bea27ef2d10}"/>
+    <names>
+        <name lang="pt">Parafuso autobrocate</name>
+    </names>
+    <kindInformations/>
+    <elementInformations>
+        <elementInformation show="1" name="manufacturer_reference"></elementInformation>
+        <elementInformation show="1" name="label"></elementInformation>
+        <elementInformation show="1" name="quantity"></elementInformation>
+        <elementInformation show="1" name="unity"></elementInformation>
+        <elementInformation show="1" name="machine_manufacturer_reference"></elementInformation>
+        <elementInformation show="1" name="manufacturer"></elementInformation>
+        <elementInformation show="1" name="plant"></elementInformation>
+        <elementInformation show="1" name="designation"></elementInformation>
+        <elementInformation show="1" name="supplier"></elementInformation>
+        <elementInformation show="1" name="comment"></elementInformation>
+        <elementInformation show="1" name="description"></elementInformation>
+    </elementInformations>
+    <informations></informations>
+    <description>
+        <ellipse width="14.0893" height="12.9676" style="line-style:normal;line-weight:normal;filling:HTMLGrayDarkSlateGray;color:black" y="-6.04387" antialias="false" x="-7.00371"/>
+        <ellipse width="11.7411" height="10.8063" style="line-style:normal;line-weight:normal;filling:gray;color:black" y="-4.96323" antialias="false" x="-5.82961"/>
+        <polygon x2="1.21507" y8="-0.640706" x4="1.21507" y6="1.52054" y5="4.76244" x5="0.0409529" x6="-1.13316" y1="-3.88261" x8="-1.13316" y2="-0.640706" y7="0.439932" style="line-style:normal;line-weight:normal;filling:black;color:HTMLGrayDarkSlateGray" y3="0.439932" x1="0.0409529" y4="1.52054" x3="4.73739" x7="-4.6555" antialias="false"/>
+    </description>
+</definition>

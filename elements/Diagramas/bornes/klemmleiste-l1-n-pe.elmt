@@ -1,0 +1,46 @@
+<definition type="element" height="30" hotspot_y="14" width="50" link_type="terminal" hotspot_x="4" version="0.80">
+    <uuid uuid="{51d06c61-8de4-4c9d-a305-0a1dbc0b8400}"/>
+    <names>
+        <name lang="de">Klemmleiste L1/N/PE</name>
+    </names>
+    <elementInformations>
+        <elementInformation show="1" name="label"></elementInformation>
+        <elementInformation show="1" name="manufacturer"></elementInformation>
+        <elementInformation show="1" name="plant"></elementInformation>
+        <elementInformation show="1" name="designation"></elementInformation>
+        <elementInformation show="1" name="supplier"></elementInformation>
+        <elementInformation show="1" name="quantity"></elementInformation>
+        <elementInformation show="1" name="machine_manufacturer_reference"></elementInformation>
+        <elementInformation show="1" name="manufacturer_reference"></elementInformation>
+        <elementInformation show="1" name="unity"></elementInformation>
+        <elementInformation show="1" name="comment"></elementInformation>
+        <elementInformation show="1" name="description"></elementInformation>
+    </elementInformations>
+    <informations></informations>
+    <description>
+        <dynamic_text uuid="{f371be99-95d9-494e-93a2-5eda9385f1d3}" z="1" Halignment="AlignLeft" Valignment="AlignTop" y="-1" font="Sans Serif,6,-1,5,50,0,0,0,0,0" x="21" text_from="UserText" frame="false" text_width="-1" rotation="0">
+            <text>N</text>
+        </dynamic_text>
+        <dynamic_text uuid="{23f9b8f8-680c-4a44-b070-1bb4c93ee1b7}" z="3" Halignment="AlignLeft" Valignment="AlignTop" y="-1" font="Sans Serif,6,-1,5,50,0,0,0,0,0" x="41" text_from="UserText" frame="false" text_width="-1" rotation="0">
+            <text>PE</text>
+        </dynamic_text>
+        <dynamic_text uuid="{1e69d256-a080-45f2-a4f5-5f903ecde859}" z="4" Halignment="AlignLeft" Valignment="AlignTop" y="-1" font="Sans Serif,5,-1,5,50,0,0,0,0,0" x="1" text_from="UserText" frame="false" text_width="-1" rotation="0">
+            <text>L1</text>
+        </dynamic_text>
+        <line antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="3" y1="10" length1="1.5" x2="40" end2="none" end1="none" length2="1.5" x1="40"/>
+        <line antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="3" y1="10" length1="1.5" x2="0" end2="none" end1="none" length2="1.5" x1="0"/>
+        <line antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="-3" y1="-10" length1="1.5" x2="40" end2="none" end1="none" length2="1.5" x1="40"/>
+        <line antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="3" y1="10" length1="1.5" x2="20" end2="none" end1="none" length2="1.5" x1="20"/>
+        <line antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="-3" y1="-10" length1="1.5" x2="0" end2="none" end1="none" length2="1.5" x1="0"/>
+        <circle antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" y="-2.5" x="37.5" diameter="5"/>
+        <line antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="-3" y1="-10" length1="1.5" x2="20" end2="none" end1="none" length2="1.5" x1="20"/>
+        <circle antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" y="-2.5" x="-2.5" diameter="5"/>
+        <circle antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" y="-2.5" x="17.5" diameter="5"/>
+        <terminal uuid="{1b4cf30e-d011-41c2-8c67-7f8eca93f5e8}" y="-10" x="0" orientation="n" name=""/>
+        <terminal uuid="{7b42cafb-17df-422f-9d5b-98fddfd4e3ab}" y="10" x="0" orientation="s" name=""/>
+        <terminal uuid="{390b506e-b327-4a8d-8bf7-33bd4de307b2}" y="10" x="40" orientation="s" name=""/>
+        <terminal uuid="{c58b4a5e-92ed-4daa-8940-1bd65bebf988}" y="10" x="20" orientation="s" name=""/>
+        <terminal uuid="{57ef2de9-2091-4aa2-8030-98f835cf3f6a}" y="-10" x="20" orientation="n" name=""/>
+        <terminal uuid="{4d97b7c9-43f5-4ee3-8e88-1c35884e5642}" y="-10" x="40" orientation="n" name=""/>
+    </description>
+</definition>

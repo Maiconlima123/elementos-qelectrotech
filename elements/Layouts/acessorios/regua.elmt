@@ -1,0 +1,354 @@
+<definition width="310" hotspot_y="7" link_type="simple" version="0.100.0" hotspot_x="25" height="40" type="element">
+    <uuid uuid="{df236543-4e8e-4f99-a51b-42272e897eb5}"/>
+    <names>
+        <name lang="fr">Borne grise</name>
+        <name lang="cs">Svorka šedá</name>
+        <name lang="en">REGUA 300</name>
+    </names>
+    <elementInformations>
+        <elementInformation show="1" name="label"></elementInformation>
+        <elementInformation show="1" name="manufacturer">Legrand</elementInformation>
+        <elementInformation show="1" name="quantity"></elementInformation>
+        <elementInformation show="1" name="description"></elementInformation>
+        <elementInformation show="1" name="designation"></elementInformation>
+        <elementInformation show="1" name="manufacturer_reference"></elementInformation>
+        <elementInformation show="1" name="comment"></elementInformation>
+        <elementInformation show="1" name="plant"></elementInformation>
+        <elementInformation show="1" name="unity"></elementInformation>
+        <elementInformation show="1" name="machine_manufacturer_reference"></elementInformation>
+        <elementInformation show="1" name="supplier"></elementInformation>
+    </elementInformations>
+    <informations>Created using dxf2elmt!</informations>
+    <description>
+        <rect width="300" rx="0" antialias="false" x="-20" height="20" style="line-style:normal;line-weight:normal;filling:gray;color:black" ry="0" y="-1"/>
+        <text color="#ffffff" font="Sans Serif,4,-1,5,50,0,0,0,0,0" rotation="0" x="-11" text="1" y="16"/>
+        <text color="#ffffff" font="Sans Serif,4,-1,5,50,0,0,0,0,0" rotation="0" x="-1" text="2" y="16"/>
+        <text color="#ffffff" font="Sans Serif,4,-1,5,50,0,0,0,0,0" rotation="0" x="19" text="4" y="16"/>
+        <text color="#ffffff" font="Sans Serif,4,-1,5,50,0,0,0,0,0" rotation="0" x="217" text="24" y="16"/>
+        <text color="#ffffff" font="Sans Serif,4,-1,5,50,0,0,0,0,0" rotation="0" x="97" text="12" y="16"/>
+        <text color="#ffffff" font="Sans Serif,4,-1,5,50,0,0,0,0,0" rotation="0" x="177" text="20" y="16"/>
+        <text color="#ffffff" font="Sans Serif,4,-1,5,50,0,0,0,0,0" rotation="0" x="257" text="28" y="16"/>
+        <text color="#ffffff" font="Sans Serif,4,-1,5,50,0,0,0,0,0" rotation="0" x="59" text="8" y="16"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="31.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="31.9"/>
+        <text color="#ffffff" font="Sans Serif,4,-1,5,50,0,0,0,0,0" rotation="0" x="137" text="16" y="16"/>
+        <text color="#ffffff" font="Sans Serif,4,-1,5,50,0,0,0,0,0" rotation="0" x="237" text="26" y="16"/>
+        <text color="#ffffff" font="Sans Serif,4,-1,5,50,0,0,0,0,0" rotation="0" x="197" text="22" y="16"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="66.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="66.9"/>
+        <text color="#ffffff" font="Sans Serif,4,-1,5,50,0,0,0,0,0" rotation="0" x="9" text="3" y="16"/>
+        <text color="#ffffff" font="Sans Serif,4,-1,5,50,0,0,0,0,0" rotation="0" x="117" text="14" y="16"/>
+        <text color="#ffffff" font="Sans Serif,4,-1,5,50,0,0,0,0,0" rotation="0" x="77" text="10" y="16"/>
+        <text color="#ffffff" font="Sans Serif,4,-1,5,50,0,0,0,0,0" rotation="0" x="39" text="6" y="16"/>
+        <text color="#ffffff" font="Sans Serif,4,-1,5,50,0,0,0,0,0" rotation="0" x="157" text="18" y="16"/>
+        <text color="#ffffff" font="Sans Serif,4,-1,5,50,0,0,0,0,0" rotation="0" x="127" text="15" y="16"/>
+        <text color="#ffffff" font="Sans Serif,4,-1,5,50,0,0,0,0,0" rotation="0" x="247" text="27" y="16"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="121.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="121.9"/>
+        <text color="#ffffff" font="Sans Serif,4,-1,5,50,0,0,0,0,0" rotation="0" x="167" text="19" y="16"/>
+        <text color="#ffffff" font="Sans Serif,4,-1,5,50,0,0,0,0,0" rotation="0" x="207" text="23" y="16"/>
+        <text color="#ffffff" font="Sans Serif,4,-1,5,50,0,0,0,0,0" rotation="0" x="87" text="11" y="16"/>
+        <text color="#ffffff" font="Sans Serif,4,-1,5,50,0,0,0,0,0" rotation="0" x="49" text="7" y="16"/>
+        <text color="#ffffff" font="Sans Serif,4,-1,5,50,0,0,0,0,0" rotation="0" x="187" text="21" y="16"/>
+        <text color="#ffffff" font="Sans Serif,4,-1,5,50,0,0,0,0,0" rotation="0" x="147" text="17" y="16"/>
+        <text color="#ffffff" font="Sans Serif,4,-1,5,50,0,0,0,0,0" rotation="0" x="227" text="25" y="16"/>
+        <text color="#ffffff" font="Sans Serif,4,-1,5,50,0,0,0,0,0" rotation="0" x="107" text="13" y="16"/>
+        <text color="#ffffff" font="Sans Serif,4,-1,5,50,0,0,0,0,0" rotation="0" x="267" text="29" y="16"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="2" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="2"/>
+        <text color="#ffffff" font="Sans Serif,4,-1,5,50,0,0,0,0,0" rotation="0" x="29" text="5" y="16"/>
+        <text color="#ffffff" font="Sans Serif,4,-1,5,50,0,0,0,0,0" rotation="0" x="69" text="9" y="16"/>
+        <line y1="0" y2="5" end1="none" length2="1.5" antialias="false" end2="none" x2="-15" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="-15"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="36.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="36.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="16.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="16.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="6.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="6.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="41.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="41.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="11.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="11.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="26.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="26.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="96.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="96.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="23" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="23"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="46.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="46.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="56.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="56.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="-3" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="-3"/>
+        <line y1="0" y2="5" end1="none" length2="1.5" antialias="false" end2="none" x2="264.9" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="264.9"/>
+        <line y1="0" y2="5" end1="none" length2="1.5" antialias="false" end2="none" x2="274.9" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="274.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="177.7" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="177.7"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="186.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="186.8"/>
+        <line y1="0" y2="5" end1="none" length2="1.5" antialias="false" end2="none" x2="165" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="165"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="76.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="76.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="156.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="156.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="141.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="141.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="151.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="151.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="171.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="171.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="166.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="166.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="131.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="131.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="136.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="136.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="146.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="146.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="161.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="161.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="91.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="91.9"/>
+        <line y1="0" y2="10" end1="none" length2="1.5" antialias="false" end2="none" x2="-10" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="-10"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="86.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="86.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="71.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="71.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="126.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="126.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="51.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="51.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="81.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="81.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="116.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="116.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="111.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="111.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="106.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="106.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="101.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="101.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="61.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="61.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="-13" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="-13"/>
+        <line y1="0" y2="5" end1="none" length2="1.5" antialias="false" end2="none" x2="125" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="125"/>
+        <line y1="0" y2="5" end1="none" length2="1.5" antialias="false" end2="none" x2="35" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="35"/>
+        <line y1="0" y2="10" end1="none" length2="1.5" antialias="false" end2="none" x2="10" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="10"/>
+        <line y1="0" y2="10" end1="none" length2="1.5" antialias="false" end2="none" x2="70" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="70"/>
+        <line y1="0" y2="5" end1="none" length2="1.5" antialias="false" end2="none" x2="45" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="45"/>
+        <line y1="0" y2="5" end1="none" length2="1.5" antialias="false" end2="none" x2="85" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="85"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="-8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="-8"/>
+        <line y1="0" y2="5" end1="none" length2="1.5" antialias="false" end2="none" x2="115" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="115"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="-18" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="-18"/>
+        <line y1="0" y2="5" end1="none" length2="1.5" antialias="false" end2="none" x2="145" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="145"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="-16" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="-16"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="-19" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="-19"/>
+        <line y1="0" y2="10" end1="none" length2="1.5" antialias="false" end2="none" x2="30" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="30"/>
+        <line y1="0" y2="5" end1="none" length2="1.5" antialias="false" end2="none" x2="65" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="65"/>
+        <line y1="0" y2="5" end1="none" length2="1.5" antialias="false" end2="none" x2="155" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="155"/>
+        <line y1="0" y2="5" end1="none" length2="1.5" antialias="false" end2="none" x2="105" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="105"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="-17" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="-17"/>
+        <line y1="0" y2="5" end1="none" length2="1.5" antialias="false" end2="none" x2="95" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="95"/>
+        <line y1="0" y2="5" end1="none" length2="1.5" antialias="false" end2="none" x2="55" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="55"/>
+        <line y1="0" y2="10" end1="none" length2="1.5" antialias="false" end2="none" x2="60" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="60"/>
+        <line y1="0" y2="10" end1="none" length2="1.5" antialias="false" end2="none" x2="50" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="50"/>
+        <line y1="0" y2="10" end1="none" length2="1.5" antialias="false" end2="none" x2="130" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="130"/>
+        <line y1="0" y2="5" end1="none" length2="1.5" antialias="false" end2="none" x2="135" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="135"/>
+        <line y1="0" y2="5" end1="none" length2="1.5" antialias="false" end2="none" x2="75" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="75"/>
+        <line y1="0" y2="10" end1="none" length2="1.5" antialias="false" end2="none" x2="20" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="20"/>
+        <line y1="0" y2="5" end1="none" length2="1.5" antialias="false" end2="none" x2="15" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="15"/>
+        <line y1="0" y2="5" end1="none" length2="1.5" antialias="false" end2="none" x2="5" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="5"/>
+        <line y1="0" y2="10" end1="none" length2="1.5" antialias="false" end2="none" x2="0" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="0"/>
+        <line y1="0" y2="10" end1="none" length2="1.5" antialias="false" end2="none" x2="40" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="40"/>
+        <line y1="0" y2="5" end1="none" length2="1.5" antialias="false" end2="none" x2="-5" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="-5"/>
+        <line y1="0" y2="5" end1="none" length2="1.5" antialias="false" end2="none" x2="25" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="25"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="22" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="22"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="145.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="145.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="90.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="90.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="170.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="170.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="271.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="271.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="276.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="276.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="95.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="95.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="115.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="115.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="55.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="55.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="45.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="45.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="35.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="35.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="30.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="30.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="155.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="155.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="15.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="15.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="5.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="5.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="-4" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="-4"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="10.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="10.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="-14" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="-14"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="135.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="135.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="1" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="1"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="150.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="150.9"/>
+        <line y1="0" y2="5" end1="none" length2="1.5" antialias="false" end2="none" x2="175.8" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="175.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="25.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="25.9"/>
+        <line y1="0" y2="10" end1="none" length2="1.5" antialias="false" end2="none" x2="90" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="90"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="60.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="60.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="165.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="165.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="140.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="140.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="211.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="211.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="75.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="75.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="105.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="105.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="70.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="70.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="40.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="40.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="-9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="-9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="125.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="125.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="120.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="120.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="130.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="130.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="160.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="160.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="110.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="110.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="100.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="100.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="65.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="65.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="50.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="50.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="85.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="85.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="80.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="80.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="-1" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="-1"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="38.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="38.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="138.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="138.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="43.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="43.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="18.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="18.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="158.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="158.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="13.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="13.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="48.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="48.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="8.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="8.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="33.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="33.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="21" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="21"/>
+        <line y1="0" y2="10" end1="none" length2="1.5" antialias="false" end2="none" x2="100" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="100"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="163.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="163.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="153.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="153.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="133.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="133.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="63.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="63.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="88.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="88.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="118.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="118.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="108.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="108.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="73.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="73.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="68.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="68.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="143.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="143.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="78.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="78.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="93.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="93.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="83.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="83.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="58.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="58.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="128.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="128.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="98.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="98.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="123.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="123.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="53.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="53.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="148.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="148.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="113.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="113.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="103.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="103.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="28.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="28.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="4" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="4"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="168.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="168.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="173.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="173.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="-6" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="-6"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="-11" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="-11"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="191.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="191.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="266.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="266.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="176.7" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="176.7"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="87.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="87.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="-2" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="-2"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="92.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="92.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="107.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="107.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="3" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="3"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="12.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="12.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="261.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="261.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="47.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="47.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="7.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="7.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="32.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="32.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="127.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="127.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="102.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="102.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="27.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="27.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="57.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="57.9"/>
+        <line y1="0" y2="10" end1="none" length2="1.5" antialias="false" end2="none" x2="120" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="120"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="62.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="62.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="112.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="112.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="77.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="77.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="24" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="24"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="17.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="17.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="52.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="52.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="179.7" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="179.7"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="42.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="42.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="37.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="37.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="132.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="132.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="67.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="67.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="82.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="82.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="157.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="157.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="72.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="72.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="162.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="162.9"/>
+        <line y1="0" y2="5" end1="none" length2="1.5" antialias="false" end2="none" x2="254.9" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="254.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="167.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="167.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="122.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="122.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="147.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="147.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="142.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="142.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="117.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="117.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="152.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="152.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="-7" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="-7"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="97.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="97.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="172.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="172.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="137.9" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="137.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="-12" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="-12"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="270.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="270.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="178.7" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="178.7"/>
+        <line y1="0" y2="5" end1="none" length2="1.5" antialias="false" end2="none" x2="224.9" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="224.9"/>
+        <line y1="0" y2="10" end1="none" length2="1.5" antialias="false" end2="none" x2="140" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="140"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="275.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="275.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="260.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="260.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="181.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="181.8"/>
+        <line y1="0" y2="10" end1="none" length2="1.5" antialias="false" end2="none" x2="110" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="110"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="278.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="278.8"/>
+        <line y1="0" y2="10" end1="none" length2="1.5" antialias="false" end2="none" x2="170" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="170"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="265.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="265.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="246.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="246.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="263.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="263.8"/>
+        <line y1="0" y2="10" end1="none" length2="1.5" antialias="false" end2="none" x2="160" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="160"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="277.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="277.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="231.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="231.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="268.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="268.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="241.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="241.8"/>
+        <line y1="0" y2="10" end1="none" length2="1.5" antialias="false" end2="none" x2="150" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="150"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="273.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="273.8"/>
+        <line y1="0" y2="10" end1="none" length2="1.5" antialias="false" end2="none" x2="80" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="80"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="256.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="256.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="267.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="267.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="272.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="272.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="221.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="221.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="226.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="226.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="262.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="262.8"/>
+        <line y1="0" y2="10" end1="none" length2="1.5" antialias="false" end2="none" x2="269.9" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="269.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="236.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="236.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="251.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="251.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="216.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="216.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="206.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="206.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="201.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="201.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="196.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="196.8"/>
+        <line y1="0" y2="5" end1="none" length2="1.5" antialias="false" end2="none" x2="184.9" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="184.9"/>
+        <line y1="0" y2="5" end1="none" length2="1.5" antialias="false" end2="none" x2="214.9" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="214.9"/>
+        <line y1="0" y2="10" end1="none" length2="1.5" antialias="false" end2="none" x2="219.9" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="219.9"/>
+        <line y1="0" y2="5" end1="none" length2="1.5" antialias="false" end2="none" x2="204.9" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="204.9"/>
+        <line y1="0" y2="5" end1="none" length2="1.5" antialias="false" end2="none" x2="194.9" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="194.9"/>
+        <line y1="0" y2="5" end1="none" length2="1.5" antialias="false" end2="none" x2="244.9" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="244.9"/>
+        <line y1="0" y2="5" end1="none" length2="1.5" antialias="false" end2="none" x2="234.9" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="234.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="240.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="240.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="245.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="245.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="225.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="225.8"/>
+        <line y1="0" y2="10" end1="none" length2="1.5" antialias="false" end2="none" x2="179.9" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="179.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="180.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="180.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="250.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="250.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="220.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="220.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="230.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="230.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="255.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="255.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="205.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="205.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="195.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="195.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="235.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="235.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="185.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="185.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="215.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="215.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="210.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="210.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="200.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="200.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="190.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="190.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="213.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="213.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="188.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="188.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="218.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="218.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="203.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="203.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="238.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="238.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="223.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="223.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="228.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="228.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="243.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="243.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="233.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="233.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="253.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="253.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="208.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="208.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="258.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="258.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="198.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="198.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="183.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="183.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="248.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="248.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="193.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="193.8"/>
+        <line y1="0" y2="10" end1="none" length2="1.5" antialias="false" end2="none" x2="189.9" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="189.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="212.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="212.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="207.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="207.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="187.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="187.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="227.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="227.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="257.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="257.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="242.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="242.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="232.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="232.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="237.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="237.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="247.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="247.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="252.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="252.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="222.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="222.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="202.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="202.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="192.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="192.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="217.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="217.8"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="197.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="197.8"/>
+        <line y1="0" y2="10" end1="none" length2="1.5" antialias="false" end2="none" x2="209.9" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="209.9"/>
+        <line y1="0" y2="3.25" end1="none" length2="3" antialias="false" end2="none" x2="182.8" length1="2" style="line-style:normal;line-weight:thin;filling:white;color:black" x1="182.8"/>
+        <line y1="0" y2="10" end1="none" length2="1.5" antialias="false" end2="none" x2="229.9" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="229.9"/>
+        <line y1="0" y2="10" end1="none" length2="1.5" antialias="false" end2="none" x2="199.9" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="199.9"/>
+        <line y1="0" y2="10" end1="none" length2="1.5" antialias="false" end2="none" x2="259.9" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="259.9"/>
+        <line y1="0" y2="10" end1="none" length2="1.5" antialias="false" end2="none" x2="249.9" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="249.9"/>
+        <line y1="0" y2="10" end1="none" length2="1.5" antialias="false" end2="none" x2="239.9" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:white" x1="239.9"/>
+        <text color="#ffffff" font="Sans Serif,4,-1,5,50,0,0,0,0,0" rotation="0" x="-11" text="1" y="23"/>
+    </description>
+</definition>

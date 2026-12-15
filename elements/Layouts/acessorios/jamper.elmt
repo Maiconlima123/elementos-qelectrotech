@@ -1,0 +1,45 @@
+<definition link_type="thumbnail" height="10" version="0.100.0" type="element" hotspot_y="5" hotspot_x="15" width="80">
+    <uuid uuid="{50b5cd59-a2ff-48bd-9b04-f3824048f5df}"/>
+    <names>
+        <name lang="pt">Borne SKA / SIEMENS</name>
+    </names>
+    <elementInformations/>
+    <informations/>
+    <description>
+        <rect rx="0" antialias="false" height="6" style="line-style:normal;line-weight:thin;filling:yellow;color:black" ry="0" y="-3" width="70" x="-10"/>
+        <dynamic_text text_width="-1" rotation="270" uuid="{b96ddaf4-2da5-4443-aed8-8933dd2fca18}" z="2" Valignment="AlignTop" Halignment="AlignLeft" y="128.29" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" keep_visual_rotation="true" frame="false" text_from="ElementInfo" x="-11">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line x1="56.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="56.5" length1="1.5" end1="none" end2="none" y1="-1.64" y2="1.35"/>
+        <line x1="28.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="28.5" length1="1.5" end1="none" end2="none" y1="-1.64" y2="1.35"/>
+        <line x1="7.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="7.5" length1="1.5" end1="none" end2="none" y1="-1.64" y2="1.35"/>
+        <line x1="21.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="21.5" length1="1.5" end1="none" end2="none" y1="-1.64" y2="1.35"/>
+        <line x1="6" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="7.96" length1="1.5" end1="none" end2="none" y1="-0.15" y2="-0.15"/>
+        <line x1="49.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="49.5" length1="1.5" end1="none" end2="none" y1="-1.64" y2="1.35"/>
+        <line x1="27" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="28.96" length1="1.5" end1="none" end2="none" y1="-0.15" y2="-0.15"/>
+        <line x1="56" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="57.96" length1="1.5" end1="none" end2="none" y1="-0.15" y2="-0.15"/>
+        <ellipse antialias="true" height="4" style="line-style:normal;line-weight:normal;filling:none;color:black" y="-2.12" width="3" x="55"/>
+        <line x1="21" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="22.96" length1="1.5" end1="none" end2="none" y1="-0.15" y2="-0.15"/>
+        <line x1="49" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="50.96" length1="1.5" end1="none" end2="none" y1="-0.15" y2="-0.15"/>
+        <ellipse antialias="true" height="4" style="line-style:normal;line-weight:normal;filling:none;color:black" y="-2.12" width="3" x="20"/>
+        <ellipse antialias="true" height="4" style="line-style:normal;line-weight:normal;filling:none;color:black" y="-2.12" width="3" x="48"/>
+        <ellipse antialias="true" height="4" style="line-style:normal;line-weight:normal;filling:none;color:black" y="-2.12" width="3" x="13"/>
+        <ellipse antialias="true" height="4" style="line-style:normal;line-weight:normal;filling:none;color:black" y="-2.12" width="3" x="41"/>
+        <line x1="42.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="42.5" length1="1.5" end1="none" end2="none" y1="-1.64" y2="1.35"/>
+        <line x1="35.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="35.5" length1="1.5" end1="none" end2="none" y1="-1.64" y2="1.35"/>
+        <line x1="41.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="43" length1="1.5" end1="none" end2="none" y1="-0.15" y2="-0.15"/>
+        <line x1="34" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="35.96" length1="1.5" end1="none" end2="none" y1="-0.15" y2="-0.15"/>
+        <ellipse antialias="true" height="4" style="line-style:normal;line-weight:normal;filling:none;color:black" y="-2.12" width="3" x="34"/>
+        <ellipse antialias="true" height="4" style="line-style:normal;line-weight:normal;filling:none;color:black" y="-2.12" width="3" x="27"/>
+        <line x1="14.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="14.5" length1="1.5" end1="none" end2="none" y1="-1.64" y2="1.35"/>
+        <line x1="0.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="0.5" length1="1.5" end1="none" end2="none" y1="-1.64" y2="1.35"/>
+        <line x1="-6.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="-6.5" length1="1.5" end1="none" end2="none" y1="-1.64" y2="1.35"/>
+        <line x1="-7" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="-5.04" length1="1.5" end1="none" end2="none" y1="-0.15" y2="-0.15"/>
+        <line x1="13" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="14.96" length1="1.5" end1="none" end2="none" y1="-0.15" y2="-0.15"/>
+        <line x1="0" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="1.96" length1="1.5" end1="none" end2="none" y1="-0.15" y2="-0.15"/>
+        <ellipse antialias="true" height="4" style="line-style:normal;line-weight:normal;filling:none;color:black" y="-2.12" width="3" x="6"/>
+        <ellipse antialias="true" height="4" style="line-style:normal;line-weight:normal;filling:none;color:black" y="-2.12" width="3" x="-8"/>
+        <ellipse antialias="true" height="4" style="line-style:normal;line-weight:normal;filling:none;color:black" y="-2.12" width="3" x="-1"/>
+    </description>
+</definition>

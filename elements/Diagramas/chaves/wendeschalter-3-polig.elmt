@@ -1,0 +1,96 @@
+<definition width="120" hotspot_x="19" version="0.80" link_type="simple" hotspot_y="37" height="180" type="element">
+    <uuid uuid="{6f91e614-0ebc-46bf-b20a-a944ec205adc}"/>
+    <names>
+        <name lang="de">Wendeschalter 3-Polig</name>
+    </names>
+    <elementInformations/>
+    <informations>Author: Andreas Schier</informations>
+    <description>
+        <dynamic_text Halignment="AlignLeft" z="1" font="Sans Serif,7,-1,5,50,0,0,0,0,0" text_from="UserText" frame="false" rotation="0" text_width="-1" Valignment="AlignTop" y="79" uuid="{aa6b9865-df5e-4f16-83fe-d2511c39c8c9}" x="5">
+            <text>L3</text>
+        </dynamic_text>
+        <dynamic_text Halignment="AlignLeft" z="1" font="Sans Serif,7,-1,5,50,0,0,0,0,0" text_from="UserText" frame="false" rotation="0" text_width="-1" Valignment="AlignTop" y="98" uuid="{aa6b9865-df5e-4f16-83fe-d2511c39c8c9}" x="4">
+            <text>W</text>
+        </dynamic_text>
+        <dynamic_text Halignment="AlignLeft" z="1" font="Sans Serif,7,-1,5,50,0,0,0,0,0" text_from="UserText" frame="false" rotation="0" text_width="-1" Valignment="AlignTop" y="-2" uuid="{aa6b9865-df5e-4f16-83fe-d2511c39c8c9}" x="5">
+            <text>U</text>
+        </dynamic_text>
+        <dynamic_text Halignment="AlignLeft" z="1" font="Sans Serif,7,-1,5,50,0,0,0,0,0" text_from="UserText" frame="false" rotation="0" text_width="-1" Valignment="AlignTop" y="20" uuid="{aa6b9865-df5e-4f16-83fe-d2511c39c8c9}" x="4">
+            <text>L1</text>
+        </dynamic_text>
+        <dynamic_text Halignment="AlignLeft" z="1" font="Sans Serif,7,-1,5,50,0,0,0,0,0" text_from="UserText" frame="false" rotation="0" text_width="-1" Valignment="AlignTop" y="59" uuid="{aa6b9865-df5e-4f16-83fe-d2511c39c8c9}" x="5">
+            <text>L2</text>
+        </dynamic_text>
+        <dynamic_text Halignment="AlignLeft" z="1" font="Sans Serif,7,-1,5,50,0,0,0,0,0" text_from="UserText" frame="false" rotation="0" text_width="-1" Valignment="AlignTop" y="119" uuid="{aa6b9865-df5e-4f16-83fe-d2511c39c8c9}" x="4">
+            <text>N</text>
+        </dynamic_text>
+        <dynamic_text Halignment="AlignLeft" z="1" font="Sans Serif,7,-1,5,50,0,0,0,0,0" text_from="UserText" frame="false" rotation="0" text_width="-1" Valignment="AlignTop" y="38" uuid="{aa6b9865-df5e-4f16-83fe-d2511c39c8c9}" x="4">
+            <text>V</text>
+        </dynamic_text>
+        <dynamic_text Halignment="AlignLeft" z="2" font="Sans Serif,10,-1,5,50,0,0,0,0,0" text_from="ElementInfo" frame="false" rotation="90" text_width="-1" Valignment="AlignTop" y="-11" uuid="{bed9ca8b-3b81-4136-8faa-c0ce27b9132f}" x="-10">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text Halignment="AlignLeft" z="2" font="Sans Serif,10,-1,5,50,0,0,0,0,0" text_from="ElementInfo" frame="false" rotation="90" text_width="-1" Valignment="AlignTop" y="89" uuid="{bed9ca8b-3b81-4136-8faa-c0ce27b9132f}" x="-11">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text Halignment="AlignLeft" z="2" font="Sans Serif,10,-1,5,50,0,0,0,0,0" text_from="ElementInfo" frame="false" rotation="90" text_width="-1" Valignment="AlignTop" y="10" uuid="{bed9ca8b-3b81-4136-8faa-c0ce27b9132f}" x="-11">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text Halignment="AlignLeft" z="2" font="Sans Serif,10,-1,5,50,0,0,0,0,0" text_from="ElementInfo" frame="false" rotation="90" text_width="-1" Valignment="AlignTop" y="29" uuid="{bed9ca8b-3b81-4136-8faa-c0ce27b9132f}" x="-11">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text Halignment="AlignLeft" z="2" font="Sans Serif,10,-1,5,50,0,0,0,0,0" text_from="ElementInfo" frame="false" rotation="90" text_width="-1" Valignment="AlignTop" y="50" uuid="{bed9ca8b-3b81-4136-8faa-c0ce27b9132f}" x="-10">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text Halignment="AlignLeft" z="2" font="Sans Serif,10,-1,5,50,0,0,0,0,0" text_from="ElementInfo" frame="false" rotation="90" text_width="-1" Valignment="AlignTop" y="70" uuid="{bed9ca8b-3b81-4136-8faa-c0ce27b9132f}" x="-10">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text Halignment="AlignLeft" z="2" font="Sans Serif,10,-1,5,50,0,0,0,0,0" text_from="ElementInfo" frame="false" rotation="90" text_width="-1" Valignment="AlignTop" y="110" uuid="{bed9ca8b-3b81-4136-8faa-c0ce27b9132f}" x="-11">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <rect antialias="false" rx="0" width="10" style="line-style:normal;line-weight:normal;filling:black;color:black" y="-5" x="84" height="30" ry="0"/>
+        <rect antialias="false" rx="0" width="10" style="line-style:normal;line-weight:normal;filling:black;color:black" y="34" x="84" height="30" ry="0"/>
+        <rect antialias="false" rx="0" width="10" style="line-style:normal;line-weight:normal;filling:black;color:black" y="80" x="40" height="20" ry="0"/>
+        <rect antialias="false" rx="0" width="10" style="line-style:normal;line-weight:normal;filling:black;color:black" y="76" x="84" height="30" ry="0"/>
+        <rect antialias="false" rx="0" width="10" style="line-style:normal;line-weight:normal;filling:black;color:black" y="-6" x="40" height="11" ry="0"/>
+        <rect antialias="false" rx="0" width="10" style="line-style:normal;line-weight:normal;filling:black;color:black" y="54" x="40" height="10" ry="0"/>
+        <line length2="1.5" antialias="false" end1="none" x1="-11" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="40" x2="-4" end2="none" y2="40"/>
+        <line length2="1.5" antialias="false" end1="none" x1="-11" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="100" x2="-4" end2="none" y2="100"/>
+        <line length2="1.5" antialias="false" end1="none" x1="-10" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="81" x2="-3" end2="none" y2="81"/>
+        <line length2="1.5" antialias="false" end1="none" x1="-10" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="61" x2="-3" end2="none" y2="61"/>
+        <line length2="1.5" antialias="false" end1="none" x1="-11" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="121" x2="-4" end2="none" y2="121"/>
+        <line length2="1.5" antialias="false" end1="none" x1="-10" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="0" x2="-3" end2="none" y2="0"/>
+        <line length2="1.5" antialias="false" end1="none" x1="-11" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="21" x2="-4" end2="none" y2="21"/>
+        <circle antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" y="97" diameter="5" x="-3.5"/>
+        <circle antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" y="118" diameter="5" x="-3.5"/>
+        <circle antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" y="18" diameter="5" x="-3.5"/>
+        <circle antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" y="78" diameter="5" x="-2.5"/>
+        <circle antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" y="-3" diameter="5" x="-2.5"/>
+        <circle antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" y="58" diameter="5" x="-2.5"/>
+        <circle antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" y="37" diameter="5" x="-3.5"/>
+        <rect antialias="false" rx="0" width="10" style="line-style:normal;line-weight:normal;filling:black;color:black" y="20" x="40" height="20" ry="0"/>
+        <line length2="1.5" antialias="false" end1="none" x1="56" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="0" x2="60" end2="none" y2="0"/>
+        <line length2="1.5" antialias="false" end1="none" x1="60" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="0" x2="60" end2="none" y2="60"/>
+        <line length2="1.5" antialias="false" end1="none" x1="60" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="60" x2="55" end2="none" y2="60"/>
+        <line length2="1.5" antialias="false" end1="none" x1="70" length1="1.5" style="line-style:dashed;line-weight:normal;filling:none;color:black" y1="-10" x2="70" end2="none" y2="140"/>
+        <text text="1" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" color="#000000" y="-20" x="40"/>
+        <text text="0" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" color="#000000" y="-20" x="65"/>
+        <text text="2" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" color="#000000" y="-20" x="85"/>
+        <terminal orientation="w" y="21" uuid="{bfb82d40-1713-4019-8963-40e1f9d2b2be}" name="" x="-11"/>
+        <terminal orientation="w" y="61" uuid="{2b74fb41-f10e-4dd8-9f6a-bc3c8c5455c0}" name="" x="-10"/>
+        <terminal orientation="e" y="60" uuid="{5e1936fb-1b3c-45b9-8656-81082be1ff9e}" name="" x="55"/>
+        <terminal orientation="e" y="0" uuid="{a44b8369-0eaa-4014-b46f-8620cd9b8030}" name="" x="55"/>
+        <terminal orientation="w" y="121" uuid="{5ce1c560-c798-4831-9216-f8a1b485419d}" name="" x="-11"/>
+        <terminal orientation="w" y="40" uuid="{72fdb6d4-78cb-47eb-b5dd-58452967a9b1}" name="" x="-11"/>
+        <terminal orientation="w" y="0" uuid="{341ab1cb-89ea-4810-845b-04bf9166996f}" name="" x="-10"/>
+        <terminal orientation="w" y="100" uuid="{9f320944-e137-46b3-a206-87f451e46f25}" name="" x="-11"/>
+        <terminal orientation="w" y="81" uuid="{54abc55d-3d26-4ec0-bf6e-1175e4cefb65}" name="" x="-10"/>
+    </description>
+</definition>

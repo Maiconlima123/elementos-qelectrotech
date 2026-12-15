@@ -1,0 +1,75 @@
+<definition width="40" hotspot_x="20" type="element" height="90" version="0.100.0" link_type="thumbnail" hotspot_y="46">
+    <uuid uuid="{3417bf69-0cb4-4dfc-9645-8ab65acc9870}"/>
+    <names>
+        <name lang="PT">DISJUNTOR BIFASICO</name>
+    </names>
+    <kindInformations/>
+    <elementInformations>
+        <elementInformation show="1" name="manufacturer_reference"></elementInformation>
+        <elementInformation show="1" name="label"></elementInformation>
+        <elementInformation show="1" name="quantity"></elementInformation>
+        <elementInformation show="1" name="unity"></elementInformation>
+        <elementInformation show="1" name="machine_manufacturer_reference"></elementInformation>
+        <elementInformation show="1" name="manufacturer"></elementInformation>
+        <elementInformation show="1" name="plant"></elementInformation>
+        <elementInformation show="1" name="designation"></elementInformation>
+        <elementInformation show="1" name="supplier"></elementInformation>
+        <elementInformation show="1" name="comment"></elementInformation>
+        <elementInformation show="1" name="description"></elementInformation>
+    </elementInformations>
+    <informations/>
+    <description>
+        <dynamic_text text_width="-1" uuid="{3ae6def4-872b-4323-bed0-bd8b80a4dde2}" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_from="ElementInfo" z="1" y="-70" rotation="0" Halignment="AlignLeft" keep_visual_rotation="false" Valignment="AlignTop" x="-20" frame="false">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <rect width="35" ry="0" height="79.2682" style="line-style:normal;line-weight:normal;filling:gray;color:black" y="-42" antialias="false" x="-18" rx="0"/>
+        <line end2="none" y1="-41.8692" end1="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" x2="5.7502" y2="-39.9119" x1="5.7502" antialias="false" length1="1.5"/>
+        <line end2="none" y1="-41.8692" end1="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" x2="-11.4312" y2="-39.9119" x1="-11.4312" antialias="false" length1="1.5"/>
+        <line end2="none" y1="35.6767" end1="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" x2="5.7502" y2="38.1232" x1="5.7502" antialias="false" length1="1.5"/>
+        <line end2="none" y1="35.6767" end1="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" x2="-11.4312" y2="38.1232" x1="-11.4312" antialias="false" length1="1.5"/>
+        <rect width="35" ry="0" height="44.0379" style="line-style:normal;line-weight:normal;filling:HTMLGraySilver;color:black" y="-24.2318" antialias="false" x="-18" rx="0"/>
+        <line end2="none" y1="-41.8692" end1="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" x2="-5.7041" y2="-39.9119" x1="-5.7041" antialias="false" length1="1.5"/>
+        <line end2="none" y1="-41.8692" end1="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" x2="11.4773" y2="-39.9119" x1="11.4773" antialias="false" length1="1.5"/>
+        <rect width="9.54518" ry="0" height="11.7434" style="line-style:normal;line-weight:normal;filling:black;color:black" y="0.4464" antialias="false" x="3.8411" rx="0"/>
+        <rect width="9.54518" ry="0" height="11.7434" style="line-style:normal;line-weight:normal;filling:black;color:black" y="0.4464" antialias="false" x="-13.3402" rx="0"/>
+        <line end2="none" y1="35.6767" end1="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" x2="-5.7041" y2="38.1232" x1="-5.7041" antialias="false" length1="1.5"/>
+        <line end2="none" y1="35.6767" end1="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" x2="11.4773" y2="38.1232" x1="11.4773" antialias="false" length1="1.5"/>
+        <arc width="10.4997" start="60" height="10.7648" style="line-style:normal;line-weight:thin;filling:none;color:black" y="-41.145" antialias="true" angle="-300" x="-13.8175"/>
+        <arc width="10.4997" start="60" height="10.7648" style="line-style:normal;line-weight:thin;filling:none;color:black" y="-41.145" antialias="true" angle="-300" x="3.3639"/>
+        <arc width="10.4997" start="-120" height="10.7648" style="line-style:normal;line-weight:thin;filling:none;color:black" y="26.3798" antialias="true" angle="-300" x="-13.8175"/>
+        <arc width="10.4997" start="-120" height="10.7648" style="line-style:normal;line-weight:thin;filling:none;color:black" y="26.3798" antialias="true" angle="-300" x="3.3639"/>
+        <ellipse width="6.68164" height="6.85036" style="line-style:normal;line-weight:normal;filling:white;color:black" y="28.337" antialias="true" x="5.2729"/>
+        <ellipse width="6.68164" height="6.85036" style="line-style:normal;line-weight:normal;filling:white;color:black" y="28.337" antialias="true" x="-11.9084"/>
+        <ellipse width="6.68164" height="6.85036" style="line-style:normal;line-weight:normal;filling:white;color:black" y="-39.1878" antialias="true" x="5.2729"/>
+        <ellipse width="6.68164" height="6.85036" style="line-style:normal;line-weight:normal;filling:white;color:black" y="-39.1878" antialias="true" x="-11.9084"/>
+        <line end2="none" y1="31.7622" end1="none" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="11.4773" y2="31.7622" x1="5.7502" antialias="false" length1="1.5"/>
+        <line end2="none" y1="31.7622" end1="none" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-5.7041" y2="31.7622" x1="-11.4312" antialias="false" length1="1.5"/>
+        <line end2="none" y1="29.7602" end1="none" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-8.56764" y2="33.6864" x1="-8.56764" antialias="false" length1="1.5"/>
+        <line end2="none" y1="29.7602" end1="none" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="8.6137" y2="33.6864" x1="8.6137" antialias="false" length1="1.5"/>
+        <line end2="none" y1="-35.7626" end1="none" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-5.7041" y2="-35.7626" x1="-11.4312" antialias="false" length1="1.5"/>
+        <line end2="none" y1="-35.7626" end1="none" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="11.4773" y2="-35.7626" x1="5.7502" antialias="false" length1="1.5"/>
+        <line end2="none" y1="-37.7199" end1="none" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-8.56764" y2="-33.8054" x1="-8.56764" antialias="false" length1="1.5"/>
+        <line end2="none" y1="-37.7199" end1="none" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="8.6137" y2="-33.8054" x1="8.6137" antialias="false" length1="1.5"/>
+        <rect width="30.5446" ry="0" height="2.93586" style="line-style:normal;line-weight:thin;filling:black;color:white" y="-1.5109" antialias="false" x="-15.2493" rx="0"/>
+        <line end2="none" y1="15.1256" end1="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" x2="16.2499" y2="15.1256" x1="0.9776" antialias="false" length1="1.5"/>
+        <line end2="none" y1="15.1256" end1="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" x2="-0.9315" y2="15.1256" x1="-16.2038" antialias="false" length1="1.5"/>
+        <line end2="none" y1="17.0829" end1="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" x2="16.3136" y2="17.0829" x1="0.9188" antialias="false" length1="1.5"/>
+        <line end2="none" y1="17.0829" end1="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" x2="-0.8678" y2="17.0829" x1="-16.2625" antialias="false" length1="1.5"/>
+        <polygon x3="11.4773" x5="11.4773" y1="38.6126" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="5.7502" y2="39.5912" y5="39.5912" x1="5.7502" antialias="false" closed="false" y3="39.5912" y4="37.6339" x4="11.4773"/>
+        <polygon x3="-5.7041" x5="-5.7041" y1="38.6126" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-11.4312" y2="39.5912" y5="39.5912" x1="-11.4312" antialias="false" closed="false" y3="39.5912" y4="37.6339" x4="-5.7041"/>
+        <line end2="none" y1="-0.5323" end1="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:white" x2="14.783" y2="-0.5323" x1="-14.8497" antialias="false" length1="1.5"/>
+        <line end2="none" y1="8.2753" end1="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:white" x2="4.7956" y2="10.2325" x1="4.7956" antialias="false" length1="1.5"/>
+        <line end2="none" y1="8.2753" end1="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:white" x2="-12.3857" y2="10.2325" x1="-12.3857" antialias="false" length1="1.5"/>
+        <line end2="none" y1="9.2539" end1="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:white" x2="6.9055" y2="9.2539" x1="6.5927" antialias="false" length1="1.5"/>
+        <line end2="none" y1="9.2539" end1="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:white" x2="-10.2759" y2="9.2539" x1="-10.5886" antialias="false" length1="1.5"/>
+        <ellipse width="1.90904" height="1.95724" style="line-style:normal;line-weight:thin;filling:none;color:white" y="8.2753" antialias="true" x="-8.56764"/>
+        <ellipse width="1.90904" height="1.95724" style="line-style:normal;line-weight:thin;filling:none;color:white" y="8.2753" antialias="true" x="8.6137"/>
+        <polygon x3="-6.0304" x5="-6.0304" y1="8.2753" style="line-style:normal;line-weight:thin;filling:none;color:white" x2="-4.7495" y2="10.2325" y5="10.2325" x1="-4.7495" antialias="false" closed="false" y3="8.2753" y4="10.2325" x4="-6.0304"/>
+        <polygon x3="11.1509" x5="11.1509" y1="8.2753" style="line-style:normal;line-weight:thin;filling:none;color:white" x2="12.4318" y2="10.2325" y5="10.2325" x1="12.4318" antialias="false" closed="false" y3="8.2753" y4="10.2325" x4="11.1509"/>
+        <dynamic_text text_width="-1" uuid="{9328c765-cab8-4400-b408-094360765980}" font="Sans Serif,4,-1,5,25,0,0,0,0,0" text_from="UserText" z="46" y="-24.9978" rotation="0" Halignment="AlignLeft" keep_visual_rotation="false" Valignment="AlignTop" x="-14.2948" frame="false">
+            <text>_A</text>
+        </dynamic_text>
+        <line end2="none" y1="-41.5813" end1="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" x2="0.023" y2="37.9842" x1="0.023" antialias="false" length1="1.5"/>
+    </description>
+</definition>

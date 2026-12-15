@@ -1,0 +1,125 @@
+<definition hotspot_y="55" width="330" link_type="simple" type="element" version="0.100.0" height="110" hotspot_x="222">
+    <uuid uuid="{2c88a2f4-ff85-47bb-923e-f9bd32aac23e}"/>
+    <names>
+        <name lang="pt">SERVO PANASONC MINA A6</name>
+    </names>
+    <elementInformations/>
+    <description>
+        <line x2="30" x1="30" length2="1.5" end2="none" y1="-45" style="line-style:dotted;line-weight:normal;filling:none;color:black" end1="none" y2="40" antialias="false" length1="1.5"/>
+        <line x2="10" x1="10" length2="1.5" end2="none" y1="-45" style="line-style:dotted;line-weight:normal;filling:none;color:black" end1="none" y2="40" antialias="false" length1="1.5"/>
+        <text x="60" font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="270" text="SO-COM -" color="#000000" y="-10"/>
+        <line x2="90" x1="90" length2="1.5" end2="none" y1="-45" style="line-style:dotted;line-weight:normal;filling:none;color:black" end1="none" y2="40" antialias="false" length1="1.5"/>
+        <line x2="70" x1="70" length2="1.5" end2="none" y1="-45" style="line-style:dotted;line-weight:normal;filling:none;color:black" end1="none" y2="40" antialias="false" length1="1.5"/>
+        <line x2="-10" x1="-10" length2="1.5" end2="none" y1="-45" style="line-style:dotted;line-weight:normal;filling:none;color:black" end1="none" y2="40" antialias="false" length1="1.5"/>
+        <line x2="50" x1="50" length2="1.5" end2="none" y1="-45" style="line-style:dotted;line-weight:normal;filling:none;color:black" end1="none" y2="40" antialias="false" length1="1.5"/>
+        <text x="-20" font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="270" text="PINO 1" color="#000000" y="30"/>
+        <text x="0" font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="270" text="PINO 4" color="#000000" y="30"/>
+        <text x="20" font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="270" text="PINO 2" color="#000000" y="30"/>
+        <text x="40" font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="270" text="PINO 6" color="#000000" y="30"/>
+        <text x="60" font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="270" text="PINO 41" color="#000000" y="30"/>
+        <text x="80" font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="270" text="SI-COM +" color="#000000" y="-10"/>
+        <line x2="62.5" x1="77" length2="1.5" end2="none" y1="-50" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y2="-50" antialias="false" length1="1.5"/>
+        <circle x="77.76" diameter="4.47" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" y="-52.24"/>
+        <circle x="-122.24" diameter="4.47" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" y="-52.24"/>
+        <text x="40" font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="270" text="SIG 2" color="#000000" y="-20"/>
+        <text x="0" font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="270" text="PULS 2" color="#000000" y="-20"/>
+        <text x="20" font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="270" text="OPC 2" color="#000000" y="-20"/>
+        <line x2="-117" x1="-103" length2="1.5" end2="none" y1="-50" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y2="-50" antialias="false" length1="1.5"/>
+        <circle x="-102.24" diameter="4.47" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" y="-52.24"/>
+        <line x2="-137" x1="-123" length2="1.5" end2="none" y1="-50" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y2="-50" antialias="false" length1="1.5"/>
+        <circle x="-162.24" diameter="4.47" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" y="47.76"/>
+        <circle x="-162.24" diameter="4.47" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" y="-52.24"/>
+        <circle x="-182.24" diameter="4.47" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" y="47.76"/>
+        <circle x="-142.24" diameter="4.47" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" y="47.76"/>
+        <circle x="37.76" diameter="4.47" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" y="-52.24"/>
+        <circle x="57.76" diameter="4.47" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" y="-52.24"/>
+        <circle x="-202.24" diameter="4.47" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y="-52.24"/>
+        <line x2="-157" x1="-143" length2="1.5" end2="none" y1="-50" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y2="-50" antialias="false" length1="1.5"/>
+        <circle x="-142.24" diameter="4.47" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" y="-52.24"/>
+        <circle x="-2.24" diameter="4.47" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" y="-52.24"/>
+        <circle x="-22.24" diameter="4.47" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" y="-52.24"/>
+        <circle x="17.76" diameter="4.47" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" y="-52.24"/>
+        <circle x="-182.24" diameter="4.47" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" y="-52.24"/>
+        <circle x="-202.24" diameter="4.47" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" y="47.76"/>
+        <line x2="-198" x1="-202" length2="1.5" end2="none" y1="27" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y2="27" antialias="false" length1="1.5"/>
+        <line x2="-199" x1="-201" length2="1.5" end2="none" y1="25" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y2="25" antialias="false" length1="1.5"/>
+        <dynamic_text frame="false" uuid="{a9316029-31e2-494c-8a08-8a13a4480e3e}" x="-218" z="38" text_from="ElementInfo" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" keep_visual_rotation="false" text_width="-1" Valignment="AlignTop" Halignment="AlignLeft" y="-19.5">
+            <text></text>
+            <info_name>manufacturer</info_name>
+        </dynamic_text>
+        <line x2="-196" x1="-204" length2="1.5" end2="none" y1="29" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y2="29" antialias="false" length1="1.5"/>
+        <line x2="-200" x1="-200" length2="1.5" end2="none" y1="46" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y2="30" antialias="false" length1="1.5"/>
+        <line x2="-198" x1="-202" length2="1.5" end2="none" y1="-29" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y2="-29" antialias="false" length1="1.5"/>
+        <line x2="-199" x1="-201" length2="1.5" end2="none" y1="-27" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y2="-27" antialias="false" length1="1.5"/>
+        <line x2="-196" x1="-204" length2="1.5" end2="none" y1="-31" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y2="-31" antialias="false" length1="1.5"/>
+        <line x2="-200" x1="-200" length2="1.5" end2="none" y1="-31" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y2="-46" antialias="false" length1="1.5"/>
+        <dynamic_text frame="false" uuid="{20daba77-83d1-4d06-b017-8462145e55a8}" x="-109" z="47" text_from="ElementInfo" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" keep_visual_rotation="false" text_width="-1" Valignment="AlignTop" Halignment="AlignLeft" y="-27.5">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line x2="-220" x1="-203" length2="1.5" end2="none" y1="-50" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y2="-50" antialias="false" length1="1.5"/>
+        <line x2="-220" x1="-220" length2="1.5" end2="none" y1="-50" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y2="50" antialias="false" length1="1.5"/>
+        <line x2="-203" x1="-220" length2="1.5" end2="none" y1="50" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y2="50" antialias="false" length1="1.5"/>
+        <dynamic_text frame="false" uuid="{15bfef51-c8d1-46fd-905e-82335d2f54c0}" x="-110" z="52" text_from="UserText" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="270" keep_visual_rotation="false" text_width="-1" Valignment="AlignTop" Halignment="AlignLeft" y="-20">
+            <text>L2C</text>
+        </dynamic_text>
+        <dynamic_text frame="false" uuid="{15bfef51-c8d1-46fd-905e-82335d2f54c0}" x="-150" z="52" text_from="UserText" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="270" keep_visual_rotation="false" text_width="-1" Valignment="AlignTop" Halignment="AlignLeft" y="-20">
+            <text>T/L3</text>
+        </dynamic_text>
+        <line x2="-183" x1="-197" length2="1.5" end2="none" y1="50" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y2="50" antialias="false" length1="1.5"/>
+        <line x2="-163" x1="-177" length2="1.5" end2="none" y1="50" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y2="50" antialias="false" length1="1.5"/>
+        <line x2="-143" x1="-157" length2="1.5" end2="none" y1="50" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y2="50" antialias="false" length1="1.5"/>
+        <line x2="105" x1="-137.5" length2="1.5" end2="none" y1="50" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y2="50" antialias="false" length1="1.5"/>
+        <line x2="105.5" x1="105.5" length2="1.5" end2="none" y1="50" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y2="-50" antialias="false" length1="1.5"/>
+        <line x2="83" x1="105" length2="1.5" end2="none" y1="-50" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y2="-50" antialias="false" length1="1.5"/>
+        <line x2="43" x1="57" length2="1.5" end2="none" y1="-50" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y2="-50" antialias="false" length1="1.5"/>
+        <line x2="37" x1="23" length2="1.5" end2="none" y1="-50" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y2="-50" antialias="false" length1="1.5"/>
+        <line x2="17" x1="3.5" length2="1.5" end2="none" y1="-50" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y2="-50" antialias="false" length1="1.5"/>
+        <line x2="-17.5" x1="-3" length2="1.5" end2="none" y1="-50" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y2="-50" antialias="false" length1="1.5"/>
+        <line x2="-97" x1="-23" length2="1.5" end2="none" y1="-50" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y2="-50" antialias="false" length1="1.5"/>
+        <line x2="-177" x1="-163" length2="1.5" end2="none" y1="-50" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y2="-50" antialias="false" length1="1.5"/>
+        <line x2="-197" x1="-183" length2="1.5" end2="none" y1="-50" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y2="-50" antialias="false" length1="1.5"/>
+        <text x="-20" font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="270" text="OPC 1" color="#000000" y="-20"/>
+        <text x="80" font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="270" text="PINO 7" color="#000000" y="30"/>
+        <line x2="-30" x1="-30" length2="1.5" end2="none" y1="-45" style="line-style:dotted;line-weight:normal;filling:none;color:black" end1="none" y2="40" antialias="false" length1="1.5"/>
+        <line x2="-30" x1="90" length2="1.5" end2="none" y1="40" style="line-style:dotted;line-weight:normal;filling:none;color:black" end1="none" y2="40" antialias="false" length1="1.5"/>
+        <dynamic_text frame="false" uuid="{f9af8af4-2dd3-4b4e-8d5f-0f3659e30717}" x="-188.5" z="123" text_from="UserText" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="270" keep_visual_rotation="false" text_width="-1" Valignment="AlignTop" Halignment="AlignLeft" y="50">
+            <text>U/T1</text>
+        </dynamic_text>
+        <dynamic_text frame="false" uuid="{b460eae9-6082-4b42-8080-1024c83bd6ed}" x="-189.5" z="124" text_from="UserText" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="270" keep_visual_rotation="false" text_width="-1" Valignment="AlignTop" Halignment="AlignLeft" y="-19">
+            <text>R/L1</text>
+        </dynamic_text>
+        <dynamic_text frame="false" uuid="{e61f0de2-7d92-45ee-bd0f-1040b24674dc}" x="-149" z="125" text_from="UserText" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="270" keep_visual_rotation="false" text_width="-1" Valignment="AlignTop" Halignment="AlignLeft" y="49">
+            <text>W/T3</text>
+        </dynamic_text>
+        <dynamic_text frame="false" uuid="{b818290c-5859-4a40-bcbc-479209211f47}" x="-169.5" z="126" text_from="UserText" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="270" keep_visual_rotation="false" text_width="-1" Valignment="AlignTop" Halignment="AlignLeft" y="50">
+            <text>V/T2</text>
+        </dynamic_text>
+        <dynamic_text frame="false" uuid="{75d25eaf-b156-49db-b123-310f5cc468c3}" x="-169.5" z="127" text_from="UserText" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="270" keep_visual_rotation="false" text_width="-1" Valignment="AlignTop" Halignment="AlignLeft" y="-20">
+            <text>S/L2</text>
+        </dynamic_text>
+        <dynamic_text frame="false" uuid="{75d25eaf-b156-49db-b123-310f5cc468c3}" x="-129" z="127" text_from="UserText" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="270" keep_visual_rotation="false" text_width="-1" Valignment="AlignTop" Halignment="AlignLeft" y="-20">
+            <text>L1C</text>
+        </dynamic_text>
+        <dynamic_text frame="false" uuid="{92b334fb-b0ac-4315-adab-f9c8f718032e}" x="-220" z="128" text_from="ElementInfo" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" keep_visual_rotation="false" text_width="-1" Valignment="AlignTop" Halignment="AlignLeft" y="-5">
+            <text></text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <terminal uuid="{40799b21-355a-4153-b8e5-7f7263c3bb69}" x="80" type="Generic" name="" orientation="n" y="-50"/>
+        <terminal uuid="{d4820d1d-863b-4988-9f7c-340c72cc3c6f}" x="60" type="Generic" name="" orientation="n" y="-50"/>
+        <terminal uuid="{cf7124d6-f8fc-4978-acb3-b5e9816d52d2}" x="40" type="Generic" name="" orientation="n" y="-50"/>
+        <terminal uuid="{18a33c75-57c4-4f71-9bc6-f7639e2ee384}" x="-200" type="Generic" name="" orientation="s" y="50"/>
+        <terminal uuid="{b0817b7a-3219-48dc-8759-b37a8271e0b3}" x="-140" type="Generic" name="" orientation="s" y="50"/>
+        <terminal uuid="{a4df80df-e7f4-4460-81ca-aa6bc9df4a88}" x="-200" type="Generic" name="" orientation="n" y="-50"/>
+        <terminal uuid="{b601db2e-f0f6-49bc-b52a-114e9d7da795}" x="-100" type="Generic" name="" orientation="n" y="-51"/>
+        <terminal uuid="{02529838-1243-4f43-996c-d952493ea60d}" x="-120" type="Generic" name="" orientation="n" y="-50"/>
+        <terminal uuid="{ef51dda8-e019-48e7-a72e-a7cb25e0d0cf}" x="-20" type="Generic" name="" orientation="n" y="-50"/>
+        <terminal uuid="{a88b65e0-dacd-4425-a761-a518dd92721e}" x="0" type="Generic" name="" orientation="n" y="-50"/>
+        <terminal uuid="{7003e85a-3b89-4866-9c98-fb05d0dc8828}" x="-180" type="Generic" name="" orientation="n" y="-50"/>
+        <terminal uuid="{eca92029-c3fd-4005-86ec-0fd119972643}" x="-160" type="Generic" name="" orientation="s" y="50"/>
+        <terminal uuid="{41936943-131a-4daf-b6b7-269e18c1ec79}" x="20" type="Generic" name="" orientation="n" y="-50"/>
+        <terminal uuid="{a44fed46-4f01-4c62-b127-c60ae858693a}" x="-180" type="Generic" name="" orientation="s" y="50"/>
+        <terminal uuid="{0a08b199-6e78-4abd-a628-71221f2cdb3b}" x="-160" type="Generic" name="" orientation="n" y="-50"/>
+        <terminal uuid="{3e9136e4-542d-4ba1-b66f-fd2a4f6d9f06}" x="-140" type="Generic" name="" orientation="n" y="-50"/>
+    </description>
+</definition>

@@ -1,0 +1,34 @@
+<definition height="50" version="0.100.0" type="element" hotspot_x="34" width="70" link_type="simple" hotspot_y="38">
+    <uuid uuid="{cce9100f-04a4-4693-a16e-e75d587de44d}"/>
+    <names>
+        <name lang="ar">مضخّة بتدفق ثابت</name>
+        <name lang="cs">Vodní čerpadlo se stálým výkonem</name>
+        <name lang="en">Fixed Displacement hydraulic pump</name>
+        <name lang="es">Bomba hidráulica de desplazamiento fijo</name>
+        <name lang="fr">Pompe debit fixe</name>
+        <name lang="it">Pompa a portata fissa</name>
+        <name lang="nl">Pomp vast</name>
+        <name lang="pl">Pompa o stałej wydajności i jednym kierunku tłoczenia</name>
+    </names>
+    <elementInformations/>
+    <informations>Author: The QElectroTech team&#xd;
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <dynamic_text Halignment="AlignLeft" z="1" Valignment="AlignTop" uuid="{9ff5b6eb-b60a-4bca-be46-ab51730b62ff}" font="Sans Serif,8,-1,5,50,0,0,0,0,0" keep_visual_rotation="false" x="10.77" frame="false" text_from="ElementInfo" text_width="-1" y="-21.06" rotation="0">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <ellipse style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" height="20.7" width="22.8" x="-12.03" y="-34"/>
+        <line x1="-0.62" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" end1="none" length2="1.5" y2="-8.12" end2="none" y1="-13.3" x2="-0.62"/>
+        <rect style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" height="15.53" width="34.2" rx="0" ry="0" x="-17.73" y="-8.12"/>
+        <polygon x1="-4.62" x3="9.63" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y3="-0.36" y2="5.33" y1="-6.06" x2="-4.62"/>
+        <dynamic_text Halignment="AlignLeft" z="10" Valignment="AlignTop" uuid="{54cd4135-361e-4b6a-95d2-e9d5eee743dc}" font="Sans Serif,5,-1,5,50,0,0,0,0,0,normal" keep_visual_rotation="false" x="-12.03" frame="false" text_from="ElementInfo" text_width="-1" y="-26.24" rotation="0">
+            <text></text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <line x1="-18" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" end1="none" length2="1.5" y2="0" end2="none" y1="0" x2="-30"/>
+        <line x1="16" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" end1="none" length2="1.5" y2="0" end2="none" y1="0" x2="30"/>
+        <terminal name="" orientation="e" type="Generic" uuid="{b31ade34-5793-4ce2-898a-5900631aa6d4}" x="30" y="0"/>
+        <terminal name="" orientation="w" type="Generic" uuid="{5a114086-7948-4d66-ad56-859d4ea42cbf}" x="-30" y="0"/>
+    </description>
+</definition>

@@ -1,0 +1,14 @@
+<definition height="50" type="element" hotspot_x="4" link_type="thumbnail" version="0.100.0" width="40" hotspot_y="25">
+    <uuid uuid="{52580046-2c5a-4875-83f2-f014f927f896}"/>
+    <names>
+        <name lang="pt">Cota de informação</name>
+    </names>
+    <elementInformations/>
+    <informations/>
+    <description>
+        <line y2="20" x2="0" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:red" end1="none" y1="-20" x1="0" length1="1.5"/>
+        <polygon y2="0" x2="0" antialias="false" style="line-style:normal;line-weight:normal;filling:red;color:red" y1="10" y3="-10" x3="20" x1="20"/>
+        <line y2="0" x2="30" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:red" end1="none" y1="0" x1="21" length1="1.5"/>
+        <terminal type="Generic" x="30" y="0" name="" uuid="{80e9d1ed-88e5-4e98-8d54-ce15e522feaf}" orientation="e"/>
+    </description>
+</definition>

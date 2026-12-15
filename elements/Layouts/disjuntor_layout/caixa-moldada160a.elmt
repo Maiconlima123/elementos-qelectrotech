@@ -1,0 +1,56 @@
+<definition version="0.100.0" width="110" height="170" hotspot_x="56" link_type="simple" hotspot_y="88" type="element">
+    <uuid uuid="{10eba915-79f0-4e4c-bd1f-8cb6fe1d1953}"/>
+    <names>
+        <name lang="pt">Disjuntor caixa moldada 160A</name>
+    </names>
+    <elementInformations/>
+    <informations></informations>
+    <description>
+        <rect antialias="false" width="105.751" height="161.631" x="-54.2208" rx="0" y="-83.6903" ry="0" style="line-style:normal;line-weight:normal;filling:gray;color:black"/>
+        <rect antialias="false" width="101.835" height="87.7998" x="-52.2623" rx="0" y="-47.7424" ry="0" style="line-style:normal;line-weight:normal;filling:HTMLGraySilver;color:black"/>
+        <dynamic_text text_from="ElementInfo" Halignment="AlignLeft" uuid="{21632dd6-37f0-4525-99f0-a44211221eb1}" text_width="-1" z="3" rotation="0" keep_visual_rotation="false" Valignment="AlignTop" x="-55" y="-114" frame="false" font="Sans Serif,9,-1,5,50,0,0,0,0,0">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <arc start="-120" antialias="true" width="21.5419" height="21.9498" x="-12.116" y="54.9936" style="line-style:normal;line-weight:thin;filling:none;color:black" angle="-300"/>
+        <arc start="-120" antialias="true" width="21.5419" height="21.9498" x="23.1345" y="54.9936" style="line-style:normal;line-weight:thin;filling:none;color:black" angle="-300"/>
+        <arc start="-120" antialias="true" width="21.5419" height="21.9498" x="-47.3665" y="54.9936" style="line-style:normal;line-weight:thin;filling:none;color:black" angle="-300"/>
+        <line x2="4.53021" length1="1.5" y1="-84.1692" y2="-80.1783" end1="none" antialias="false" end2="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="4.53021"/>
+        <line x2="28.0306" length1="1.5" y1="-84.1692" y2="-80.1783" end1="none" antialias="false" end2="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="28.0306"/>
+        <line x2="-7.22012" length1="1.5" y1="-84.1692" y2="-80.1783" end1="none" antialias="false" end2="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="-7.22012"/>
+        <line x2="39.7806" length1="1.5" y1="-84.1692" y2="-80.1783" end1="none" antialias="false" end2="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="39.7806"/>
+        <line x2="-30.7204" length1="1.5" y1="-84.1692" y2="-80.1783" end1="none" antialias="false" end2="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="-30.7204"/>
+        <arc start="60" antialias="true" width="21.5419" height="21.9498" x="23.1345" y="-82.6924" style="line-style:normal;line-weight:thin;filling:none;color:black" angle="-300"/>
+        <arc start="60" antialias="true" width="21.5419" height="21.9498" x="-12.116" y="-82.6924" style="line-style:normal;line-weight:thin;filling:none;color:black" angle="-300"/>
+        <line x2="44.8634" length1="1.5" y1="-13.8814" y2="-13.8814" end1="none" antialias="false" end2="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:white" x1="-44.0342"/>
+        <rect antialias="false" width="19.5836" height="23.9455" x="-10.1368" rx="0" y="-11.8859" ry="0" style="line-style:normal;line-weight:normal;filling:black;color:black"/>
+        <ellipse antialias="true" width="13.7085" height="13.9681" x="27.0511" y="58.9844" style="line-style:normal;line-weight:normal;filling:white;color:black"/>
+        <ellipse antialias="true" width="13.7085" height="13.9681" x="-43.4497" y="58.9844" style="line-style:normal;line-weight:normal;filling:white;color:black"/>
+        <ellipse antialias="true" width="13.7085" height="13.9681" x="-8.19925" y="58.9844" style="line-style:normal;line-weight:normal;filling:white;color:black"/>
+        <ellipse antialias="true" width="13.7085" height="13.9681" x="-43.4497" y="-78.7014" style="line-style:normal;line-weight:normal;filling:white;color:black"/>
+        <ellipse antialias="true" width="13.7085" height="13.9681" x="27.0511" y="-78.7014" style="line-style:normal;line-weight:normal;filling:white;color:black"/>
+        <ellipse antialias="true" width="13.7085" height="13.9681" x="-8.19925" y="-78.7014" style="line-style:normal;line-weight:normal;filling:white;color:black"/>
+        <line x2="4.53021" length1="1.5" y1="65.9685" y2="65.9685" end1="none" antialias="false" end2="none" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-7.22012"/>
+        <line x2="39.7806" length1="1.5" y1="65.9685" y2="65.9685" end1="none" antialias="false" end2="none" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="28.0306"/>
+        <line x2="-30.7204" length1="1.5" y1="65.9685" y2="65.9685" end1="none" antialias="false" end2="none" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-42.4705"/>
+        <line x2="33.9056" length1="1.5" y1="61.8864" y2="69.8919" end1="none" antialias="false" end2="none" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="33.9056"/>
+        <line x2="-1.34501" length1="1.5" y1="61.8864" y2="69.8919" end1="none" antialias="false" end2="none" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-1.34501"/>
+        <line x2="-36.5954" length1="1.5" y1="61.8864" y2="69.8919" end1="none" antialias="false" end2="none" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-36.5954"/>
+        <line x2="39.7806" length1="1.5" y1="-71.7177" y2="-71.7177" end1="none" antialias="false" end2="none" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="28.0306"/>
+        <line x2="-30.7204" length1="1.5" y1="-71.7177" y2="-71.7177" end1="none" antialias="false" end2="none" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-42.4705"/>
+        <line x2="4.53021" length1="1.5" y1="-71.7177" y2="-71.7177" end1="none" antialias="false" end2="none" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-7.22012"/>
+        <line x2="-36.5954" length1="1.5" y1="-75.7086" y2="-67.7267" end1="none" antialias="false" end2="none" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-36.5954"/>
+        <line x2="-1.34501" length1="1.5" y1="-75.7086" y2="-67.7267" end1="none" antialias="false" end2="none" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-1.34501"/>
+        <line x2="33.9056" length1="1.5" y1="-75.7086" y2="-67.7267" end1="none" antialias="false" end2="none" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="33.9056"/>
+        <line x2="-8.17845" length1="1.5" y1="4.07779" y2="8.06854" end1="none" antialias="false" end2="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:white" x1="-8.17845"/>
+        <line x2="-3.84969" length1="1.5" y1="6.07307" y2="6.07307" end1="none" antialias="false" end2="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:white" x1="-4.49146"/>
+        <ellipse antialias="true" width="3.91672" height="3.99091" x="-0.345007" y="4.07779" style="line-style:normal;line-weight:thin;filling:none;color:white"/>
+        <polygon x2="7.48842" closed="false" y1="4.07779" y2="8.06854" antialias="false" x4="4.86047" x5="4.86047" y5="8.06854" y3="4.07779" y4="8.06854" style="line-style:normal;line-weight:thin;filling:none;color:white" x3="4.86047" x1="7.48842"/>
+        <dynamic_text text_from="UserText" Halignment="AlignLeft" uuid="{bec6a6be-042e-4ac8-962d-c0dd434f21b9}" text_width="-1" z="59" rotation="0" keep_visual_rotation="false" Valignment="AlignTop" x="-48.3455" y="-49.7675" frame="false" font="Sans Serif,4,-1,5,25,0,0,0,0,0">
+            <text>_A</text>
+        </dynamic_text>
+        <rect antialias="false" width="30" height="5.98634" x="-15" rx="2.99317" y="-15.8768" ry="2.99317" style="line-style:normal;line-weight:thin;filling:black;color:white"/>
+        <arc start="60" antialias="true" width="21.5419" height="21.9498" x="-47.3665" y="-82.6924" style="line-style:normal;line-weight:thin;filling:none;color:black" angle="-300"/>
+        <line x2="-42.4705" length1="1.5" y1="-84.1692" y2="-80.1783" end1="none" antialias="false" end2="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="-42.4705"/>
+    </description>
+</definition>

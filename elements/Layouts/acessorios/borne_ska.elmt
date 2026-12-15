@@ -1,0 +1,29 @@
+<definition link_type="thumbnail" height="50" version="0.100.0" type="element" hotspot_y="25" hotspot_x="6" width="20">
+    <uuid uuid="{f5157843-a694-4a48-bf2f-3f7adb3ac1ca}"/>
+    <names>
+        <name lang="pt">Borne SKA / SIEMENS</name>
+    </names>
+    <elementInformations/>
+    <informations/>
+    <description>
+        <rect rx="0" antialias="false" height="46" style="line-style:normal;line-weight:thin;filling:HTMLGraySlateGray;color:black" ry="0" y="-23" width="7" x="0"/>
+        <dynamic_text text_width="-1" rotation="270" uuid="{b96ddaf4-2da5-4443-aed8-8933dd2fca18}" z="1" Valignment="AlignTop" Halignment="AlignLeft" y="128.29" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" keep_visual_rotation="true" frame="false" text_from="ElementInfo" x="-4">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <rect rx="0" antialias="false" height="8" style="line-style:normal;line-weight:thin;filling:lightgray;color:black" ry="0" y="-3.78" width="6" x="0.41"/>
+        <line x1="3.41" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="3.41" length1="1.5" end1="none" end2="none" y1="-13.21" y2="-10.22"/>
+        <line x1="2.45" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="4.37" length1="1.5" end1="none" end2="none" y1="11" y2="11"/>
+        <line x1="2.45" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="4.37" length1="1.5" end1="none" end2="none" y1="-11.72" y2="-11.72"/>
+        <ellipse antialias="true" height="3.97" style="line-style:normal;line-weight:normal;filling:none;color:black" y="10.03" width="2.97" x="1.96"/>
+        <line x1="1" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="5.82" length1="1.5" end1="none" end2="none" y1="-20.97" y2="-20.97"/>
+        <line x1="1" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="5.82" length1="1.5" end1="none" end2="none" y1="21.24" y2="21.24"/>
+        <line x1="1.24" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="5.82" length1="1.5" end1="none" end2="none" y1="16.63" y2="16.63"/>
+        <line x1="1.24" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="5.82" length1="1.5" end1="none" end2="none" y1="-16.8" y2="-16.8"/>
+        <ellipse antialias="true" height="3.97" style="line-style:normal;line-weight:normal;filling:none;color:black" y="-13.68" width="2.97" x="1.96"/>
+        <line x1="3.41" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:white" length2="1.5" x2="3.41" length1="1.5" end1="none" end2="none" y1="-1.42" y2="1.57"/>
+        <line x1="2.45" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:white" length2="1.5" x2="4.37" length1="1.5" end1="none" end2="none" y1="0.07" y2="0.07"/>
+        <ellipse antialias="true" height="4" style="line-style:normal;line-weight:normal;filling:none;color:black" y="-1.9" width="3" x="1.95"/>
+        <line x1="3.45" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="3.45" length1="1.5" end1="none" end2="none" y1="10.6" y2="13.44"/>
+    </description>
+</definition>

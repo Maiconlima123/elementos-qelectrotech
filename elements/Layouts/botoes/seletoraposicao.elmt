@@ -1,0 +1,46 @@
+<definition height="30" hotspot_y="15" type="element" link_type="thumbnail" width="30" hotspot_x="14" version="0.100.0">
+    <uuid uuid="{60f39834-4688-4f9b-a026-41a60247d1ed}"/>
+    <names>
+        <name lang="nl">Knop draai stand 1</name>
+        <name lang="pl">Łącznik obrotowy w pozycji prawej</name>
+        <name lang="it">Pulsante rotativo - lato</name>
+        <name lang="en">Turning button side</name>
+        <name lang="de">Knebelschalter rechts</name>
+        <name lang="fr">Bouton tournant coté</name>
+        <name lang="cs">Otočný ovladač v pravé pozici</name>
+        <name lang="ar">زرّ دوّار جنب</name>
+        <name lang="el">Περιστροφικός διακόπτης, δεξιά</name>
+    </names>
+    <kindInformations/>
+    <elementInformations/>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <ellipse height="26.2791" y="-13.2791" style="line-style:normal;line-weight:normal;filling:black;color:black" x="-12.2946" width="25.9647" antialias="true"/>
+        <dynamic_text y="16" z="2" Halignment="AlignLeft" uuid="{f43b8f2e-3cd0-4e1b-b84a-032126463314}" Valignment="AlignTop" text_width="-1" x="-20" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" font="Sans Serif,6,-1,5,50,0,0,0,0,0">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text y="-36" z="2" Halignment="AlignLeft" uuid="{f43b8f2e-3cd0-4e1b-b84a-032126463314}" Valignment="AlignTop" text_width="-1" x="-22" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" font="Sans Serif,6,-1,5,50,0,0,0,0,0">
+            <text></text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <ellipse height="23.8901" y="-12.0846" style="line-style:normal;line-weight:thin;filling:gray;color:black" x="-11.1144" width="23.6043" antialias="true"/>
+        <line length1="1.5" x1="-5.21334" length2="1.5" end2="none" x2="4.81848" end1="none" y1="8.81923" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="-1.33406" antialias="false"/>
+        <line length1="1.5" x1="-5.80344" length2="1.5" end2="none" x2="4.81848" end1="none" y1="8.81923" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="-1.93131" antialias="false"/>
+        <line length1="1.5" x1="-5.80344" length2="1.5" end2="none" x2="4.22838" end1="none" y1="8.22198" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="-1.93131" antialias="false"/>
+        <line length1="1.5" x1="-6.39355" length2="1.5" end2="none" x2="4.22838" end1="none" y1="8.22198" style="line-style:normal;line-weight:normal;filling:none;color:white" y2="-2.52856" antialias="false"/>
+        <line length1="1.5" x1="-6.39355" length2="1.5" end2="none" x2="3.63827" end1="none" y1="7.62473" style="line-style:normal;line-weight:normal;filling:none;color:white" y2="-2.52856" antialias="false"/>
+        <line length1="1.5" x1="-6.98366" length2="1.5" end2="none" x2="3.04816" end1="none" y1="7.02748" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="-3.12582" antialias="false"/>
+        <line length1="1.5" x1="-6.98366" length2="1.5" end2="none" x2="3.63827" end1="none" y1="7.62473" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="-3.12582" antialias="false"/>
+        <line length1="1.5" x1="-7.57376" length2="1.5" end2="none" x2="3.04816" end1="none" y1="7.02748" style="line-style:normal;line-weight:normal;filling:none;color:white" y2="-3.72307" antialias="false"/>
+        <line length1="1.5" x1="-8.16387" length2="1.5" end2="none" x2="2.45805" end1="none" y1="6.43022" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="-4.32032" antialias="false"/>
+        <line length1="1.5" x1="-7.57376" length2="1.5" end2="none" x2="2.45805" end1="none" y1="6.43022" style="line-style:normal;line-weight:normal;filling:none;color:white" y2="-3.72307" antialias="false"/>
+        <line length1="1.5" x1="-8.16387" length2="1.5" end2="none" x2="1.86795" end1="none" y1="5.83297" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="-4.32032" antialias="false"/>
+        <line length1="1.5" x1="1.86795" length2="1.5" end2="none" x2="5.40859" end1="none" y1="-4.91757" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="-1.33406" antialias="false"/>
+        <line length1="1.5" x1="-5.21334" length2="1.5" end2="none" x2="10.1294" end1="none" y1="9.41649" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="-6.11208" antialias="false"/>
+        <line length1="1.5" x1="-8.75398" length2="1.5" end2="none" x2="6.5888" end1="none" y1="5.83297" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="-9.69559" antialias="false"/>
+        <line length1="1.5" x1="-8.75398" length2="1.5" end2="none" x2="-5.21334" end1="none" y1="5.83297" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="9.41649" antialias="false"/>
+        <line length1="1.5" x1="6.5888" length2="1.5" end2="none" x2="10.1294" end1="none" y1="-9.69559" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="-6.11208" antialias="false"/>
+    </description>
+</definition>

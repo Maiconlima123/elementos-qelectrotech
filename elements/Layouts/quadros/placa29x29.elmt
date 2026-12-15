@@ -1,0 +1,15 @@
+<definition height="300" version="0.100.0" link_type="thumbnail" type="element" width="300" hotspot_y="149" hotspot_x="149">
+    <uuid uuid="{c06b2f7f-661a-439a-a3d8-180610bb61f1}"/>
+    <names>
+        <name lang="pt">placa de montagem 500x400</name>
+    </names>
+    <elementInformations>
+        <elementInformation show="1" name="description">Plaque pleine pour coffret Atlantic , Atlantic Inox et Marina hauteur 500 x largeur 400</elementInformation>
+        <elementInformation show="1" name="designation">036055</elementInformation>
+        <elementInformation show="1" name="manufacturer">Legrand</elementInformation>
+    </elementInformations>
+    <informations/>
+    <description>
+        <rect height="290" rx="0" antialias="false" y="-144" style="line-style:normal;line-weight:eleve;filling:HTMLBlueLightSteelBlue;color:black" width="295" ry="0" x="-147"/>
+    </description>
+</definition>

@@ -1,0 +1,62 @@
+<definition hotspot_x="76" hotspot_y="46" width="150" height="100" link_type="simple" type="element" version="0.100.0">
+    <uuid uuid="{82e56791-29f0-40f8-95c6-626c7cb8d3f2}"/>
+    <names>
+        <name lang="pt">MT 8071 IP</name>
+    </names>
+    <elementInformations/>
+    <informations></informations>
+    <description>
+        <circle style="line-style:normal;line-weight:normal;filling:gray;color:black" y="19" antialias="false" x="58" diameter="4"/>
+        <circle style="line-style:normal;line-weight:normal;filling:none;color:black" y="45" antialias="false" x="-41" diameter="2"/>
+        <circle style="line-style:normal;line-weight:normal;filling:gray;color:black" y="-2" antialias="false" x="58" diameter="4"/>
+        <circle style="line-style:normal;line-weight:normal;filling:none;color:black" y="45" antialias="false" x="-31" diameter="2"/>
+        <circle style="line-style:normal;line-weight:normal;filling:none;color:black" y="45" antialias="false" x="-1" diameter="2"/>
+        <text text="USB" color="#000000" y="38" rotation="0" x="26" font="Sans Serif,4,-1,5,50,0,0,0,0,0"/>
+        <circle style="line-style:normal;line-weight:normal;filling:gray;color:black" y="-22" antialias="false" x="58" diameter="4"/>
+        <text text="COM" color="#000000" y="30" rotation="0" x="54" font="Sans Serif,4,-1,5,50,0,0,0,0,0"/>
+        <text text="RUM" color="#000000" y="8" rotation="0" x="54" font="Sans Serif,4,-1,5,50,0,0,0,0,0"/>
+        <text text="+" color="#000000" y="39" rotation="0" x="-52" font="Sans Serif,5,-1,5,50,0,0,0,0,0"/>
+        <ellipse width="0.91" height="0.898883" style="line-style:normal;line-weight:normal;filling:none;color:black" y="34.5377" antialias="false" x="-1.435"/>
+        <ellipse width="0.91" height="0.898883" style="line-style:normal;line-weight:normal;filling:none;color:black" y="40.8298" antialias="false" x="0.385"/>
+        <text text="-" color="#000000" y="39" rotation="0" x="-41" font="Sans Serif,5,-1,5,50,0,0,0,0,0"/>
+        <text text="PE" color="#000000" y="39" rotation="0" x="-33" font="Sans Serif,5,-1,5,50,0,0,0,0,0"/>
+        <ellipse width="0.91" height="0.898883" style="line-style:normal;line-weight:normal;filling:none;color:black" y="36.3354" antialias="false" x="-1.435"/>
+        <text text="Serial1" color="#000000" y="40" rotation="0" x="-20" font="Sans Serif,4,-1,5,50,0,0,0,0,0"/>
+        <dynamic_text Halignment="AlignLeft" z="9" text_from="ElementInfo" y="-70" uuid="{e020607e-88bf-4e67-823f-5b10ff90150d}" rotation="0" Valignment="AlignTop" x="-50" frame="false" font="Sans Serif,4,-1,5,25,0,0,0,0,0" keep_visual_rotation="false" text_width="-1">
+            <text></text>
+            <info_name>manufacturer</info_name>
+        </dynamic_text>
+        <ellipse width="0.91" height="0.898883" style="line-style:normal;line-weight:normal;filling:none;color:black" y="38.1332" antialias="false" x="-1.435"/>
+        <ellipse width="0.91" height="0.898883" style="line-style:normal;line-weight:normal;filling:none;color:black" y="39.9309" antialias="false" x="-1.435"/>
+        <line y2="42.1782" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="41.7287" antialias="false" end2="none" x2="1.295" length2="1.5" x1="-2.345" end1="none"/>
+        <line y2="33.1893" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="33.6388" antialias="false" end2="none" x2="1.295" length2="1.5" x1="-2.345" end1="none"/>
+        <line y2="40.3804" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="34.9871" antialias="false" end2="none" x2="2.66" length2="1.5" x1="2.66" end1="none"/>
+        <rect width="100" height="60" rx="0" style="line-style:normal;line-weight:normal;filling:none;color:black" y="-30" antialias="false" ry="0" x="-50"/>
+        <dynamic_text Halignment="AlignLeft" z="26" text_from="ElementInfo" y="-40" uuid="{41ff577d-2aa2-4cf5-9fc4-979d6d78de82}" rotation="0" Valignment="AlignTop" x="-50" frame="false" font="Sans Serif,5,-1,5,50,0,0,0,0,0" keep_visual_rotation="false" text_width="-1">
+            <text></text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <dynamic_text Halignment="AlignLeft" z="32" text_from="ElementInfo" y="-105" uuid="{365785f9-50b1-4151-96ce-f2bcc2c01cd1}" rotation="0" Valignment="AlignTop" x="-90" frame="false" font="Sans Serif,9,-1,5,50,0,0,0,0,0" keep_visual_rotation="false" text_width="-1">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <rect width="21" height="4" rx="0" style="line-style:normal;line-weight:normal;filling:none;color:black" y="40" antialias="false" ry="0" x="19"/>
+        <line y2="42" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="42" antialias="false" end2="none" x2="22" length2="1.5" x1="37" end1="none"/>
+        <arc start="270" width="1.82" height="3.59553" style="line-style:normal;line-weight:normal;filling:none;color:black" y="38.5826" antialias="true" x="0.84" angle="90"/>
+        <arc start="0" width="2.73" height="2.69665" style="line-style:normal;line-weight:normal;filling:none;color:black" y="33.1893" antialias="true" x="-0.07" angle="90"/>
+        <arc start="90" width="0.91" height="1.79777" style="line-style:normal;line-weight:normal;filling:none;color:black" y="33.6388" antialias="true" x="-2.8" angle="90"/>
+        <arc start="180" width="0.91" height="1.79777" style="line-style:normal;line-weight:normal;filling:none;color:black" y="39.9309" antialias="true" x="-2.8" angle="90"/>
+        <line y2="40.8298" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="34.5377" antialias="false" end2="none" x2="-2.8" length2="1.5" x1="-2.8" end1="none"/>
+        <ellipse width="0.91" height="0.898883" style="line-style:normal;line-weight:normal;filling:none;color:black" y="33.6388" antialias="false" x="0.385"/>
+        <ellipse width="0.91" height="0.898883" style="line-style:normal;line-weight:normal;filling:none;color:black" y="35.4365" antialias="false" x="0.385"/>
+        <ellipse width="0.91" height="0.898883" style="line-style:normal;line-weight:normal;filling:none;color:black" y="37.2343" antialias="false" x="0.385"/>
+        <ellipse width="0.91" height="0.898883" style="line-style:normal;line-weight:normal;filling:none;color:black" y="39.0321" antialias="false" x="0.385"/>
+        <rect width="138" height="86" rx="3" style="line-style:normal;line-weight:normal;filling:none;color:black" y="-40" antialias="false" ry="3" x="-70"/>
+        <text text="PWR" color="#000000" y="-6" rotation="0" x="54" font="Sans Serif,4,-1,5,50,0,0,0,0,0"/>
+        <circle style="line-style:normal;line-weight:normal;filling:none;color:black" y="45" antialias="false" x="-51" diameter="2"/>
+        <terminal orientation="s" y="46" uuid="{a7016530-cb58-43a2-8b77-0b7439fe3cf1}" name="" type="Generic" x="-40"/>
+        <terminal orientation="s" y="46" uuid="{5b1dedfd-66a6-4fe4-98fb-7ffeb3d56965}" name="" type="Generic" x="-30"/>
+        <terminal orientation="s" y="45" uuid="{1bae391a-4b18-4db0-a5bb-a32e8c13217e}" name="" type="Generic" x="-50"/>
+        <terminal orientation="s" y="46" uuid="{3fbd03fb-8f2d-452d-aa3d-dbdb39d49134}" name="" type="Generic" x="0"/>
+    </description>
+</definition>

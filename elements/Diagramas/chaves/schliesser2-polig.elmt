@@ -1,0 +1,46 @@
+<definition height="50" hotspot_x="12" type="element" version="0.80" hotspot_y="24" link_type="slave" width="40">
+    <uuid uuid="{2fda644a-e40d-4033-9a63-5287858e0033}"/>
+    <names>
+        <name lang="eb">N/O contact 2 pole</name>
+        <name lang="de">Schliesser 2-polig</name>
+        <name lang="fr">Contact NO 2 pôles</name>
+    </names>
+    <kindInformations>
+        <kindInformation show="1" name="number">2</kindInformation>
+        <kindInformation show="1" name="type">simple</kindInformation>
+        <kindInformation show="1" name="state">NO</kindInformation>
+    </kindInformations>
+    <informations></informations>
+    <description>
+        <polygon x2="20" x3="14" x1="20" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="10" y3="-10" y1="16" antialias="true"/>
+        <line x2="20" x1="20" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="-9" end1="none" y1="-20" end2="none" antialias="false" length2="1.5"/>
+        <dynamic_text font="Sans Serif,9,-1,5,50,0,0,0,0,0" z="2" rotation="0" y="2" text_from="ElementInfo" x="-14" Halignment="AlignLeft" uuid="{662d5339-70f2-4357-aa6c-1a2f585e37a7}" text_width="-1" frame="false" Valignment="AlignTop">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text font="Sans Serif,9,-1,5,50,0,0,0,0,0" z="2" rotation="0" y="3.55" text_from="ElementInfo" x="-27.5" Halignment="AlignLeft" uuid="{662d5339-70f2-4357-aa6c-1a2f585e37a7}" text_width="-1" frame="false" Valignment="AlignTop">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <polygon x2="0" x3="-6" x1="0" closed="false" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="10" y3="-10" y1="20" antialias="true"/>
+        <line x2="0" x1="0" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="-9" end1="none" y1="-20" end2="none" antialias="false" length2="1.5"/>
+        <line x2="16" x1="-3" length1="1.5" style="line-style:dashed;line-weight:thin;filling:none;color:black" y2="0" end1="none" y1="0" end2="none" antialias="false" length2="1.5"/>
+        <line x2="-4" x1="16" length1="1.5" style="line-style:dotted;line-weight:normal;filling:none;color:black" y2="0" end1="none" y1="0" end2="none" antialias="false" length2="1.5"/>
+        <dynamic_text font="Sans Serif,5,-1,5,0,0,0,0,0,0,normal" z="11" rotation="0" y="-30" text_from="UserText" x="0" Halignment="AlignLeft" uuid="{26e8c076-549b-4ee2-9b0f-47d507e05286}" text_width="-1" frame="false" Valignment="AlignTop">
+            <text>_</text>
+        </dynamic_text>
+        <dynamic_text font="Sans Serif,5,-1,5,0,0,0,0,0,0,normal" z="11" rotation="0" y="-30" text_from="UserText" x="20" Halignment="AlignLeft" uuid="{26e8c076-549b-4ee2-9b0f-47d507e05286}" text_width="-1" frame="false" Valignment="AlignTop">
+            <text>_</text>
+        </dynamic_text>
+        <dynamic_text font="Sans Serif,5,-1,5,0,0,0,0,0,0,normal" z="11" rotation="0" y="6" text_from="UserText" x="0" Halignment="AlignLeft" uuid="{26e8c076-549b-4ee2-9b0f-47d507e05286}" text_width="-1" frame="false" Valignment="AlignTop">
+            <text>_</text>
+        </dynamic_text>
+        <dynamic_text font="Sans Serif,5,-1,5,0,0,0,0,0,0,normal" z="11" rotation="0" y="6" text_from="UserText" x="20" Halignment="AlignLeft" uuid="{26e8c076-549b-4ee2-9b0f-47d507e05286}" text_width="-1" frame="false" Valignment="AlignTop">
+            <text>_</text>
+        </dynamic_text>
+        <terminal y="-20" x="20" name="" uuid="{78c3f018-3675-4619-8e52-3d604a205397}" orientation="n"/>
+        <terminal y="20" x="20" name="" uuid="{c9a84a3b-6297-41c4-bb62-1a1750292469}" orientation="s"/>
+        <terminal y="-20" x="0" name="" uuid="{300b0674-dd78-4e4a-8691-c21ed8b30824}" orientation="n"/>
+        <terminal y="20" x="0" name="" uuid="{07055248-beec-40a9-8758-a90ed8fb7a1a}" orientation="s"/>
+    </description>
+</definition>

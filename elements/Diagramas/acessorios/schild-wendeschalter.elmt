@@ -1,0 +1,18 @@
+<definition width="60" hotspot_x="30" version="0.80" link_type="simple" hotspot_y="36" height="60" type="element">
+    <uuid uuid="{d7766627-3bfa-4c38-813f-5b3552351489}"/>
+    <names>
+        <name lang="de">schild wendeschalter</name>
+    </names>
+    <elementInformations/>
+    <informations></informations>
+    <description>
+        <rect antialias="false" rx="0" width="50" style="line-style:normal;line-weight:normal;filling:none;color:black" y="-30" x="-25" height="50" ry="0"/>
+        <circle antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" y="-10" diameter="20" x="-10"/>
+        <line length2="1.5" antialias="false" end1="none" x1="0" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-16" x2="0" end2="none" y2="-10"/>
+        <line length2="1.5" antialias="false" end1="none" x1="15" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-15" x2="10" end2="none" y2="-10"/>
+        <line length2="1.5" antialias="false" end1="none" x1="-15" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-15" x2="-10" end2="none" y2="-10"/>
+        <text text="1" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" color="#000000" y="-17" x="-20"/>
+        <text text="0" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" color="#000000" y="-19" x="-4"/>
+        <text text="2" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" color="#000000" y="-15" x="15"/>
+    </description>
+</definition>

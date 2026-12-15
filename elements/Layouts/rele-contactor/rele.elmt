@@ -1,0 +1,49 @@
+<definition height="160" type="element" hotspot_x="16" link_type="thumbnail" version="0.100.0" width="40" hotspot_y="73">
+    <uuid uuid="{af2d9a50-f22f-46c9-9db8-c4ff7d624e15}"/>
+    <names>
+        <name lang="PR">RELÉ DE INTERFACE SIEMENS LZS 24V</name>
+    </names>
+    <elementInformations>
+        <elementInformation show="1" name="manufacturer">Finder</elementInformation>
+    </elementInformations>
+    <description>
+        <rect height="153.63" antialias="false" style="line-style:normal;line-weight:normal;filling:HTMLGrayDarkSlateGray;color:black" x="-11" y="-70.24" rx="0" ry="0" width="30.24"/>
+        <text x="13" y="65" text="A1" color="#ffffff" rotation="0" font="Arial,3,-1,5,50,0,0,0,0,0,Normal"/>
+        <text x="14" y="-66" text="11" color="#ffffff" rotation="0" font="Arial,3,-1,5,50,0,0,0,0,0,Normal"/>
+        <text x="-10" y="65" text="A2" color="#ffffff" rotation="0" font="Arial,3,-1,5,50,0,0,0,0,0,Normal"/>
+        <text x="-10" y="-66" text="21" color="#ffffff" rotation="0" font="Arial,3,-1,5,50,0,0,0,0,0,Normal"/>
+        <text x="1" y="82" text="NC" color="#ffffff" rotation="0" font="Arial,3,-1,5,50,0,0,0,0,0,Normal"/>
+        <text x="-10" y="-49" text="24" color="#ffffff" rotation="0" font="Arial,3,-1,5,50,0,0,0,0,0,Normal"/>
+        <text x="1" y="-49" text="NO" color="#ffffff" rotation="0" font="Arial,3,-1,5,50,0,0,0,0,0,Normal"/>
+        <rect height="16.61" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" x="-11" y="-53.63" rx="0" ry="0" width="30.24"/>
+        <text x="14" y="82" text="12" color="#ffffff" rotation="0" font="Arial,3,-1,5,50,0,0,0,0,0,Normal"/>
+        <text x="14" y="-49.21" text="14" color="#ffffff" rotation="0" font="Arial,3,-1,5,50,0,0,0,0,0,Normal"/>
+        <text x="-10" y="82" text="22" color="#ffffff" rotation="0" font="Arial,3,-1,5,50,0,0,0,0,0,Normal"/>
+        <dynamic_text Valignment="AlignTop" text_from="ElementInfo" text_width="-1" x="-11" y="-22.49" Halignment="AlignLeft" frame="false" z="13" keep_visual_rotation="true" rotation="0" uuid="{00ca8780-3f70-4a4e-9cd9-888ff8f64ddf}" font="Sans Serif,9,-1,5,50,0,0,0,0,0">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <text x="-1" y="65" text="COIL" color="#ffffff" rotation="0" font="Arial,3,-1,5,50,0,0,0,0,0,Normal"/>
+        <rect height="16.61" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" x="-11" y="50.18" rx="0" ry="0" width="30.24"/>
+        <rect height="64.36" antialias="false" style="line-style:normal;line-weight:normal;filling:red;color:black" x="-7.64" y="-32.87" rx="0" ry="0" width="23.52"/>
+        <ellipse height="6.08" antialias="true" style="line-style:normal;line-weight:normal;filling:white;color:HTMLBrownCornsilk" x="-5.96" y="-65.08" width="6.72"/>
+        <ellipse height="5.86" antialias="true" style="line-style:normal;line-weight:normal;filling:white;color:HTMLBrownCornsilk" x="7.48" y="-64.86" width="6.72"/>
+        <ellipse height="6.65" antialias="true" style="line-style:normal;line-weight:normal;filling:white;color:HTMLBrownCornsilk" x="-5.96" y="-48.65" width="6.72"/>
+        <ellipse height="6.65" antialias="true" style="line-style:normal;line-weight:normal;filling:white;color:HTMLBrownCornsilk" x="7.48" y="-48.65" width="6.72"/>
+        <ellipse height="6.97" antialias="true" style="line-style:normal;line-weight:normal;filling:white;color:HTMLBrownCornsilk" x="-5.96" y="55" width="6.72"/>
+        <ellipse height="6.97" antialias="true" style="line-style:normal;line-weight:normal;filling:white;color:HTMLBrownCornsilk" x="7.48" y="55" width="6.72"/>
+        <ellipse height="6.18" antialias="true" style="line-style:normal;line-weight:normal;filling:white;color:HTMLBrownCornsilk" x="-5.96" y="72" width="6.72"/>
+        <ellipse height="6.18" antialias="true" style="line-style:normal;line-weight:normal;filling:white;color:HTMLBrownCornsilk" x="7.48" y="72" width="6.72"/>
+        <line y2="56.41" x2="-0.92" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="60.56" x1="-4.28" length1="1.5"/>
+        <line y2="73.02" x2="-0.92" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="77.17" x1="-4.28" length1="1.5"/>
+        <line y2="73.02" x2="12.52" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="77.17" x1="9.16" length1="1.5"/>
+        <line y2="56.41" x2="12.52" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="60.56" x1="9.16" length1="1.5"/>
+        <line y2="-47.4" x2="-0.92" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="-43.25" x1="-4.28" length1="1.5"/>
+        <line y2="-47.4" x2="12.52" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="-43.25" x1="9.16" length1="1.5"/>
+        <line y2="-64.01" x2="-0.92" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="-59.86" x1="-4.28" length1="1.5"/>
+        <line y2="-64.01" x2="12.52" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="-59.86" x1="9.16" length1="1.5"/>
+        <rect height="10.38" antialias="false" style="line-style:normal;line-weight:normal;filling:white;color:black" x="-7.64" y="35.65" rx="0" ry="0" width="23.52"/>
+        <ellipse height="3.95" antialias="false" style="line-style:normal;line-weight:normal;filling:red;color:red" x="7" y="40" width="3.84"/>
+        <text x="-1" y="-66" text="COM" color="#ffffff" rotation="0" font="Arial,3,-1,5,50,0,0,0,0,0,Normal"/>
+    </description>
+</definition>

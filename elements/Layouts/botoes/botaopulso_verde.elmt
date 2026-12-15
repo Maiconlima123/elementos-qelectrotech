@@ -1,0 +1,23 @@
+<definition height="30" hotspot_y="15" type="element" link_type="thumbnail" width="30" hotspot_x="15" version="0.100.0">
+    <uuid uuid="{9f7bf3c8-77be-4c67-87e9-cf50552171ef}"/>
+    <names>
+        <name lang="pt">Botão pulso Verde</name>
+    </names>
+    <kindInformations/>
+    <elementInformations/>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <ellipse height="25.7117" y="-12.8252" style="line-style:normal;line-weight:normal;filling:green;color:black" x="-12.8732" width="26.2232" antialias="true"/>
+        <dynamic_text y="16" z="2" Halignment="AlignLeft" uuid="{993de23c-8795-4a35-9397-21552421c6dc}" Valignment="AlignTop" text_width="-1" x="-20" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" font="Sans Serif,6,-1,5,50,0,0,0,0,0">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text y="-36" z="2" Halignment="AlignLeft" uuid="{993de23c-8795-4a35-9397-21552421c6dc}" Valignment="AlignTop" text_width="-1" x="-18" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" font="Sans Serif,6,-1,5,50,0,0,0,0,0">
+            <text></text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <ellipse height="16.362" y="-8.1503" style="line-style:normal;line-weight:normal;filling:HTMLGreenYellowGreen;color:black" x="-8.10532" width="16.6875" antialias="true"/>
+        <ellipse height="23.3743" y="-11.6564" style="line-style:normal;line-weight:normal;filling:none;color:black" x="-11.6812" width="23.8392" antialias="true"/>
+    </description>
+</definition>

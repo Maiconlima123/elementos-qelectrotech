@@ -1,0 +1,20 @@
+<definition link_type="thumbnail" height="40" version="0.100.0" type="element" hotspot_y="20" hotspot_x="5" width="110">
+    <uuid uuid="{d47caced-e2bc-4db4-8759-40ed93b628eb}"/>
+    <names>
+        <name lang="pt">Trilho DIM</name>
+    </names>
+    <elementInformations/>
+    <description>
+        <rect rx="0" antialias="false" height="36" style="line-style:normal;line-weight:normal;filling:HTMLGrayDimGray;color:HTMLGrayDimGray" ry="0" y="-18" width="100" x="0"/>
+        <rect rx="0" antialias="false" height="6" style="line-style:normal;line-weight:normal;filling:gray;color:gray" ry="0" y="-18" width="100" x="0"/>
+        <line x1="0" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="100" length1="1.5" end1="none" end2="none" y1="-12" y2="-12"/>
+        <line x1="0" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="100" length1="1.5" end1="none" end2="none" y1="-18" y2="-18"/>
+        <rect rx="0" antialias="false" height="6" style="line-style:normal;line-weight:normal;filling:gray;color:gray" ry="0" y="12" width="100" x="0"/>
+        <line x1="0" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="100" length1="1.5" end1="none" end2="none" y1="18" y2="18"/>
+        <line x1="0" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="100" length1="1.5" end1="none" end2="none" y1="12" y2="12"/>
+        <rect rx="6" antialias="false" height="5" style="line-style:normal;line-weight:normal;filling:white;color:black" ry="2" y="-3" width="12" x="31.5"/>
+        <rect rx="6" antialias="false" height="5" style="line-style:normal;line-weight:normal;filling:white;color:black" ry="2" y="-3" width="12" x="56.5"/>
+        <rect rx="6" antialias="false" height="5" style="line-style:normal;line-weight:normal;filling:white;color:black" ry="2" y="-3" width="12" x="6.5"/>
+        <rect rx="6" antialias="false" height="5" style="line-style:normal;line-weight:normal;filling:white;color:black" ry="2" y="-3" width="12" x="81.5"/>
+    </description>
+</definition>

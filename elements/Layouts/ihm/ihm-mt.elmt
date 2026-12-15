@@ -1,0 +1,23 @@
+<definition height="300" type="element" hotspot_x="205" link_type="thumbnail" version="0.100.0" width="410" hotspot_y="145">
+    <uuid uuid="{ea0c62f3-1c1c-49ea-bcaf-63ea425d602f}"/>
+    <names>
+        <name lang="pt">IHM MT 8071 IP</name>
+    </names>
+    <elementInformations/>
+    <description>
+        <rect height="290" antialias="false" style="line-style:normal;line-weight:normal;filling:black;color:black" x="-200" y="-140" rx="8" ry="6" width="400"/>
+        <rect height="202" antialias="false" style="line-style:normal;line-weight:normal;filling:gray;color:black" x="-200" y="-100" rx="0" ry="0" width="400"/>
+        <rect height="184.5" antialias="false" style="line-style:normal;line-weight:normal;filling:white;color:black" x="-156" y="-91.5" rx="10" ry="10" width="310"/>
+        <rect height="19.6" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:white" x="-43" y="113" rx="0" ry="0" width="17.55"/>
+        <text x="-10" y="130" text="We!nview" color="#ffffff" rotation="0" font="Sans Serif,10,-1,5,50,0,0,0,0,0"/>
+        <polygon y2="139.6" x2="-28.7" antialias="false" style="line-style:normal;line-weight:normal;filling:white;color:black" y4="125.6" y1="125.6" y3="136.1" x3="-12.45" x1="-35.2" y5="130" x4="-18.95" x5="-28"/>
+        <dynamic_text Valignment="AlignTop" text_from="ElementInfo" text_width="-1" x="-17" y="-70" Halignment="AlignLeft" frame="false" z="12" keep_visual_rotation="false" rotation="0" uuid="{e020607e-88bf-4e67-823f-5b10ff90150d}" font="Sans Serif,4,-1,5,25,0,0,0,0,0">
+            <text></text>
+            <info_name>manufacturer</info_name>
+        </dynamic_text>
+        <dynamic_text Valignment="AlignTop" text_from="ElementInfo" text_width="-1" x="-17" y="-17.5" Halignment="AlignLeft" frame="false" z="19" keep_visual_rotation="false" rotation="0" uuid="{41ff577d-2aa2-4cf5-9fc4-979d6d78de82}" font="Sans Serif,5,-1,5,50,0,0,0,0,0">
+            <text></text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+    </description>
+</definition>
