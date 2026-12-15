@@ -1,0 +1,28 @@
+# Projetos e arquivos gerados
+*.qet
+*.qetz
+
+# PDFs (inclui documentos de terceiros e exportacoes)
+*.pdf
+
+# Backups e temporarios
+*.bak
+*.backup
+*.old
+*.orig
+*.tmp
+*.temp
+*~
+~$*
+*.swp
+*.swo
+
+# Exportacoes do QElectroTech / script "Pacote de fabricacao"
+/exports/
+/export/
+*_FAB_*
+
+# Sistema operacional
+Thumbs.db
+desktop.ini
+.DS_Store

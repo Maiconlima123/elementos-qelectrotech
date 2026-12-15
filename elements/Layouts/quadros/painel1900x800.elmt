@@ -1,0 +1,12 @@
+<definition width="1330" hotspot_x="5" type="element" height="730" version="0.100.0" link_type="simple" hotspot_y="5">
+    <uuid uuid="{7acffea6-6582-47a3-8641-45acf5016a48}"/>
+    <names>
+        <name lang="en">Painel 1320x720</name>
+        <name lang="pt">Quadro 1200 x 800</name>
+    </names>
+    <elementInformations/>
+    <informations>Created using dxf2elmt!</informations>
+    <description>
+        <rect width="1320" ry="0" height="720" style="line-style:normal;line-weight:normal;filling:orange;color:black" y="0" antialias="false" x="0" rx="0"/>
+    </description>
+</definition>

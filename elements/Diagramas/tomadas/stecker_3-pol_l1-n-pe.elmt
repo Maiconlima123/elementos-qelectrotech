@@ -1,0 +1,31 @@
+<definition height="30" hotspot_x="4" type="element" version="0.80" hotspot_y="6" link_type="simple" width="50">
+    <uuid uuid="{c9445608-7be1-4d39-a639-bb883854b03d}"/>
+    <names>
+        <name lang="de">Schuko-Steckdose+Steckert-L1/N/PE</name>
+    </names>
+    <elementInformations/>
+    <informations></informations>
+    <description>
+        <line x2="-1" x1="-1" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="6" end1="none" y1="-1" end2="none" antialias="false" length2="1.5"/>
+        <line x2="19" x1="19" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="6" end1="none" y1="-1" end2="none" antialias="false" length2="1.5"/>
+        <line x2="39" x1="39" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="6" end1="none" y1="-1" end2="none" antialias="false" length2="1.5"/>
+        <line x2="20" x1="20" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="17" end1="none" y1="-1" end2="none" antialias="false" length2="1.5"/>
+        <line x2="0" x1="0" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="17" end1="none" y1="-1" end2="none" antialias="false" length2="1.5"/>
+        <line x2="40" x1="40" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="17" end1="none" y1="-1" end2="none" antialias="false" length2="1.5"/>
+        <line x2="41" x1="41" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="6" end1="none" y1="-1" end2="none" antialias="false" length2="1.5"/>
+        <line x2="1" x1="1" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="6" end1="none" y1="-1" end2="none" antialias="false" length2="1.5"/>
+        <line x2="21" x1="21" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="6" end1="none" y1="-1" end2="none" antialias="false" length2="1.5"/>
+        <dynamic_text font="MS Shell Dlg 2,9,-1,5,50,0,0,0,0,0,Standard" z="10" rotation="0" y="-2" text_from="UserText" x="-2" Halignment="AlignLeft" uuid="{5e37c453-a8d6-4ac1-b0c6-67847d35ecfd}" text_width="-1" frame="false" Valignment="AlignTop">
+            <text>_</text>
+        </dynamic_text>
+        <dynamic_text font="MS Shell Dlg 2,9,-1,5,50,0,0,0,0,0,Standard" z="11" rotation="0" y="-2" text_from="UserText" x="18" Halignment="AlignLeft" uuid="{a3ea1a62-3fe7-4312-977a-3971ec61f178}" text_width="-1" frame="false" Valignment="AlignTop">
+            <text>_</text>
+        </dynamic_text>
+        <dynamic_text font="MS Shell Dlg 2,9,-1,5,50,0,0,0,0,0,Standard" z="12" rotation="0" y="-2" text_from="UserText" x="38" Halignment="AlignLeft" uuid="{a4a8e541-ae03-41c4-adb6-5f709e4e20e0}" text_width="-1" frame="false" Valignment="AlignTop">
+            <text>_</text>
+        </dynamic_text>
+        <terminal y="17" x="0" name="" uuid="{600a5a6b-3763-4ddc-b193-effe8513b5d1}" orientation="s"/>
+        <terminal y="17" x="40" name="" uuid="{c78c10c6-dd3a-4500-bc93-b6f2dbc0de5d}" orientation="s"/>
+        <terminal y="17" x="20" name="" uuid="{bda3f0d2-c2e5-48fd-bcd6-78f26b48d5f1}" orientation="s"/>
+    </description>
+</definition>

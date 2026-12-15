@@ -1,0 +1,67 @@
+<definition height="130" version="0.100.0" link_type="simple" type="element" width="210" hotspot_y="16" hotspot_x="15">
+    <uuid uuid="{2578d722-2a3c-4cf2-9b7d-df574ea0efb3}"/>
+    <names>
+        <name lang="ar">CPU 1214C 6ES7214-1AG31-0XB0 PART2</name>
+        <name lang="cs">CPU 1214C 6ES7214-1AG31-0XB0 PART2</name>
+        <name lang="en">CPU 1214C 6ES7214-1AG31-0XB0 PART2</name>
+        <name lang="fr">CPU 1214C 6ES7214-1AG31-0XB0 PART2</name>
+        <name lang="pl">CPU 1214C 6ES7214-1AG31-0XB0 PART2</name>
+        <name lang="pt">CPU 1214C 6ES7214-1AG31-0XB0 PART2</name>
+    </names>
+    <elementInformations/>
+    <description>
+        <text font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" y="98.24" rotation="0" x="136.74" text="PART 2/5"/>
+        <line length1="1.5" antialias="false" end1="none" y2="20" y1="-8" end2="none" x1="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="0" length2="1.5"/>
+        <text font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" y="99" rotation="0" x="-1" text="DC/DC/DC"/>
+        <text font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" y="6" rotation="0" x="3" text="1M"/>
+        <text font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" y="16" rotation="0" x="24" text="DIa"/>
+        <text font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" y="5" rotation="0" x="27" text=".0"/>
+        <text font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" y="89" rotation="0" x="-1" text="CPU 1214C"/>
+        <text font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" y="32" rotation="0" x="52" text="24VDC INPUTS"/>
+        <text font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" y="5" rotation="0" x="167" text=".7"/>
+        <text font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" y="5" rotation="0" x="107" text=".4"/>
+        <text font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" y="5" rotation="0" x="87" text=".3"/>
+        <text font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" y="5" rotation="0" x="67" text=".2"/>
+        <text font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" y="5" rotation="0" x="47" text=".1"/>
+        <text font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" y="5" rotation="0" x="147" text=".6"/>
+        <text font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular" color="#000000" y="5" rotation="0" x="127" text=".5"/>
+        <line length1="1.5" antialias="false" end1="none" y2="20" y1="-8" end2="none" x1="180" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="180" length2="1.5"/>
+        <line length1="1.5" antialias="false" end1="none" y2="110" y1="-8" end2="none" x1="-10" style="line-style:dashed;line-weight:normal;filling:none;color:black" x2="-10" length2="1.5"/>
+        <line length1="1.5" antialias="false" end1="none" y2="-8" y1="-8" end2="none" x1="153" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="167" length2="1.5"/>
+        <line length1="1.5" antialias="false" end1="none" y2="-8" y1="-8" end2="none" x1="133" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="147" length2="1.5"/>
+        <line length1="1.5" antialias="false" end1="none" y2="-8" y1="-8" end2="none" x1="113" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="127" length2="1.5"/>
+        <line length1="1.5" antialias="false" end1="none" y2="-8" y1="-8" end2="none" x1="93" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="107" length2="1.5"/>
+        <line length1="1.5" antialias="false" end1="none" y2="-8" y1="-8" end2="none" x1="73" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="87" length2="1.5"/>
+        <line length1="1.5" antialias="false" end1="none" y2="-8" y1="-8" end2="none" x1="53" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="67" length2="1.5"/>
+        <circle antialias="true" diameter="5" y="-10.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x="127.5"/>
+        <circle antialias="true" diameter="5" y="-10.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x="27.5"/>
+        <circle antialias="true" diameter="5" y="-10.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x="107.5"/>
+        <circle antialias="true" diameter="5" y="-10.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x="7.5"/>
+        <line length1="1.5" antialias="false" end1="none" y2="-8" y1="-8" end2="none" x1="13" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="27" length2="1.5"/>
+        <circle antialias="true" diameter="5" y="-10.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x="147.5"/>
+        <circle antialias="true" diameter="5" y="-10.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x="87.5"/>
+        <circle antialias="true" diameter="5" y="-10.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x="67.5"/>
+        <line length1="1.5" antialias="false" end1="none" y2="-8" y1="-8" end2="none" x1="33" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="47" length2="1.5"/>
+        <circle antialias="true" diameter="5" y="-10.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x="167.5"/>
+        <circle antialias="true" diameter="5" y="-10.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x="47.5"/>
+        <line length1="1.5" antialias="false" end1="none" y2="-8" y1="-8" end2="none" x1="7" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-10" length2="1.5"/>
+        <line length1="1.5" antialias="false" end1="none" y2="-8" y1="-8" end2="none" x1="173" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="190" length2="1.5"/>
+        <line length1="1.5" antialias="false" end1="none" y2="20" y1="20" end2="none" x1="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="180" length2="1.5"/>
+        <line length1="1.5" antialias="false" end1="none" y2="70" y1="70" end2="none" x1="-10" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="189" length2="1.5"/>
+        <line length1="1.5" antialias="false" end1="none" y2="109" y1="-7" end2="none" x1="190" style="line-style:dashed;line-weight:normal;filling:none;color:black" x2="190" length2="1.5"/>
+        <line length1="1.5" antialias="false" end1="none" y2="110" y1="110" end2="none" x1="-9" style="line-style:dashed;line-weight:normal;filling:none;color:black" x2="190" length2="1.5"/>
+        <dynamic_text text_from="ElementInfo" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" frame="false" text_width="-1" Halignment="AlignLeft" uuid="{7a319150-7129-4a4f-a48d-da236f006c8d}" Valignment="AlignTop" y="111.75" rotation="0" keep_visual_rotation="false" x="156.74" z="41">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <terminal uuid="{b3b7e649-6cef-4d35-8933-418a23351cc5}" y="-11" name="" type="Generic" orientation="n" x="10"/>
+        <terminal uuid="{961db2b5-cdb9-4ce1-98af-20e6adf08336}" y="-11" name="" type="Generic" orientation="n" x="30"/>
+        <terminal uuid="{eabb5502-ba26-4ad8-872b-eddf132894c7}" y="-11" name="" type="Generic" orientation="n" x="50"/>
+        <terminal uuid="{6fc09fb5-9aa3-42a2-871c-d68694479f39}" y="-11" name="" type="Generic" orientation="n" x="70"/>
+        <terminal uuid="{bcf80ce2-b3d0-4b4a-98da-adfb65147710}" y="-11" name="" type="Generic" orientation="n" x="90"/>
+        <terminal uuid="{443b32cd-4802-4a35-97e9-82f5602e420d}" y="-11" name="" type="Generic" orientation="n" x="110"/>
+        <terminal uuid="{99ae47ab-7747-4ed3-96b7-39fc18501fa5}" y="-11" name="" type="Generic" orientation="n" x="130"/>
+        <terminal uuid="{cb9dcc5a-0900-4006-97f2-99baadfb73ef}" y="-11" name="" type="Generic" orientation="n" x="150"/>
+        <terminal uuid="{e120f5a2-6f27-4704-99e5-57eedb1b37f4}" y="-11" name="" type="Generic" orientation="n" x="170"/>
+    </description>
+</definition>

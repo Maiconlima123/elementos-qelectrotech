@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<definition version="0.100.0" type="element" link_type="simple" width="130" height="160" hotspot_x="10" hotspot_y="20">
+    <uuid uuid="{8876e248-156d-4222-86e4-21c5ef5143fe}" />
+    <names>
+        <name lang="en">SINAMICS G120C - POWER</name>
+        <name lang="pt">SINAMICS G120C - POTENCIA</name>
+    </names>
+    <kindInformations>
+        
+        
+        
+        
+        
+    </kindInformations>
+    <informations />
+    <elementInformations><elementInformation show="1" name="manufacturer">Siemens</elementInformation><elementInformation show="1" name="model">SINAMICS G120C</elementInformation><elementInformation show="1" name="category">Inversor de frequencia</elementInformation><elementInformation show="1" name="description">Inversor G120C - circuito de potencia (L1/L2/L3, U/V/W, R+/R-)</elementInformation><elementInformation show="1" name="quantity">1</elementInformation><elementInformation show="1" name="label"></elementInformation><elementInformation show="1" name="exclude_from_bom">1</elementInformation></elementInformations><description>
+        <rect uuid="{f9dadfa3-492b-4e65-98bb-37cb0bef330b}" x="0" y="0" width="100" height="110" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{c8f0f1d4-ec74-46a3-9654-035f1dd92bfb}" x1="20" y1="-4" x2="20" y2="0" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{aef18211-7fb9-4c8b-b3cc-0a4d926200b9}" x1="40" y1="-4" x2="40" y2="0" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{98b0771a-8854-47f4-96a0-8292ad61cd15}" x1="60" y1="-4" x2="60" y2="0" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{c7217e58-b844-4895-92f0-8939f85b0b6e}" x1="86" y1="-4" x2="86" y2="0" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{cc0a3953-c7f9-4ab8-86c7-02eb49e5feb0}" x1="20" y1="110" x2="20" y2="114" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{d89d1a60-c65f-40a5-a634-d25dd640809e}" x1="40" y1="110" x2="40" y2="114" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{f1f7ab36-cce8-46ea-b271-8b45b8e7045b}" x1="60" y1="110" x2="60" y2="114" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{b20f22ea-f4a7-4261-83ca-53563e6f394b}" x1="86" y1="110" x2="86" y2="114" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{05c9c74a-0589-4895-a7a7-627d52d590a7}" x1="100" y1="40" x2="104" y2="40" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{d57d0c22-7363-4503-9560-461e5bc64d3e}" x1="100" y1="60" x2="104" y2="60" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{81431a59-e2a3-4b24-b8ed-0c12abcb3579}" x="15" y="-9" text="L1" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{10acbb71-db41-4287-ad5e-2f422a152263}" x="35" y="-9" text="L2" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{f5fef29b-2911-4c80-b1a2-ad285b1f776c}" x="55" y="-9" text="L3" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{e1d9e840-df48-4d53-bf55-91a34f517ccb}" x="81" y="-9" text="PE" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{e704e245-e2c3-4d6e-b9b9-25c96f43abbf}" x="15" y="127" text="U" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{17ad0ac4-7793-4733-a72a-fead88fd7ea4}" x="35" y="127" text="V" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{631fdddc-7616-42d3-a303-e3a57e435eee}" x="55" y="127" text="W" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{85e4c0a2-131d-4f07-bbd1-03b2f86044fa}" x="81" y="127" text="PE" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{b69b34e7-6536-449b-8d23-f5035b311e84}" x="106" y="44" text="R+" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{f3301871-573f-4acb-ae3c-382e3492d537}" x="106" y="64" text="R-" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{0937274f-e2a7-425f-b801-e3d97377906f}" x="38" y="42" text="G120C" rotation="0" font="Sans Serif,10,-1,5,50,0,0,0,0,0" color="#000000" />
+        <terminal x="20" y="-4" orientation="n" type="Generic" uuid="{dc91bbd2-0304-4d76-93f8-312af8fe76e4}" />
+        <terminal x="40" y="-4" orientation="n" type="Generic" uuid="{cdee8b59-dcc3-4948-b92e-8dfcebf78a17}" />
+        <terminal x="60" y="-4" orientation="n" type="Generic" uuid="{8896a6b2-1842-4b4f-bc1e-c73a14c7f13a}" />
+        <terminal x="86" y="-4" orientation="n" type="Generic" uuid="{b930d2e3-bb2e-4ba2-804f-16b7adc7d054}" />
+        <terminal x="20" y="114" orientation="s" type="Generic" uuid="{26f7abeb-6daf-4974-8779-c24f63e09fa9}" />
+        <terminal x="40" y="114" orientation="s" type="Generic" uuid="{cca15c0c-e99d-4341-a79b-679963127d03}" />
+        <terminal x="60" y="114" orientation="s" type="Generic" uuid="{575efa08-36c4-4050-82ce-9f8f407ca7b0}" />
+        <terminal x="86" y="114" orientation="s" type="Generic" uuid="{ac4f397a-c584-446e-baa6-bcbe7bd66ef2}" />
+        <terminal x="104" y="40" orientation="e" type="Generic" uuid="{5d566f39-fa96-4f9d-85ac-11c663d97e77}" />
+        <terminal x="104" y="60" orientation="e" type="Generic" uuid="{4a4f1226-c411-486a-a14e-4f4d02e769b0}" />
+    </description>
+</definition>

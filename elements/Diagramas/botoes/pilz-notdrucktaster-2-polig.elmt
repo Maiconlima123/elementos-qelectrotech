@@ -1,0 +1,53 @@
+<definition height="70" type="element" link_type="master" hotspot_x="47" version="0.80" width="60" hotspot_y="34">
+    <uuid uuid="{0ec8b1a3-ef70-4768-a491-0eede2a6b14e}"/>
+    <names>
+        <name lang="en">Mushroom emergency push-button 1-pole</name>
+        <name lang="de">Pilz Notdrucktaster 1-polig</name>
+        <name lang="fr">Bouton-poussoir d'urgence Pilz 1 pôle</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type" show="1">commutator</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="description" show="1"/>
+        <elementInformation name="plant" show="1"/>
+        <elementInformation name="comment" show="1"/>
+        <elementInformation name="quantity" show="1"/>
+        <elementInformation name="unity" show="1"/>
+        <elementInformation name="manufacturer" show="1"/>
+        <elementInformation name="designation" show="1"/>
+        <elementInformation name="manufacturer_reference" show="1"/>
+        <elementInformation name="label" show="1"/>
+        <elementInformation name="machine_manufacturer_reference" show="1"/>
+        <elementInformation name="supplier" show="1"/>
+    </elementInformations>
+    <informations/>
+    <description>
+        <arc x="-45" y="-5" height="10" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" start="90" width="10"/>
+        <line y1="0" x2="-30" length1="1.5" length2="1.5" end1="none" end2="none" style="line-style:dashed;line-weight:normal;filling:none;color:black" antialias="false" y2="0" x1="-40"/>
+        <line y1="-10" x2="0" length1="1.5" length2="1.5" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="-30" x1="0"/>
+        <dynamic_text Valignment="AlignTop" x="5" y="23.5" font="Sans Serif,9,-1,5,50,0,0,0,0,0" uuid="{d54a3e44-cb84-4dc9-b975-b58e5a30ed65}" text_width="-1" Halignment="AlignLeft" rotation="0" frame="false" text_from="ElementInfo" z="7">
+            <text/>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line y1="-5" x2="-40" length1="1.5" length2="1.5" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="5" x1="-40"/>
+        <line y1="10" x2="0" length1="1.5" length2="1.5" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="30" x1="0"/>
+        <line y1="10" x2="8" length1="1.5" length2="1.5" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="-13" x1="0"/>
+        <line y1="-10" x2="10" length1="1.5" length2="1.5" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="-10" x1="0"/>
+        <line y1="5" x2="-30" length1="1.5" length2="1.5" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="0" x1="-25"/>
+        <line y1="5" x2="-20" length1="1.5" length2="1.5" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="0" x1="-25"/>
+        <line y1="0" x2="3" length1="1.5" length2="1.5" end1="none" end2="none" style="line-style:dashed;line-weight:normal;filling:none;color:black" antialias="false" y2="0" x1="-20"/>
+        <circle x="-32.5" y="-17.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" diameter="15"/>
+        <line y1="-10" x2="-20" length1="1.5" length2="1.5" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="-10" x1="-30"/>
+        <line y1="-10" x2="-23" length1="1.5" length2="1.5" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="-6" x1="-20"/>
+        <line y1="-10" x2="-23" length1="1.5" length2="1.5" end1="none" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="-14" x1="-20"/>
+        <dynamic_text Valignment="AlignTop" x="0" y="-42" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" uuid="{9fc12eaa-1f34-4445-8a38-2eb7ef6cfeb4}" text_width="-1" Halignment="AlignLeft" rotation="0" frame="false" text_from="UserText" z="20">
+            <text>_</text>
+        </dynamic_text>
+        <dynamic_text Valignment="AlignTop" x="0" y="12" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" uuid="{d086a746-66ed-4d7e-a6f8-7a2495a40042}" text_width="-1" Halignment="AlignLeft" rotation="0" frame="false" text_from="UserText" z="22">
+            <text>_</text>
+        </dynamic_text>
+        <terminal x="0" y="-30" name="" uuid="{abc302e3-c4ac-4d82-9764-99b0ff9efa82}" orientation="n"/>
+        <terminal x="0" y="30" name="" uuid="{5d0a6171-5e7c-445c-b299-dab07b141ad0}" orientation="s"/>
+    </description>
+</definition>

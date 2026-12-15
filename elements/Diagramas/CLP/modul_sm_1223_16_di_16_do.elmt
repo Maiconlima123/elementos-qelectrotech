@@ -1,0 +1,102 @@
+<definition width="360" version="0.90" hotspot_y="52" type="element" height="120" hotspot_x="254" link_type="simple">
+    <uuid uuid="{94d2b78f-ea0f-4064-af95-b7e5924e7c11}"/>
+    <names>
+        <name lang="pt">Modulo SM 1223 16 DI 16 DO</name>
+    </names>
+    <elementInformations/>
+    <informations></informations>
+    <description>
+        <text rotation="0" y="-30" font="Sans Serif,6,-1,5,50,0,0,0,0,0" x="-60" color="#000000" text="PART 2/2"/>
+        <line y1="60" y2="60" length2="1.5" antialias="false" x1="87" end2="none" length1="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="101"/>
+        <line y1="60" y2="-50" length2="1.5" antialias="false" x1="100" end2="none" length1="1.5" end1="none" style="line-style:dashed;line-weight:normal;filling:none;color:black" x2="100"/>
+        <text rotation="0" y="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" x="-230" color="#000000" text="DC/DC"/>
+        <text rotation="0" y="54" font="Sans Serif,6,-1,5,50,0,0,0,0,0" x="-231" color="#000000" text=".0"/>
+        <text rotation="0" y="54" font="Sans Serif,6,-1,5,50,0,0,0,0,0" x="-61" color="#000000" text=".0"/>
+        <text rotation="0" y="42" font="Sans Serif,6,-1,5,50,0,0,0,0,0" x="-26" color="#000000" text="DQa"/>
+        <text rotation="0" y="42" font="Sans Serif,6,-1,5,50,0,0,0,0,0" x="-236" color="#000000" text="DQa"/>
+        <text rotation="0" y="-30" font="Sans Serif,6,-1,5,50,0,0,0,0,0" x="-230" color="#000000" text="SM 1223"/>
+        <text rotation="0" y="20" font="Sans Serif,6,-1,5,50,0,0,0,0,0" x="-10" color="#000000" text="24VDC OUTPUTS"/>
+        <text rotation="0" y="20" font="Sans Serif,6,-1,5,50,0,0,0,0,0" x="-180" color="#000000" text="24VDC OUTPUTS"/>
+        <text rotation="0" y="54" font="Sans Serif,6,-1,5,50,0,0,0,0,0" x="-93" color="#000000" text=".7"/>
+        <text rotation="0" y="54" font="Sans Serif,6,-1,5,50,0,0,0,0,0" x="77" color="#000000" text=".7"/>
+        <text rotation="0" y="54" font="Sans Serif,6,-1,5,50,0,0,0,0,0" x="-153" color="#000000" text=".4"/>
+        <text rotation="0" y="54" font="Sans Serif,6,-1,5,50,0,0,0,0,0" x="17" color="#000000" text=".4"/>
+        <text rotation="0" y="54" font="Sans Serif,6,-1,5,50,0,0,0,0,0" x="-173" color="#000000" text=".3"/>
+        <text rotation="0" y="54" font="Sans Serif,6,-1,5,50,0,0,0,0,0" x="-3" color="#000000" text=".3"/>
+        <text rotation="0" y="54" font="Sans Serif,6,-1,5,50,0,0,0,0,0" x="-193" color="#000000" text=".2"/>
+        <text rotation="0" y="54" font="Sans Serif,6,-1,5,50,0,0,0,0,0" x="-23" color="#000000" text=".2"/>
+        <text rotation="0" y="54" font="Sans Serif,6,-1,5,50,0,0,0,0,0" x="-213" color="#000000" text=".1"/>
+        <text rotation="0" y="54" font="Sans Serif,6,-1,5,50,0,0,0,0,0" x="-43" color="#000000" text=".1"/>
+        <text rotation="0" y="54" font="Sans Serif,6,-1,5,50,0,0,0,0,0" x="-113" color="#000000" text=".6"/>
+        <text rotation="0" y="54" font="Sans Serif,6,-1,5,50,0,0,0,0,0" x="57" color="#000000" text=".6"/>
+        <text rotation="0" y="54" font="Sans Serif,6,-1,5,50,0,0,0,0,0" x="37" color="#000000" text=".5"/>
+        <text rotation="0" y="54" font="Sans Serif,6,-1,5,50,0,0,0,0,0" x="-133" color="#000000" text=".5"/>
+        <line y1="31" y2="59" length2="1.5" antialias="false" x1="-240" end2="none" length1="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-240"/>
+        <line y1="30" y2="60" length2="1.5" antialias="false" x1="-73" end2="none" length1="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-73"/>
+        <line y1="30" y2="30" length2="1.5" antialias="false" x1="-84" end2="none" length1="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-240"/>
+        <line y1="30" y2="30" length2="1.5" antialias="false" x1="94" end2="none" length1="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-73"/>
+        <line y1="60" y2="30" length2="1.5" antialias="false" x1="-83" end2="none" length1="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-83"/>
+        <line y1="60" y2="30" length2="1.5" antialias="false" x1="94" end2="none" length1="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="94"/>
+        <line y1="60" y2="60" length2="1.5" antialias="false" x1="-37" end2="none" length1="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-23"/>
+        <line y1="60" y2="60" length2="1.5" antialias="false" x1="-207" end2="none" length1="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-193"/>
+        <line y1="60" y2="60" length2="1.5" antialias="false" x1="-127" end2="none" length1="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-113"/>
+        <line y1="60" y2="60" length2="1.5" antialias="false" x1="43" end2="none" length1="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="57"/>
+        <line y1="60" y2="60" length2="1.5" antialias="false" x1="83" end2="none" length1="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="94"/>
+        <circle diameter="5" y="57.5" antialias="true" x="-212.5" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <circle diameter="5" y="57.5" antialias="true" x="-42.5" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <line y1="60" y2="60" length2="1.5" antialias="false" x1="-107" end2="none" length1="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-93"/>
+        <line y1="60" y2="60" length2="1.5" antialias="false" x1="63" end2="none" length1="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="77"/>
+        <line y1="60" y2="60" length2="1.5" antialias="false" x1="23" end2="none" length1="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="37"/>
+        <line y1="60" y2="60" length2="1.5" antialias="false" x1="-147" end2="none" length1="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-133"/>
+        <line y1="60" y2="60" length2="1.5" antialias="false" x1="3" end2="none" length1="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="17"/>
+        <line y1="60" y2="60" length2="1.5" antialias="false" x1="-167" end2="none" length1="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-153"/>
+        <line y1="60" y2="60" length2="1.5" antialias="false" x1="-17" end2="none" length1="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-3"/>
+        <line y1="60" y2="60" length2="1.5" antialias="false" x1="-187" end2="none" length1="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-173"/>
+        <line y1="60" y2="60" length2="1.5" antialias="false" x1="-57" end2="none" length1="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-43"/>
+        <line y1="60" y2="60" length2="1.5" antialias="false" x1="-227" end2="none" length1="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-213"/>
+        <circle diameter="5" y="57.5" antialias="true" x="-92.5" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <circle diameter="5" y="57.5" antialias="true" x="77.5" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <circle diameter="5" y="57.5" antialias="true" x="57.5" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <circle diameter="5" y="57.5" antialias="true" x="-112.5" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <circle diameter="5" y="57.5" antialias="true" x="-132.5" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <circle diameter="5" y="57.5" antialias="true" x="37.5" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <circle diameter="5" y="57.5" antialias="true" x="17.5" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <circle diameter="5" y="57.5" antialias="true" x="-152.5" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <circle diameter="5" y="57.5" antialias="true" x="-172.5" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <circle diameter="5" y="57.5" antialias="true" x="-2.5" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <circle diameter="5" y="57.5" antialias="true" x="-192.5" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <circle diameter="5" y="57.5" antialias="true" x="-22.5" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <circle diameter="5" y="57.5" antialias="true" x="-62.5" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <circle diameter="5" y="57.5" antialias="true" x="-232.5" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <line y1="60" y2="60" length2="1.5" antialias="false" x1="-63" end2="none" length1="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-87"/>
+        <line y1="60" y2="60" length2="1.5" antialias="false" x1="-233" end2="none" length1="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-250"/>
+        <line y1="60" y2="-50" length2="1.5" antialias="false" x1="-250" end2="none" length1="1.5" end1="none" style="line-style:dashed;line-weight:normal;filling:none;color:black" x2="-250"/>
+        <line y1="-10" y2="-10" length2="1.5" antialias="false" x1="-250" end2="none" length1="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="100"/>
+        <line y1="-50" y2="-50" length2="1.5" antialias="false" x1="-250" end2="none" length1="1.5" end1="none" style="line-style:dashed;line-weight:normal;filling:none;color:black" x2="100"/>
+        <dynamic_text rotation="0" Valignment="AlignTop" y="-81" Halignment="AlignLeft" uuid="{25f5fc72-21ad-4618-8ca7-5aba1ed9abdc}" frame="false" text_width="-1" font="Sans Serif,9,-1,5,50,0,0,0,0,0" keep_visual_rotation="false" x="-251" text_from="ElementInfo" z="51">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text rotation="0" Valignment="AlignTop" y="-81" Halignment="AlignLeft" uuid="{25f5fc72-21ad-4618-8ca7-5aba1ed9abdc}" frame="false" text_width="-1" font="Sans Serif,9,-1,5,50,0,0,0,0,0" keep_visual_rotation="false" x="8" text_from="ElementInfo" z="51">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <terminal y="63" uuid="{19de7328-3ea3-41da-9c3a-7733e9dc0618}" orientation="s" type="Generic" x="-230" name=""/>
+        <terminal y="63" uuid="{f8b02efc-c4f5-4df8-9f82-d21a8ceba113}" orientation="s" type="Generic" x="-190" name=""/>
+        <terminal y="63" uuid="{3022960e-1a35-4bc9-81f9-6acb9ed1ce11}" orientation="s" type="Generic" x="-130" name=""/>
+        <terminal y="63" uuid="{e6d582e5-9c33-426e-b3ed-0d9bd128aade}" orientation="s" type="Generic" x="-110" name=""/>
+        <terminal y="63" uuid="{af359852-18ba-40dc-95a9-e2b123ed0bed}" orientation="s" type="Generic" x="-90" name=""/>
+        <terminal y="63" uuid="{1fa2ee73-8ab7-4d1e-98ce-84aa67790b8a}" orientation="s" type="Generic" x="-210" name=""/>
+        <terminal y="63" uuid="{e4d84cd9-0d58-4389-8f71-db3ee0ca9470}" orientation="s" type="Generic" x="-170" name=""/>
+        <terminal y="63" uuid="{8e4d2e74-311c-43f6-a45f-b1d17e8e41c3}" orientation="s" type="Generic" x="-150" name=""/>
+        <terminal y="63" uuid="{17ca4571-9f79-401c-84bf-b16b9ac2bf23}" orientation="s" type="Generic" x="80" name=""/>
+        <terminal y="63" uuid="{240c99ee-ca99-4636-b537-7fdb499f71d9}" orientation="s" type="Generic" x="-60" name=""/>
+        <terminal y="63" uuid="{ade9b065-f4a1-4093-8187-85f57c496045}" orientation="s" type="Generic" x="-20" name=""/>
+        <terminal y="63" uuid="{4fc2fef8-30ca-48cd-a42d-8d136f9cb7c3}" orientation="s" type="Generic" x="20" name=""/>
+        <terminal y="63" uuid="{871edba1-ca3d-426b-a4f0-cdfd01297b08}" orientation="s" type="Generic" x="-40" name=""/>
+        <terminal y="63" uuid="{1ac64216-aa1c-4989-a7c8-12c3e7761086}" orientation="s" type="Generic" x="40" name=""/>
+        <terminal y="63" uuid="{dfad5c28-a1e8-4791-aac5-2482311c99bb}" orientation="s" type="Generic" x="60" name=""/>
+        <terminal y="63" uuid="{334dc9ba-1a53-4096-bd18-c6ebda10505e}" orientation="s" type="Generic" x="0" name=""/>
+        <terminal y="63" uuid="{47a20658-cfe5-4c23-ae2f-b5095e3fd3d1}" orientation="s" type="Generic" x="-20" name=""/>
+    </description>
+</definition>

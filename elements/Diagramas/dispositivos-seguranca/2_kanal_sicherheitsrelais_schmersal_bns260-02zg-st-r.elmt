@@ -1,0 +1,105 @@
+<definition height="70" type="element" link_type="master" hotspot_x="35" version="0.80" width="310" hotspot_y="34">
+    <uuid uuid="{496022ba-5de1-496d-bfa1-7e204eb1893e}"/>
+    <names>
+        <name lang="de">2 Kanal Sicherheitsrelais Schmersal BNS 260-02ZG-ST-R</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type" show="1">protection</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="description" show="1"></elementInformation>
+        <elementInformation name="plant" show="1"></elementInformation>
+        <elementInformation name="comment" show="1"></elementInformation>
+        <elementInformation name="quantity" show="1"></elementInformation>
+        <elementInformation name="unity" show="1"></elementInformation>
+        <elementInformation name="manufacturer" show="1"></elementInformation>
+        <elementInformation name="designation" show="1"></elementInformation>
+        <elementInformation name="manufacturer_reference" show="1"></elementInformation>
+        <elementInformation name="label" show="1"></elementInformation>
+        <elementInformation name="machine_manufacturer_reference" show="1"></elementInformation>
+        <elementInformation name="supplier" show="1"></elementInformation>
+    </elementInformations>
+    <informations></informations>
+    <description>
+        <circle x="-23" y="25" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" diameter="6"/>
+        <circle x="47" y="25" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" diameter="6"/>
+        <dynamic_text Valignment="AlignTop" x="-27" y="-33" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" uuid="{0c8e3710-1ce0-442d-bddd-2adec04e3533}" text_width="-1" Halignment="AlignLeft" rotation="0" frame="false" text_from="UserText" z="2">
+            <text>_</text>
+        </dynamic_text>
+        <circle x="27" y="25" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" diameter="6"/>
+        <dynamic_text Valignment="AlignTop" x="-7" y="-33" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" uuid="{9ef7d4e5-01f5-4532-940f-3e8a4f46347a}" text_width="-1" Halignment="AlignLeft" rotation="0" frame="false" text_from="UserText" z="3">
+            <text>_</text>
+        </dynamic_text>
+        <dynamic_text Valignment="AlignTop" x="23" y="-33" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" uuid="{fa48cb35-9c51-4175-9360-7726ffc0dc39}" text_width="-1" Halignment="AlignLeft" rotation="0" frame="false" text_from="UserText" z="4">
+            <text>_</text>
+        </dynamic_text>
+        <circle x="187" y="-31" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" diameter="6"/>
+        <dynamic_text Valignment="AlignTop" x="43" y="-33" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" uuid="{f177ae94-ee4b-403a-802e-ce83996dcd88}" text_width="-1" Halignment="AlignLeft" rotation="0" frame="false" text_from="UserText" z="5">
+            <text>_</text>
+        </dynamic_text>
+        <dynamic_text Valignment="AlignTop" x="21.9523" y="2.60301" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" uuid="{c1f2e989-8a34-4ac3-8eaf-6336e9ac5186}" text_width="-1" Halignment="AlignLeft" rotation="0" frame="false" text_from="UserText" z="6">
+            <text>_</text>
+        </dynamic_text>
+        <dynamic_text Valignment="AlignTop" x="42.3857" y="2.60301" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" uuid="{eb49f727-b8e2-406f-ab92-d59b9cc5619f}" text_width="-1" Halignment="AlignLeft" rotation="0" frame="false" text_from="UserText" z="7">
+            <text>_</text>
+        </dynamic_text>
+        <dynamic_text Valignment="AlignTop" x="182" y="-34" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" uuid="{8d7dd535-5564-475d-803d-9abd79590ec4}" text_width="-1" Halignment="AlignLeft" rotation="0" frame="false" text_from="UserText" z="10">
+            <text>_</text>
+        </dynamic_text>
+        <dynamic_text Valignment="AlignTop" x="202" y="-34" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" uuid="{28de0383-a3ab-4144-bffb-1db06ca86faa}" text_width="-1" Halignment="AlignLeft" rotation="0" frame="false" text_from="UserText" z="11">
+            <text>_</text>
+        </dynamic_text>
+        <circle x="47" y="-31" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" diameter="6"/>
+        <dynamic_text Valignment="AlignTop" x="232" y="-34" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" uuid="{c4da0947-a8e2-42a7-9a28-0576c5e5e1da}" text_width="-1" Halignment="AlignLeft" rotation="0" frame="false" text_from="UserText" z="12">
+            <text>_</text>
+        </dynamic_text>
+        <circle x="27" y="-31" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" diameter="6"/>
+        <dynamic_text Valignment="AlignTop" x="252" y="-34" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" uuid="{7b23c11e-619e-410e-9228-d1492db73954}" text_width="-1" Halignment="AlignLeft" rotation="0" frame="false" text_from="UserText" z="13">
+            <text>_</text>
+        </dynamic_text>
+        <dynamic_text Valignment="AlignTop" x="182.5" y="2.5" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" uuid="{ae3976d3-ea94-411d-beb3-1588e2d5ab99}" text_width="-1" Halignment="AlignLeft" rotation="0" frame="false" text_from="UserText" z="14">
+            <text>_</text>
+        </dynamic_text>
+        <circle x="-3" y="-31" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" diameter="6"/>
+        <dynamic_text Valignment="AlignTop" x="202.875" y="2.875" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" uuid="{6fc5801a-ade7-43fc-9933-3e7ff735ff2d}" text_width="-1" Halignment="AlignLeft" rotation="0" frame="false" text_from="UserText" z="15">
+            <text>_</text>
+        </dynamic_text>
+        <dynamic_text Valignment="AlignTop" x="232.5" y="2.5" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" uuid="{c674bdc7-079d-48ee-a529-c2174f57d8ce}" text_width="-1" Halignment="AlignLeft" rotation="0" frame="false" text_from="UserText" z="16">
+            <text>_</text>
+        </dynamic_text>
+        <circle x="-23" y="-31" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" diameter="6"/>
+        <dynamic_text Valignment="AlignTop" x="252.875" y="2.875" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" uuid="{03b4e7d9-1034-452e-b807-63a585cdea2c}" text_width="-1" Halignment="AlignLeft" rotation="0" frame="false" text_from="UserText" z="17">
+            <text>_</text>
+        </dynamic_text>
+        <circle x="237" y="-31" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" diameter="6"/>
+        <circle x="187" y="25" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" diameter="6"/>
+        <circle x="207" y="25" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" diameter="6"/>
+        <circle x="257" y="-31" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" diameter="6"/>
+        <circle x="-3" y="25" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" diameter="6"/>
+        <circle x="237" y="25" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" diameter="6"/>
+        <circle x="257" y="25" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" diameter="6"/>
+        <circle x="207" y="-31" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" diameter="6"/>
+        <rect x="-30" y="-28" height="56" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" rx="0" ry="0" width="300"/>
+        <dynamic_text Valignment="AlignTop" x="-50" y="-10" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" uuid="{56d9b15a-f45d-46fb-92ed-ce9d5a1d7357}" text_width="-1" Halignment="AlignLeft" rotation="0" frame="false" text_from="UserText" z="31">
+            <text>_</text>
+        </dynamic_text>
+        <text x="28.0477" y="5.44472" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" color="#000000" text="2 Kanal Sicherheitsrelais Schmersal"/>
+        <terminal x="0" y="30" name="" uuid="{0347c903-e1f8-4af2-9a98-345482164aa6}" orientation="s"/>
+        <terminal x="50" y="30" name="" uuid="{1ddbef2a-36dd-4e68-8eb2-1e02f9b20263}" orientation="s"/>
+        <terminal x="-20" y="30" name="" uuid="{70d314a0-4df3-46e1-a236-c3b95da2f1b7}" orientation="s"/>
+        <terminal x="190" y="-30" name="" uuid="{3b1fd6a9-357f-4c95-ba6b-37820f48a012}" orientation="n"/>
+        <terminal x="30" y="-30" name="" uuid="{069e7124-f47c-4861-9f2f-b961474416de}" orientation="n"/>
+        <terminal x="190" y="30" name="" uuid="{085863e1-0dc0-468f-b36f-50bac520c03a}" orientation="s"/>
+        <terminal x="260" y="-30" name="" uuid="{4f8c5d97-478c-4ebd-86b4-87b531a29259}" orientation="n"/>
+        <terminal x="210" y="-30" name="" uuid="{1e0d0055-7990-4466-88fd-3a19ab5af570}" orientation="n"/>
+        <terminal x="50" y="-30" name="" uuid="{7de0035e-74ff-4720-998b-41b67780ac83}" orientation="n"/>
+        <terminal x="0" y="30" name="" uuid="{1cf29e09-3269-4384-a661-b90f4bcca35b}" orientation="s"/>
+        <terminal x="240" y="30" name="" uuid="{4df84f4a-7ea7-4924-bed7-043390398fa2}" orientation="s"/>
+        <terminal x="210" y="30" name="" uuid="{fd266c09-d015-4cd9-aa4d-3781af59c5a6}" orientation="s"/>
+        <terminal x="260" y="30" name="" uuid="{166f4283-be45-4987-8192-cc377a25cb90}" orientation="s"/>
+        <terminal x="-20" y="-30" name="" uuid="{e60f9762-0601-43b3-826b-7022f3ee807e}" orientation="n"/>
+        <terminal x="0" y="-30" name="" uuid="{343f5297-d69f-40fe-8feb-72e242e27b75}" orientation="n"/>
+        <terminal x="240" y="-30" name="" uuid="{091046ce-6a43-45d6-8ef0-c3b54b945bc4}" orientation="n"/>
+        <terminal x="30" y="30" name="" uuid="{d3185e63-64ab-49f3-9ba3-ce22b9bec8c7}" orientation="s"/>
+    </description>
+</definition>

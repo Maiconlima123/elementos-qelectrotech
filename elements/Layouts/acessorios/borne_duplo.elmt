@@ -1,0 +1,44 @@
+<definition link_type="thumbnail" height="50" version="0.100.0" type="element" hotspot_y="25" hotspot_x="3" width="20">
+    <uuid uuid="{01fe728a-68ea-4a23-b1bc-444b1fb2bac5}"/>
+    <names>
+        <name lang="pt">Borne SKA / SIEMENS</name>
+    </names>
+    <elementInformations/>
+    <informations/>
+    <description>
+        <dynamic_text text_width="-1" rotation="270" uuid="{b96ddaf4-2da5-4443-aed8-8933dd2fca18}" z="1" Valignment="AlignTop" Halignment="AlignLeft" y="126.29" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" keep_visual_rotation="true" frame="false" text_from="ElementInfo" x="-1">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <rect rx="0" antialias="false" height="46" style="line-style:normal;line-weight:thin;filling:HTMLGraySlateGray;color:black" ry="0" y="-23" width="7" x="7"/>
+        <rect rx="0" antialias="false" height="8" style="line-style:normal;line-weight:thin;filling:lightgray;color:black" ry="0" y="-4" width="6" x="7.5"/>
+        <line x1="10.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="10.5" length1="1.5" end1="none" end2="none" y1="-13.43" y2="-10.44"/>
+        <rect rx="0" antialias="false" height="46" style="line-style:normal;line-weight:thin;filling:HTMLGraySlateGray;color:black" ry="0" y="-23" width="7" x="0"/>
+        <line x1="9.54" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="11.46" length1="1.5" end1="none" end2="none" y1="11.78" y2="11.78"/>
+        <line x1="9.54" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="11.46" length1="1.5" end1="none" end2="none" y1="-11.94" y2="-11.94"/>
+        <ellipse antialias="true" height="4" style="line-style:normal;line-weight:normal;filling:none;color:black" y="9.79" width="3" x="9"/>
+        <line x1="8" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="13" length1="1.5" end1="none" end2="none" y1="-21" y2="-21"/>
+        <line x1="8" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="13" length1="1.5" end1="none" end2="none" y1="21" y2="21"/>
+        <line x1="8" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="13" length1="1.5" end1="none" end2="none" y1="17" y2="17"/>
+        <line x1="8" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="13" length1="1.5" end1="none" end2="none" y1="-17" y2="-17"/>
+        <ellipse antialias="true" height="3.97" style="line-style:normal;line-weight:normal;filling:none;color:black" y="-13.9" width="2.97" x="9.01"/>
+        <line x1="10.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:white" length2="1.5" x2="10.5" length1="1.5" end1="none" end2="none" y1="-1.64" y2="1.35"/>
+        <line x1="9.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:white" length2="1.5" x2="11.46" length1="1.5" end1="none" end2="none" y1="-0.15" y2="-0.15"/>
+        <rect rx="0" antialias="false" height="8" style="line-style:normal;line-weight:thin;filling:lightgray;color:black" ry="0" y="-4" width="6" x="0.5"/>
+        <ellipse antialias="true" height="4" style="line-style:normal;line-weight:normal;filling:none;color:black" y="-2.12" width="3" x="9"/>
+        <line x1="10.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="10.5" length1="1.5" end1="none" end2="none" y1="10.38" y2="13.22"/>
+        <line x1="3.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="3.5" length1="1.5" end1="none" end2="none" y1="-13.43" y2="-10.44"/>
+        <line x1="2.54" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="4.46" length1="1.5" end1="none" end2="none" y1="11.78" y2="11.78"/>
+        <line x1="2.54" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="4.46" length1="1.5" end1="none" end2="none" y1="-11.94" y2="-11.94"/>
+        <ellipse antialias="true" height="4" style="line-style:normal;line-weight:normal;filling:none;color:black" y="9.79" width="3" x="2"/>
+        <line x1="1" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="6" length1="1.5" end1="none" end2="none" y1="-21" y2="-21"/>
+        <line x1="1" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="6" length1="1.5" end1="none" end2="none" y1="21" y2="21"/>
+        <line x1="1" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="6" length1="1.5" end1="none" end2="none" y1="17" y2="17"/>
+        <line x1="1" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="6" length1="1.5" end1="none" end2="none" y1="-17" y2="-17"/>
+        <ellipse antialias="true" height="3.97" style="line-style:normal;line-weight:normal;filling:none;color:black" y="-13.9" width="2.97" x="2.01"/>
+        <line x1="3.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:white" length2="1.5" x2="3.5" length1="1.5" end1="none" end2="none" y1="-1.64" y2="1.35"/>
+        <line x1="2.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:white" length2="1.5" x2="4.46" length1="1.5" end1="none" end2="none" y1="-0.15" y2="-0.15"/>
+        <ellipse antialias="true" height="4" style="line-style:normal;line-weight:normal;filling:none;color:black" y="-2.12" width="3" x="2"/>
+        <line x1="3.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="3.5" length1="1.5" end1="none" end2="none" y1="10.38" y2="13.22"/>
+    </description>
+</definition>

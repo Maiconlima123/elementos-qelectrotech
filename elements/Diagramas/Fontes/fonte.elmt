@@ -1,0 +1,49 @@
+<definition height="80" type="element" width="90" hotspot_y="39" version="0.100.0" hotspot_x="44" link_type="simple">
+    <uuid uuid="{fa52a6e6-5f43-4413-aa61-d1cca7e13225}"/>
+    <names>
+        <name lang="pt">Fonte alimentação AC/DC</name>
+    </names>
+    <elementInformations/>
+    <description>
+        <text font="Sans Serif,5,-1,5,50,0,0,0,0,0" text="AC 2~" x="-28" color="#000000" rotation="0" y="-7"/>
+        <circle x="17.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y="-32.5" diameter="5" antialias="false"/>
+        <text font="Sans Serif,6,-1,5,50,0,0,0,0,0" text="-" x="9" color="#000000" rotation="0" y="24"/>
+        <text font="Sans Serif,6,-1,5,50,0,0,0,0,0" text="-" x="29" color="#000000" rotation="0" y="24"/>
+        <text font="Sans Serif,6,-1,5,50,0,0,0,0,0" text="L1" x="-28" color="#000000" rotation="0" y="-20"/>
+        <line y2="30" length2="1.5" x1="13" length1="1.5" y1="30" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="27" end1="none" end2="none" antialias="false"/>
+        <text font="Sans Serif,5,-1,5,50,0,0,0,0,0" text="DC" x="18" color="#000000" rotation="0" y="12"/>
+        <line y2="30" length2="1.5" x1="-7" length1="1.5" y1="30" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="7" end1="none" end2="none" antialias="false"/>
+        <line y2="30" length2="1.5" x1="-27" length1="1.5" y1="30" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-13" end1="none" end2="none" antialias="false"/>
+        <text font="Sans Serif,6,-1,5,50,0,0,0,0,0" text="+" x="-12" color="#000000" rotation="0" y="24"/>
+        <text font="Sans Serif,6,-1,5,50,0,0,0,0,0" text="L2/N" x="-9" color="#000000" rotation="0" y="-20"/>
+        <circle x="-2.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y="-32.5" diameter="5" antialias="false"/>
+        <text font="Sans Serif,6,-1,5,50,0,0,0,0,0" text="PE" x="25" color="#000000" rotation="0" y="-19"/>
+        <circle x="-32.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y="27.5" diameter="5" antialias="false"/>
+        <circle x="27.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y="27.5" diameter="5" antialias="false"/>
+        <circle x="-12.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y="27.5" diameter="5" antialias="false"/>
+        <circle x="7.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y="27.5" diameter="5" antialias="false"/>
+        <text font="Sans Serif,6,-1,5,50,0,0,0,0,0" text="+" x="-32" color="#000000" rotation="0" y="24"/>
+        <dynamic_text font="Sans Serif,9,-1,5,50,0,0,0,0,0" Valignment="AlignTop" uuid="{a0e1b4d5-1217-4c6b-8778-d3233da2284d}" frame="false" text_from="ElementInfo" x="45" keep_visual_rotation="false" text_width="-1" Halignment="AlignLeft" rotation="0" y="-35" z="20">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <polygon y2="30" x6="-23" y4="-30" closed="false" x1="-35" y5="-30" y3="-30" y6="-30" y1="30" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-40" x3="-40" x5="-28" x4="-28" antialias="false"/>
+        <polygon y2="-30" x6="33" y4="30" closed="false" x1="23" y5="30" y3="30" y6="30" y1="-30" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="41" x3="41" x5="41" x4="41" antialias="false"/>
+        <line y2="-30" length2="1.5" x1="-17" length1="1.5" y1="-30" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-3" end1="none" end2="none" antialias="false"/>
+        <line y2="-30" length2="1.5" x1="3" length1="1.5" y1="-30" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="17" end1="none" end2="none" antialias="false"/>
+        <rect height="30" x="-30" style="line-style:normal;line-weight:thin;filling:none;color:black" width="60" rx="0" y="-15" ry="0" antialias="false"/>
+        <line y2="15" length2="1.5" x1="30" length1="1.5" y1="-15" style="line-style:normal;line-weight:thin;filling:none;color:black" x2="-30" end1="none" end2="none" antialias="false"/>
+        <circle x="-22.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y="-32.5" diameter="5" antialias="false"/>
+        <dynamic_text font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" Valignment="AlignTop" uuid="{6a262b41-c313-4745-8a80-14ca83aa1edd}" frame="false" text_from="ElementInfo" x="45" keep_visual_rotation="false" text_width="-1" Halignment="AlignLeft" rotation="0" y="15" z="30">
+            <text></text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <terminal uuid="{8bab86a5-a910-418f-8920-9bae885023b7}" x="-30" type="Generic" y="33" name="" orientation="s"/>
+        <terminal uuid="{b844bdb3-634b-49c3-9a8c-442420f43aa8}" x="-10" type="Generic" y="33" name="" orientation="s"/>
+        <terminal uuid="{211f91f4-127a-404c-b312-01917e8148fc}" x="10" type="Generic" y="33" name="" orientation="s"/>
+        <terminal uuid="{f2c4f86b-b838-4185-aa57-c50395e70add}" x="0" type="Generic" y="-33" name="" orientation="n"/>
+        <terminal uuid="{78443acd-3bbf-48f5-a4d0-dc5c7893dca1}" x="20" type="Generic" y="-33" name="" orientation="n"/>
+        <terminal uuid="{e9219bc2-65c1-417a-bdfd-70f0dee5634d}" x="-20" type="Generic" y="-32" name="" orientation="n"/>
+        <terminal uuid="{d53b0b60-3434-4fbf-a80c-5fb85ad28772}" x="30" type="Generic" y="33" name="" orientation="s"/>
+    </description>
+</definition>

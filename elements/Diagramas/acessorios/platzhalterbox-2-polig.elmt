@@ -1,0 +1,22 @@
+<definition height="70" type="element" link_type="simple" hotspot_x="54" version="0.80" width="110" hotspot_y="35">
+    <uuid uuid="{7ecc27b8-f5b8-43ee-a531-545057cc2ed6}"/>
+    <names>
+        <name lang="de">Platzhalterbox 2-polig</name>
+        <name lang="fr">Boîte d'emplacement 2 pôles</name>
+    </names>
+    <elementInformations/>
+    <informations></informations>
+    <description>
+        <rect x="-50" y="-30" height="60" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" rx="0" ry="0" width="95"/>
+        <dynamic_text Valignment="AlignTop" x="-85" y="-5" font="MS Shell Dlg 2,9,-1,5,50,0,0,0,0,0,Standard" uuid="{668715e1-5583-4971-95da-b5f0bb85d49c}" text_width="-1" Halignment="AlignLeft" rotation="0" frame="false" text_from="ElementInfo" z="2">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text Valignment="AlignTop" x="-30" y="-5" font="MS Shell Dlg 2,9,-1,5,50,0,0,0,0,0,Standard" uuid="{66711b8b-8b02-487f-a166-c5a1cda54e91}" text_width="-1" Halignment="AlignLeft" rotation="0" frame="false" text_from="ElementInfo" z="3">
+            <text></text>
+            <info_name>function</info_name>
+        </dynamic_text>
+        <terminal x="50" y="-20" name="" uuid="{e5dc3aa7-afc1-4b69-aa7d-cce46e26712b}" orientation="e"/>
+        <terminal x="50" y="20" name="" uuid="{0c6009c7-33e7-4d5e-97da-b528f18b64d9}" orientation="e"/>
+    </description>
+</definition>

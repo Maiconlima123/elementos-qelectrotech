@@ -1,0 +1,13 @@
+<definition type="element" link_type="simple" hotspot_y="15" width="160" height="30" hotspot_x="80" version="0.100.0">
+    <uuid uuid="{1f1140ca-8aa6-4692-a777-f464b2411eff}"/>
+    <names>
+        <name lang="pt">Barramento Cobre 450A</name>
+    </names>
+    <elementInformations/>
+    <description>
+        <rect rx="0" y="-12.5" width="150" style="line-style:normal;line-weight:normal;filling:yellow;color:yellow" x="-75" antialias="false" ry="0" height="25"/>
+        <line length2="1.5" x1="-75" length1="1.5" end1="none" y1="-13" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="-13" end2="none" antialias="false" x2="75"/>
+        <line length2="1.5" x1="-75" length1="1.5" end1="none" y1="13" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="13" end2="none" antialias="false" x2="75"/>
+        <line length2="1.5" x1="75" length1="1.5" end1="none" y1="-13" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="13" end2="none" antialias="false" x2="75"/>
+    </description>
+</definition>

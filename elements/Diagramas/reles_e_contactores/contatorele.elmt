@@ -1,0 +1,29 @@
+<definition hotspot_x="14" height="50" link_type="slave" hotspot_y="25" width="20" type="element" version="0.100.0">
+    <uuid uuid="{d64101d2-a41c-4ffc-a5bc-c31b59a53247}"/>
+    <names>
+        <name lang="pt">Contato NO Rele</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">simple</kindInformation>
+        <kindInformation name="state">NO</kindInformation>
+        <kindInformation name="number">1</kindInformation>
+    </kindInformations>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <polygon y3="20" antialias="true" x2="0" x1="-5" x3="0" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="10" closed="false" y1="-10"/>
+        <dynamic_text z="2" x="24" text_width="-1" Valignment="AlignTop" y="-26" font="Sans Serif,8,-1,5,50,0,0,0,0,0" rotation="90" frame="false" keep_visual_rotation="false" uuid="{b8a11960-583f-461e-9bfc-a7d345b2173c}" text_from="ElementInfo" Halignment="AlignLeft">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text z="2" x="-9" text_width="-1" Valignment="AlignTop" y="-24" font="Sans Serif,8,-1,5,50,0,0,0,0,0" rotation="90" frame="false" keep_visual_rotation="false" uuid="{b8a11960-583f-461e-9bfc-a7d345b2173c}" text_from="ElementInfo" Halignment="AlignLeft">
+            <text></text>
+            <info_name>function</info_name>
+        </dynamic_text>
+        <line end1="none" length1="1.5" end2="none" antialias="false" x2="0" x1="0" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="-10" length2="1.5" y1="-20"/>
+        <text x="-10" text="11" color="#000000" y="-13" font="Sans Serif,6,-1,5,50,0,0,0,0,0" rotation="0"/>
+        <text x="-10" text="14" color="#000000" y="20" font="Sans Serif,6,-1,5,50,0,0,0,0,0" rotation="0"/>
+        <terminal x="0" y="-20" orientation="n" name="" uuid="{35650c33-d0e7-4fa1-8739-05f4b737da35}" type="Generic"/>
+        <terminal x="0" y="20" orientation="s" name="" uuid="{2e0d1670-f367-442a-bd85-1d3fbf48a2b1}" type="Generic"/>
+    </description>
+</definition>

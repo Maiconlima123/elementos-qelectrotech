@@ -1,0 +1,12 @@
+<definition width="10" type="element" height="20" hotspot_y="7" hotspot_x="4" version="0.80" link_type="simple">
+    <uuid uuid="{f9aaec4d-d1b1-42c2-8a47-2026cb942d6c}"/>
+    <names>
+        <name lang="fr">Contrôle laser_Rdc6442g-b-ec</name>
+        <name lang="de">Laser_Steuerung_rdc6442g-b-ec</name>
+    </names>
+    <elementInformations/>
+    <informations></informations>
+    <description>
+        <terminal x="0" orientation="n" y="0" name="" uuid="{9d5b93f1-557e-4508-a240-476b593299af}"/>
+    </description>
+</definition>

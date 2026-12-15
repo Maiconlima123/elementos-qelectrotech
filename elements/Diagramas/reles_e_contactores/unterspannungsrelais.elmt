@@ -1,0 +1,33 @@
+<definition width="50" height="60" type="element" version="0.80" hotspot_y="29" link_type="master" hotspot_x="25">
+    <uuid uuid="{4491674c-4e0e-4eab-9768-233c0e1cf0df}"/>
+    <names>
+        <name lang="de">Unterspannungsrelais</name>
+    </names>
+    <kindInformations>
+        <kindInformation show="1" name="state">NO</kindInformation>
+        <kindInformation show="1" name="type">coil</kindInformation>
+        <kindInformation show="1" name="number">1</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation show="1" name="description"></elementInformation>
+        <elementInformation show="1" name="designation"></elementInformation>
+        <elementInformation show="1" name="manufacturer-reference"></elementInformation>
+        <elementInformation show="1" name="label"></elementInformation>
+        <elementInformation show="1" name="quantity"></elementInformation>
+        <elementInformation show="1" name="unity"></elementInformation>
+        <elementInformation show="1" name="manufacturer"></elementInformation>
+        <elementInformation show="1" name="supplier"></elementInformation>
+        <elementInformation show="1" name="machine-manufacturer-reference"></elementInformation>
+        <elementInformation show="1" name="plant"></elementInformation>
+        <elementInformation show="1" name="comment"></elementInformation>
+    </elementInformations>
+    <informations></informations>
+    <description>
+        <rect width="40" height="20" antialias="false" x="-20" style="line-style:normal;line-weight:normal;filling:none;color:black" rx="0" ry="0" y="-10"/>
+        <line end2="none" length1="1.5" antialias="false" x2="0" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-20" x1="0" end1="none" length2="1.5" y2="-10"/>
+        <line end2="none" length1="1.5" antialias="false" x2="0" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="10" x1="0" end1="none" length2="1.5" y2="20"/>
+        <text rotation="0" x="-9" color="#000000" text="U&lt;" y="5" font="Sans Serif,9,-1,5,50,0,0,0,0,0"/>
+        <terminal x="0" orientation="s" uuid="{3944645e-cebb-4a0c-9283-a66dc7ddfe57}" name="" y="25"/>
+        <terminal x="0" orientation="n" uuid="{152f02b6-ae4b-43e2-a107-2372dc758455}" name="" y="-25"/>
+    </description>
+</definition>

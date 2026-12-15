@@ -1,0 +1,42 @@
+<definition type="element" width="60" link_type="simple" height="50" version="0.80" hotspot_x="35" hotspot_y="24">
+    <uuid uuid="{7a6e0818-695b-46ae-ae59-ec063ffd301e}"/>
+    <names>
+        <name lang="de">Drehschalter 2-Polig Schliesser</name>
+    </names>
+    <elementInformations/>
+    <informations></informations>
+    <description>
+        <polygon x3="14" x1="20" y1="16" y3="-10" x2="20" antialias="true" y2="10" style="line-style:normal;line-weight:normal;filling:none;color:black" closed="false"/>
+        <line length2="1.5" end2="none" x1="-17" y1="3" length1="1.5" x2="-13" antialias="true" y2="-3" style="line-style:dashed;line-weight:thin;filling:none;color:black" end1="none"/>
+        <text y="-5" text="1" x="-24" rotation="0" font="Sans Serif,4,-1,5,50,0,0,0,0,0" color="#000000"/>
+        <line length2="1.5" end2="none" x1="20" y1="-20" length1="1.5" x2="20" antialias="false" y2="-9" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none"/>
+        <line length2="1.5" end2="none" x1="-30" y1="0" length1="1.5" x2="-20" antialias="false" y2="0" style="line-style:dashed;line-weight:thin;filling:none;color:black" end1="none"/>
+        <polygon x3="-10" x1="-15" y1="0" y3="3" y5="0" x2="-12" x5="-3" antialias="true" y2="0" y4="0" style="line-style:dashed;line-weight:thin;filling:none;color:black" closed="false" x4="-8"/>
+        <line length2="1.5" end2="none" x1="-17" y1="3" length1="1.5" x2="-21" antialias="true" y2="-3" style="line-style:normal;line-weight:thin;filling:none;color:black" end1="none"/>
+        <polygon x3="-30" x1="-33" y1="4" y3="-4" x2="-30" antialias="false" y2="4" y4="-4" style="line-style:normal;line-weight:thin;filling:none;color:black" closed="false" x4="-27"/>
+        <text y="-5" text="2" x="-13" rotation="0" font="Sans Serif,4,-1,5,50,0,0,0,0,0" color="#000000"/>
+        <dynamic_text text_width="-1" y="5" Halignment="AlignLeft" Valignment="AlignTop" x="-23" rotation="0" frame="false" text_from="ElementInfo" font="Sans Serif,9,-1,5,50,0,0,0,0,0" uuid="{53f2a834-9b2c-440f-a4d9-2ed803c59e4a}" z="10">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <polygon x3="-6" x1="0" y1="20" y3="-10" x2="0" antialias="true" y2="10" style="line-style:normal;line-weight:normal;filling:none;color:black" closed="false"/>
+        <line length2="1.5" end2="none" x1="0" y1="-20" length1="1.5" x2="0" antialias="false" y2="-9" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none"/>
+        <line length2="1.5" end2="none" x1="-3" y1="0" length1="1.5" x2="16" antialias="false" y2="0" style="line-style:dashed;line-weight:thin;filling:none;color:black" end1="none"/>
+        <dynamic_text text_width="-1" y="-33" Halignment="AlignLeft" Valignment="AlignTop" x="-1" rotation="0" frame="false" text_from="UserText" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" uuid="{c18b4c3a-33d2-4d84-85eb-03400daf8756}" z="14">
+            <text>_</text>
+        </dynamic_text>
+        <dynamic_text text_width="-1" y="-33" Halignment="AlignLeft" Valignment="AlignTop" x="19" rotation="0" frame="false" text_from="UserText" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" uuid="{31c4bb28-2b41-4926-9ec3-2c6eab519fd6}" z="15">
+            <text>_</text>
+        </dynamic_text>
+        <dynamic_text text_width="-1" y="3" Halignment="AlignLeft" Valignment="AlignTop" x="19" rotation="0" frame="false" text_from="UserText" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" uuid="{c93a8039-c74f-440b-a431-a24739ba6b7b}" z="16">
+            <text>_</text>
+        </dynamic_text>
+        <dynamic_text text_width="-1" y="3" Halignment="AlignLeft" Valignment="AlignTop" x="-1" rotation="0" frame="false" text_from="UserText" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" uuid="{db9a7a42-1c02-4d6c-93fc-7887c4207c45}" z="17">
+            <text>_</text>
+        </dynamic_text>
+        <terminal y="20" orientation="s" name="" x="20" uuid="{9f5c642c-d270-4ff9-8c7b-265a9a4e8532}"/>
+        <terminal y="-20" orientation="n" name="" x="20" uuid="{3b1a998c-9b8d-41de-939c-8103c223dde3}"/>
+        <terminal y="-20" orientation="n" name="" x="0" uuid="{209ca043-dee6-49c2-81c4-937887b3281d}"/>
+        <terminal y="20" orientation="s" name="" x="0" uuid="{f3ffaa2e-e373-454e-af5e-06a2f55f4870}"/>
+    </description>
+</definition>

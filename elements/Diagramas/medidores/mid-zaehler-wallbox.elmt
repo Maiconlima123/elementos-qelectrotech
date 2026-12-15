@@ -1,0 +1,19 @@
+<definition hotspot_y="24" link_type="simple" type="element" height="50" version="0.80" width="40" hotspot_x="20">
+    <uuid uuid="{3fe5d53d-7d54-4f23-bf00-8500f6549da5}"/>
+    <names>
+        <name lang="de">MID-Zähler-Wallbox</name>
+    </names>
+    <elementInformations/>
+    <informations></informations>
+    <description>
+        <dynamic_text x="14.25" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_width="-1" Halignment="AlignLeft" y="-15.975" z="1" text_from="ElementInfo" frame="false" rotation="0" uuid="{a24d6f5b-dd1e-470f-afb8-ace9c83392b2}" Valignment="AlignTop">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line style="line-style:normal;line-weight:normal;filling:none;color:black" x2="16" length2="1.5" x1="-16" antialias="false" y1="-10.05" y2="-10.05" length1="1.5" end1="none" end2="none"/>
+        <rect x="-16" ry="0" style="line-style:normal;line-weight:normal;filling:none;color:black" y="-20" height="40" antialias="false" width="32" rx="0"/>
+        <text x="-8" color="#000000" font="Sans Serif,6,-1,5,50,0,0,0,0,0" y="2" text="MID&#xa;Zähler" rotation="0"/>
+        <terminal x="0" name="" y="-20" uuid="{68549c17-b509-4882-84fe-8d8cd4c7f161}" orientation="n"/>
+        <terminal x="0" name="" y="20" uuid="{317e5ca0-7d07-49a1-b538-398ab92b44fc}" orientation="s"/>
+    </description>
+</definition>

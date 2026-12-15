@@ -1,0 +1,39 @@
+<definition width="40" version="0.100.0" hotspot_x="5" hotspot_y="44" link_type="simple" height="90" type="element">
+    <uuid uuid="{b2b048de-5073-4c7f-acbf-137dab2fdb1c}"/>
+    <names>
+        <name lang="en">DPS</name>
+        <name lang="pt">DPS</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="description" show="1">DPS-</elementInformation>
+    </elementInformations>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <line length1="1.5" x1="20" x2="20" length2="1.5" end1="none" y1="-37" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="-25"/>
+        <text color="#000000" font="Sans Serif,4,-1,5,50,0,0,0,0,0" text="N/PE" rotation="0" y="36" x="7"/>
+        <rect rx="0" width="16" ry="0" y="6" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" x="12" height="18"/>
+        <rect rx="0" width="10" ry="0" y="13" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" x="15" height="4"/>
+        <rect rx="0" width="4" ry="0" y="-20" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" x="18" height="12"/>
+        <rect rx="0" width="16" ry="0" y="-22" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" x="12" height="18"/>
+        <rect rx="0" width="20" ry="0" y="-25" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" x="10" height="53"/>
+        <dynamic_text text_from="ElementInfo" Halignment="AlignLeft" frame="false" text_width="-1" font="Sans Serif,9,-1,5,50,0,0,0,0,0" Valignment="AlignTop" uuid="{430ce1fb-50c9-4a8c-90d0-29751f042ec6}" rotation="0" keep_visual_rotation="false" y="-50" x="20" z="7">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line length1="1.5" x1="20" x2="20" length2="1.5" end1="none" y1="28" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="40"/>
+        <line length1="1.5" x1="10" x2="0" length2="1.5" end1="none" y1="7" end2="none" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" y2="7"/>
+        <line length1="1.5" x1="10" x2="0" length2="1.5" end1="none" y1="21" end2="none" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" y2="21"/>
+        <text color="#000000" font="Sans Serif,4,-1,5,50,0,0,0,0,0" text="L/N" rotation="0" y="-30" x="10"/>
+        <line length1="1.5" x1="20" x2="20" length2="1.5" end1="none" y1="-25" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="6"/>
+        <line length1="1.5" x1="15" x2="14" length2="1.5" end1="none" y1="15" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="15"/>
+        <line length1="1.5" x1="25" x2="26" length2="1.5" end1="none" y1="15" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="15"/>
+        <polygon x1="26" x2="23" closed="false" x4="17" x5="15" y4="20" y3="20" y1="11" y5="20" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="11" x3="17"/>
+        <line length1="1.5" x1="24.1" x2="24.1" length2="1.5" end1="none" y1="32.71" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" y2="33.94"/>
+        <line length1="1.5" x1="22" x2="26.2" length2="1.5" end1="none" y1="34.55" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" y2="34.55"/>
+        <line length1="1.5" x1="22.7" x2="25.5" length2="1.5" end1="none" y1="35.77" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" y2="35.77"/>
+        <line length1="1.5" x1="23.4" x2="24.8" length2="1.5" end1="none" y1="37" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" y2="37"/>
+        <terminal name="" uuid="{1042e30b-a41d-423c-be8c-80af78047fc4}" orientation="n" y="-40" x="20" type="Generic"/>
+        <terminal name="" uuid="{34105c9f-2037-4832-af70-a6584335c521}" orientation="s" y="40" x="20" type="Generic"/>
+    </description>
+</definition>

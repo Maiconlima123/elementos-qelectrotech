@@ -1,0 +1,41 @@
+<definition width="280" hotspot_x="140" type="element" height="220" version="0.100.0" link_type="thumbnail" hotspot_y="110">
+    <uuid uuid="{8d7dfffb-ccd9-462e-b554-bddaaeeeb55e}"/>
+    <names>
+        <name lang="pt">IHM MT 8071 IP</name>
+    </names>
+    <kindInformations/>
+    <elementInformations>
+        <elementInformation show="1" name="manufacturer_reference"></elementInformation>
+        <elementInformation show="1" name="label"></elementInformation>
+        <elementInformation show="1" name="quantity"></elementInformation>
+        <elementInformation show="1" name="unity"></elementInformation>
+        <elementInformation show="1" name="machine_manufacturer_reference"></elementInformation>
+        <elementInformation show="1" name="manufacturer"></elementInformation>
+        <elementInformation show="1" name="plant"></elementInformation>
+        <elementInformation show="1" name="designation"></elementInformation>
+        <elementInformation show="1" name="supplier"></elementInformation>
+        <elementInformation show="1" name="comment"></elementInformation>
+        <elementInformation show="1" name="description"></elementInformation>
+    </elementInformations>
+    <informations></informations>
+    <description>
+        <rect width="270" ry="6" height="210" style="line-style:normal;line-weight:normal;filling:lightgray;color:black" y="-105" antialias="false" x="-134.748" rx="8"/>
+        <rect width="270" ry="0" height="150" style="line-style:normal;line-weight:normal;filling:HTMLGraySlateGray;color:black" y="-75" antialias="false" x="-134.748" rx="0"/>
+        <rect width="225" ry="10" height="125" style="line-style:normal;line-weight:normal;filling:white;color:black" y="-63" antialias="false" x="-112.748" rx="10"/>
+        <rect width="9.12161" ry="0" height="9.8" style="line-style:normal;line-weight:normal;filling:none;color:white" y="84.5" antialias="false" x="-36.1518" rx="0"/>
+        <text text="We!nview" font="Sans Serif,10,-1,5,50,0,0,0,0,0" y="93" rotation="0" x="-21" color="#ffffff"/>
+        <polygon x3="-20.2734" x5="-28.3555" y1="90.8" style="line-style:normal;line-weight:normal;filling:white;color:white" x2="-28.7193" y2="97.8" y5="93" x1="-32.0977" antialias="false" y3="96.05" y4="90.8" x4="-23.6518"/>
+        <dynamic_text text_width="-1" uuid="{e020607e-88bf-4e67-823f-5b10ff90150d}" font="Sans Serif,4,-1,5,25,0,0,0,0,0" text_from="ElementInfo" z="12" y="49" rotation="0" Halignment="AlignLeft" keep_visual_rotation="false" Valignment="AlignTop" x="-100" frame="false">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text text_width="-1" uuid="{e020607e-88bf-4e67-823f-5b10ff90150d}" font="Sans Serif,4,-1,5,25,0,0,0,0,0" text_from="ElementInfo" z="12" y="130" rotation="0" Halignment="AlignLeft" keep_visual_rotation="false" Valignment="AlignTop" x="-99" frame="false">
+            <text></text>
+            <info_name>manufacturer</info_name>
+        </dynamic_text>
+        <dynamic_text text_width="-1" uuid="{41ff577d-2aa2-4cf5-9fc4-979d6d78de82}" font="Sans Serif,5,-1,5,50,0,0,0,0,0" text_from="ElementInfo" z="19" y="110" rotation="0" Halignment="AlignLeft" keep_visual_rotation="false" Valignment="AlignTop" x="-99" frame="false">
+            <text></text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+    </description>
+</definition>

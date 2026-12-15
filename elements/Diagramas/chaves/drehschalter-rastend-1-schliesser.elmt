@@ -1,0 +1,33 @@
+<definition version="0.80" hotspot_y="24" height="50" type="element" width="40" link_type="master" hotspot_x="15">
+    <uuid uuid="{1f478ff5-7c50-4737-85db-0a66f030d169}"/>
+    <names>
+        <name lang="cs">Otočný spínač - 2 polohy (NO)</name>
+        <name lang="ar">مفتاح دوّار بوضعين</name>
+        <name lang="pl">Łącznik obrotowy przełączny</name>
+        <name lang="el">Διακόπτης 2 θέσεων</name>
+        <name lang="en">Switch 2 positions</name>
+        <name lang="nl">keuzeschakelaar 2 pos (NO)</name>
+        <name lang="de">Drehschalter rastend 1-polig Schliesser</name>
+        <name lang="fr">Interrupteur rotatif</name>
+        <name lang="it">Selettore a 2 posizioni stabili</name>
+    </names>
+    <kindInformations>
+        <kindInformation show="1" name="type">commutator</kindInformation>
+    </kindInformations>
+    <elementInformations/>
+    <informations>Author: The QElectroTech team&#xd;
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <line y1="0" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="false" x2="0" length2="1.5" end1="none" end2="none" length1="1.5" y2="0" x1="-10"/>
+        <polygon y3="3" x4="12" y1="0" style="line-style:dashed;line-weight:thin;filling:none;color:black" antialias="true" x5="17" y5="0" x2="8" y4="0" y2="0" closed="false" x3="10" x1="5"/>
+        <polygon y3="-4" x4="-7" y1="4" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" x2="-10" y4="-4" y2="4" closed="false" x3="-10" x1="-13"/>
+        <polygon y3="-10" y1="20" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true" x2="20" y2="10" closed="false" x3="14" x1="20"/>
+        <line y1="-20" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" x2="20" length2="1.5" end1="none" end2="none" length1="1.5" y2="-9" x1="20"/>
+        <dynamic_text x="25" Valignment="AlignTop" y="-10.5" rotation="0" frame="false" font="Sans Serif,9,-1,5,50,0,0,0,0,0" uuid="{a1da5437-5510-4c12-b362-953b979d359c}" Halignment="AlignLeft" text_width="-1" text_from="ElementInfo" z="10">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <terminal x="20" orientation="s" y="20" uuid="{af3c3c21-d948-4926-9530-731115e35fe1}" name=""/>
+        <terminal x="20" orientation="n" y="-20" uuid="{320227b6-5e7c-4750-9df4-027f232a8681}" name=""/>
+    </description>
+</definition>

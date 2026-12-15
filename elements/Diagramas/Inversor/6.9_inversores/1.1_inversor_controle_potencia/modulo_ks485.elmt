@@ -1,0 +1,61 @@
+<definition hotspot_x="85" height="120" link_type="master" hotspot_y="55" width="170" type="element" version="0.100.0">
+    <uuid uuid="{8088c8a3-cbb7-4acf-858d-bcf76f028c6a}"/>
+    <names>
+        <name lang="en">SSW KS485 rs 485</name>
+        <name lang="pt">SSW KS485 rs 485</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">coil</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation show="1" name="label"></elementInformation>
+        <elementInformation show="1" name="plant"></elementInformation>
+        <elementInformation show="1" name="description"></elementInformation>
+        <elementInformation show="1" name="machine_manufacturer_reference"></elementInformation>
+        <elementInformation show="1" name="comment"></elementInformation>
+        <elementInformation show="1" name="manufacturer_reference"></elementInformation>
+        <elementInformation show="1" name="supplier"></elementInformation>
+        <elementInformation show="1" name="unity"></elementInformation>
+        <elementInformation show="1" name="designation"></elementInformation>
+        <elementInformation show="1" name="manufacturer"></elementInformation>
+        <elementInformation show="1" name="quantity"></elementInformation>
+    </elementInformations>
+    <informations/>
+    <description>
+        <rect x="-80" ry="10" height="110" antialias="false" y="-50" style="line-style:normal;line-weight:normal;filling:HTMLBlueLightSteelBlue;color:black" rx="15" width="160"/>
+        <rect x="-35" ry="0" height="53" antialias="false" y="3" style="line-style:normal;line-weight:normal;filling:gray;color:black" rx="0" width="75"/>
+        <text x="-5" text=" B&#xa;(-)" color="#000000" y="10" font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="0"/>
+        <rect x="-31" ry="0" height="27" antialias="false" y="27" style="line-style:normal;line-weight:normal;filling:black;color:black" rx="0" width="66"/>
+        <rect x="-27" ry="0" height="19" antialias="false" y="31" style="line-style:normal;line-weight:normal;filling:gray;color:white" rx="0" width="58"/>
+        <circle x="15" antialias="false" y="35" style="line-style:normal;line-weight:normal;filling:HTMLYellowLightYellow;color:black" diameter="10"/>
+        <circle x="-5" antialias="false" y="35" style="line-style:normal;line-weight:normal;filling:HTMLYellowLightYellow;color:black" diameter="10"/>
+        <rect x="16" ry="0" height="2" antialias="false" y="39" style="line-style:normal;line-weight:normal;filling:white;color:black" rx="0" width="8"/>
+        <rect x="-4" ry="0" height="2" antialias="false" y="39" style="line-style:normal;line-weight:normal;filling:white;color:black" rx="0" width="8"/>
+        <circle x="-65" antialias="false" y="-15" style="line-style:normal;line-weight:normal;filling:green;color:black" diameter="10"/>
+        <circle x="55" antialias="false" y="-15" style="line-style:normal;line-weight:normal;filling:red;color:black" diameter="10"/>
+        <circle x="-25" antialias="false" y="35" style="line-style:normal;line-weight:normal;filling:HTMLYellowLightYellow;color:black" diameter="10"/>
+        <rect x="-24" ry="0" height="2" antialias="false" y="39" style="line-style:normal;line-weight:normal;filling:white;color:black" rx="0" width="8"/>
+        <line end1="none" length1="1.5" end2="none" antialias="false" x2="10" x1="10" style="line-style:normal;line-weight:normal;filling:none;color:white" y2="50" length2="1.5" y1="31"/>
+        <line end1="none" length1="1.5" end2="none" antialias="false" x2="-10" x1="-10" style="line-style:normal;line-weight:normal;filling:none;color:white" y2="50" length2="1.5" y1="31"/>
+        <text x="17" text="C&#xa;O&#xa;M" color="#000000" y="10" font="Arial Black,4,-1,5,87,0,0,0,0,0,Normal" rotation="0"/>
+        <text x="-25" text=" A&#xa;(+)" color="#000000" y="10" font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="0"/>
+        <text x="-20" text="RS 485&#xa; SSW" color="#000000" y="-30" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0"/>
+        <text x="-63" text="TX" color="#000000" y="9" font="Sans Serif,4,-1,5,50,0,0,0,0,0" rotation="0"/>
+        <text x="51" text="ERROR" color="#000000" y="9" font="Sans Serif,4,-1,5,50,0,0,0,0,0" rotation="0"/>
+        <dynamic_text z="21" x="90" text_width="-1" Valignment="AlignTop" y="-50" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="0" frame="false" keep_visual_rotation="false" uuid="{136dd989-fda5-4c9b-8fa3-98aa31d24cd7}" text_from="ElementInfo" Halignment="AlignLeft">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text z="22" x="90" text_width="-1" Valignment="AlignTop" y="-10" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="0" frame="false" keep_visual_rotation="false" uuid="{136dd989-fda5-4c9b-8fa3-98aa31d24cd7}" text_from="ElementInfo" Halignment="AlignLeft">
+            <text></text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <dynamic_text z="23" x="90" text_width="-1" Valignment="AlignTop" y="40" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" rotation="0" frame="false" keep_visual_rotation="false" uuid="{86f48113-4899-4cd5-b395-db2e21d9725f}" text_from="ElementInfo" Halignment="AlignLeft">
+            <text></text>
+            <info_name>function</info_name>
+        </dynamic_text>
+        <terminal x="20" y="42" orientation="s" name="" uuid="{71b2a7aa-bd47-4482-921a-6316d49a55d8}" type="Generic"/>
+        <terminal x="-20" y="42" orientation="s" name="" uuid="{9f8f171d-bb22-4c6b-b14f-60e0723d3419}" type="Generic"/>
+        <terminal x="0" y="42" orientation="s" name="" uuid="{6634e6f8-a41d-4ec0-8873-4fd205840d00}" type="Generic"/>
+    </description>
+</definition>

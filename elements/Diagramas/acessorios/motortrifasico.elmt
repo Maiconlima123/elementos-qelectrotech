@@ -1,0 +1,53 @@
+<definition hotspot_x="45" version="0.100.0" hotspot_y="106" height="110" link_type="simple" type="element" width="90">
+    <uuid uuid="{59a80556-78d2-406b-8198-9627535796ab}"/>
+    <names>
+        <name lang="hu">Aszinkron motor, három fázisú 6 kivezetéssel</name>
+        <name lang="en">Induction motor, three-phase 6 terminals</name>
+    </names>
+    <elementInformations>
+        <elementInformation show="1" name="machine_manufacturer_reference"></elementInformation>
+        <elementInformation show="1" name="comment"></elementInformation>
+        <elementInformation show="1" name="designation"></elementInformation>
+        <elementInformation show="1" name="supplier"></elementInformation>
+        <elementInformation show="1" name="label"></elementInformation>
+        <elementInformation show="1" name="manufacturer"></elementInformation>
+        <elementInformation show="1" name="description"></elementInformation>
+        <elementInformation show="1" name="plant"></elementInformation>
+        <elementInformation show="1" name="quantity"></elementInformation>
+        <elementInformation show="1" name="manufacturer_reference"></elementInformation>
+        <elementInformation show="1" name="unity"></elementInformation>
+    </elementInformations>
+    <informations></informations>
+    <description>
+        <dynamic_text Halignment="AlignLeft" text_from="ElementInfo" y="-100" keep_visual_rotation="false" font="Sans Serif,9,-1,5,50,0,0,0,0,0" z="1" x="35" uuid="{2ba5e8ae-bad2-814a-9748-c21a7e75a01c}" frame="false" rotation="0" text_width="-1" Valignment="AlignTop">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <text y="-85" font="Sans Serif,7,-1,5,50,0,0,0,0,0" x="1" rotation="0" color="#000000" text="V1"/>
+        <text y="-85" font="Sans Serif,7,-1,5,50,0,0,0,0,0" x="21" rotation="0" color="#000000" text="W1"/>
+        <text y="-53" font="Sans Serif,14,-1,5,50,0,0,0,0,0" x="-7" rotation="0" color="#000000" text="M"/>
+        <text y="-40" font="Sans Serif,9,-1,5,50,0,0,0,0,0" x="-9" rotation="0" color="#000000" text="3"/>
+        <arc y="-46.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x="-1" height="5" antialias="true" angle="176" start="4" width="6"/>
+        <arc y="-46.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x="5" height="5" antialias="true" angle="180" start="180" width="6"/>
+        <circle y="-80" style="line-style:normal;line-weight:normal;filling:none;color:black" x="-40" diameter="80" antialias="false"/>
+        <line x1="0" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="-80" y1="-100" x2="0" end1="none" length1="1.5" length2="1.5" antialias="false" end2="none"/>
+        <line x1="-20" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="-75" y1="-100" x2="-20" end1="none" length1="1.5" length2="1.5" antialias="false" end2="none"/>
+        <line x1="20" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="-75" y1="-100" x2="20" end1="none" length1="1.5" length2="1.5" antialias="false" end2="none"/>
+        <dynamic_text Halignment="AlignLeft" text_from="ElementInfo" y="-90" keep_visual_rotation="false" font="MS Shell Dlg 2,9,-1,5,50,0,0,0,0,0,Normál" z="15" x="-115" uuid="{a967a1c7-74c7-091f-fe84-d2b550bd9d98}" frame="false" rotation="0" text_width="-1" Valignment="AlignTop">
+            <text></text>
+        </dynamic_text>
+        <dynamic_text Halignment="AlignLeft" text_from="UserText" y="-71" keep_visual_rotation="false" font="MS Shell Dlg 2,9,-1,5,50,0,0,0,0,0,Normál" z="19" x="-121" uuid="{87caa2c4-487c-93a2-54e5-049b8acf36c2}" frame="false" rotation="0" text_width="-1" Valignment="AlignTop">
+            <text>P= kW</text>
+        </dynamic_text>
+        <dynamic_text Halignment="AlignLeft" text_from="UserText" y="-56" keep_visual_rotation="false" font="MS Shell Dlg 2,9,-1,5,50,0,0,0,0,0,Normál" z="20" x="-121" uuid="{e3623342-2f1d-f34d-899e-4c083969c259}" frame="false" rotation="0" text_width="-1" Valignment="AlignTop">
+            <text>n= 1/min</text>
+        </dynamic_text>
+        <dynamic_text Halignment="AlignLeft" text_from="UserText" y="-41" keep_visual_rotation="false" font="MS Shell Dlg 2,9,-1,5,50,0,0,0,0,0,Normál" z="20" x="-121" uuid="{6328a5b4-dba3-c058-d348-5b70882c1135}" frame="false" rotation="0" text_width="-1" Valignment="AlignTop">
+            <text>I= A</text>
+        </dynamic_text>
+        <text y="-85" font="Sans Serif,7,-1,5,50,0,0,0,0,0" x="-19" rotation="0" color="#000000" text="U1"/>
+        <terminal y="-100" orientation="n" x="-20" uuid="{8dc79ac8-54fe-49f8-b27f-923d54f26ec1}" name="" type="Generic"/>
+        <terminal y="-100" orientation="n" x="20" uuid="{f6963c12-f5ce-4853-9086-5d47128edf29}" name="" type="Generic"/>
+        <terminal y="-100" orientation="n" x="0" uuid="{4a040cbc-c053-4f90-9651-d0e1b92f4e94}" name="" type="Generic"/>
+    </description>
+</definition>

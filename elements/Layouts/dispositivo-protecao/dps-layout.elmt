@@ -1,0 +1,30 @@
+<definition width="30" version="0.100.0" hotspot_x="15" hotspot_y="46" link_type="thumbnail" height="90" type="element">
+    <uuid uuid="{28bb6faf-7fb4-41ae-96ad-ec134a4918a5}"/>
+    <names>
+        <name lang="pt">DPS</name>
+    </names>
+    <elementInformations/>
+    <informations/>
+    <description>
+        <rect rx="0" width="17" ry="0" y="-41.98" style="line-style:normal;line-weight:normal;filling:gray;color:black" antialias="false" x="-8.91" height="80"/>
+        <dynamic_text text_from="ElementInfo" Halignment="AlignLeft" frame="false" text_width="-1" font="Sans Serif,9,-1,5,50,0,0,0,0,0" Valignment="AlignTop" uuid="{73f62674-ab20-404d-bd0a-82a0bd75b967}" rotation="0" keep_visual_rotation="false" y="-70" x="5" z="2">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line length1="1.5" x1="-3.02" x2="-3.02" length2="1.5" end1="none" y1="36.44" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" y2="38.97"/>
+        <rect rx="0" width="15" ry="0" y="-25.09" style="line-style:normal;line-weight:hight;filling:HTMLGraySilver;color:black" antialias="false" x="-8" height="45.39"/>
+        <line length1="1.5" x1="1.86" x2="1.86" length2="1.5" end1="none" y1="36.44" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" y2="38.97"/>
+        <arc width="8.95" angle="-300" y="-42.74" start="60" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="true" x="-5.06" height="11.1"/>
+        <arc width="8.95" angle="-300" y="26.86" start="-120" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="true" x="-5.06" height="11.1"/>
+        <ellipse width="5.7" y="28.88" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" height="7.06" x="-3.43"/>
+        <ellipse width="5.7" y="-40.72" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="true" height="7.06" x="-3.43"/>
+        <line length1="1.5" x1="-3.02" x2="1.86" length2="1.5" end1="none" y1="32.41" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="32.41"/>
+        <line length1="1.5" x1="-0.58" x2="-0.58" length2="1.5" end1="none" y1="30.35" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="34.39"/>
+        <line length1="1.5" x1="-3.02" x2="1.86" length2="1.5" end1="none" y1="-37.19" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="-37.19"/>
+        <line length1="1.5" x1="-0.58" x2="-0.58" length2="1.5" end1="none" y1="-39.21" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="-35.17"/>
+        <line length1="1.5" x1="-7.09" x2="5.93" length2="1.5" end1="none" y1="15.26" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" y2="15.26"/>
+        <line length1="1.5" x1="-7.14" x2="5.99" length2="1.5" end1="none" y1="17.28" end2="none" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false" y2="17.28"/>
+        <polygon x1="-3.02" x2="-3.02" closed="false" x4="1.86" x5="1.86" y4="37.46" y3="39.48" y1="38.47" y5="39.48" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false" y2="39.48" x3="1.86"/>
+        <rect rx="0" width="9" ry="0" y="-20.91" style="line-style:normal;line-weight:hight;filling:HTMLGraySilver;color:black" antialias="false" x="-5" height="35.3"/>
+    </description>
+</definition>

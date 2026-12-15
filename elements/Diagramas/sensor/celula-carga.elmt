@@ -1,0 +1,49 @@
+<definition height="160" type="element" hotspot_x="80" link_type="simple" version="0.100.0" width="160" hotspot_y="70">
+    <uuid uuid="{3df23485-9a20-41e0-8883-c574dd7a410e}"/>
+    <names>
+        <name lang="en">Celula-de-carga-0</name>
+        <name lang="pt">CELULA DE CARGA</name>
+    </names>
+    <elementInformations/>
+    <informations>Created using dxf2elmt!</informations>
+    <description>
+        <text x="-55" y="30" text="S-" color="#000000" rotation="225" font="Sans Serif,9,-1,5,50,0,0,0,0,0"/>
+        <polygon y2="-20" x2="45" antialias="false" style="line-style:normal;line-weight:normal;filling:black;color:black" y4="-35" y1="-15" y3="-40" x3="25" x1="40" x4="20"/>
+        <circle antialias="false" style="line-style:normal;line-weight:normal;filling:gray;color:black" x="-75" y="5" diameter="10"/>
+        <polygon y2="55" x2="30" antialias="false" style="line-style:normal;line-weight:normal;filling:black;color:black" y4="30" y1="50" y3="35" x3="50" x1="25" x4="45"/>
+        <circle antialias="false" style="line-style:normal;line-weight:normal;filling:gray;color:black" x="-5" y="-65" diameter="10"/>
+        <circle antialias="false" style="line-style:normal;line-weight:normal;filling:gray;color:black" x="-5" y="75" diameter="10"/>
+        <polygon y2="35" x2="-50" antialias="false" style="line-style:normal;line-weight:normal;filling:black;color:black" y4="50" y1="30" y3="55" x3="-30" x1="-45" x4="-25"/>
+        <polygon y2="10" x2="-70" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" y4="10" y1="-60" y3="80" x3="0" x1="0" x4="70"/>
+        <text x="65" y="20" text="VD" color="#000000" rotation="135" font="Sans Serif,9,-1,5,50,0,0,0,0,0"/>
+        <text x="-15" y="70" text="PT" color="#000000" rotation="225" font="Sans Serif,9,-1,5,50,0,0,0,0,0"/>
+        <dynamic_text Valignment="AlignTop" text_from="ElementInfo" text_width="-1" x="50" y="-60" Halignment="AlignLeft" frame="false" z="10" keep_visual_rotation="false" rotation="0" uuid="{81ebe812-6ee9-4f0e-888b-6da93c239b7c}" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text Valignment="AlignTop" text_from="ElementInfo" text_width="-1" x="50" y="50" Halignment="AlignLeft" frame="false" z="11" keep_visual_rotation="false" rotation="0" uuid="{634f787b-c035-4faf-955e-5a708e43308f}" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal">
+            <text></text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <text x="-65" y="0" text="AM" color="#000000" rotation="315" font="Sans Serif,9,-1,5,50,0,0,0,0,0"/>
+        <text x="25" y="60" text="E-" color="#000000" rotation="135" font="Sans Serif,9,-1,5,50,0,0,0,0,0"/>
+        <line y2="10" x2="-65" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="10" x1="-75" length1="1.5"/>
+        <polygon y2="-14" x2="-41" antialias="false" style="line-style:normal;line-weight:normal;filling:black;color:black" y4="-39" y1="-19" y3="-34" x3="-21" x1="-46" x4="-26"/>
+        <text x="55" y="-10" text="S+" color="#000000" rotation="45" font="Sans Serif,9,-1,5,50,0,0,0,0,0"/>
+        <line y2="-60" x2="5" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="-60" x1="-5" length1="1.5"/>
+        <line y2="80" x2="5" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="80" x1="-5" length1="1.5"/>
+        <circle antialias="false" style="line-style:normal;line-weight:normal;filling:gray;color:black" x="65" y="5" diameter="10"/>
+        <line y2="-56" x2="0" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="-65" x1="0" length1="1.5"/>
+        <line y2="84" x2="0" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="75" x1="0" length1="1.5"/>
+        <line y2="15" x2="70" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="5" x1="70" length1="1.5"/>
+        <line y2="10" x2="75" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="10" x1="65" length1="1.5"/>
+        <line y2="14" x2="-70" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="5" x1="-70" length1="1.5"/>
+        <text x="10" y="-50" text="VM" color="#000000" rotation="45" font="Sans Serif,9,-1,5,50,0,0,0,0,0"/>
+        <text x="-19" y="-44.19" text="E+" color="#000000" rotation="315" font="Sans Serif,9,-1,5,50,0,0,0,0,0"/>
+        <text x="-20" y="0" text="CELULA&#xa;   DE&#xa;CARGA" color="#000000" rotation="0" font="Sans Serif,9,-1,5,50,0,0,0,0,0"/>
+        <terminal type="Generic" x="0" y="80" name="" uuid="{13ec0176-ea78-47ae-aa28-c8a47621ef82}" orientation="s"/>
+        <terminal type="Generic" x="70" y="10" name="" uuid="{f8f2a83b-9637-407a-be4f-60b67f94a67a}" orientation="e"/>
+        <terminal type="Generic" x="-70" y="10" name="" uuid="{230eb878-18f8-4347-99a9-ac405b8b2989}" orientation="w"/>
+        <terminal type="Generic" x="0" y="-60" name="" uuid="{c1c134b3-dce4-4c32-a466-aa5466863d2a}" orientation="n"/>
+    </description>
+</definition>

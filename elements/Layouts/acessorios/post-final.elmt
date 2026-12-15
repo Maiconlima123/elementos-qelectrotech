@@ -1,0 +1,23 @@
+<definition link_type="thumbnail" height="40" version="0.100.0" type="element" hotspot_y="19" hotspot_x="6" width="20">
+    <uuid uuid="{14ae95dd-f24a-4fb2-80b7-7d041cf909c9}"/>
+    <names>
+        <name lang="pt">Borne SKA / SIEMENS</name>
+    </names>
+    <elementInformations/>
+    <informations/>
+    <description>
+        <dynamic_text text_width="-1" rotation="270" uuid="{b96ddaf4-2da5-4443-aed8-8933dd2fca18}" z="1" Valignment="AlignTop" Halignment="AlignLeft" y="128.29" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" keep_visual_rotation="true" frame="false" text_from="ElementInfo" x="-4">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <rect rx="2" antialias="false" height="35" style="line-style:normal;line-weight:thin;filling:HTMLBrownBurlywood;color:black" ry="4" y="-17.5" width="7" x="0"/>
+        <line x1="1" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="5.82" length1="1.5" end1="none" end2="none" y1="12.03" y2="12.03"/>
+        <line x1="1.24" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="5.82" length1="1.5" end1="none" end2="none" y1="-14.8" y2="-14.8"/>
+        <circle antialias="false" style="line-style:normal;line-weight:normal;filling:gray;color:black" y="0" diameter="6" x="0.5"/>
+        <line x1="3.5" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" length2="1.5" x2="3.5" length1="1.5" end1="none" end2="none" y1="2" y2="4"/>
+        <line x1="2.45" antialias="false" style="line-style:normal;line-weight:thin;filling:none;color:black" length2="1.5" x2="4.37" length1="1.5" end1="none" end2="none" y1="3.07" y2="3.07"/>
+        <circle antialias="true" style="line-style:normal;line-weight:thin;filling:none;color:black" y="1.5" diameter="3" x="1.95"/>
+        <line x1="1" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" length2="1.5" x2="5.82" length1="1.5" end1="none" end2="none" y1="14.03" y2="14.03"/>
+        <rect rx="0" antialias="false" height="6" style="line-style:normal;line-weight:normal;filling:none;color:black" ry="0" y="-11" width="4" x="1.5"/>
+    </description>
+</definition>

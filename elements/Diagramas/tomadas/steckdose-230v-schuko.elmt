@@ -1,0 +1,36 @@
+<definition version="0.80" hotspot_x="24" width="50" hotspot_y="16" link_type="simple" height="50" type="element">
+    <uuid uuid="{e1d9f634-a0d6-4929-91da-047dd5b1a546}"/>
+    <names>
+        <name lang="nl">Contact AC + aarde</name>
+        <name lang="fr">PC 2P+T</name>
+        <name lang="it">Presa 2p+T</name>
+        <name lang="en">PC 2P+T</name>
+        <name lang="es">Enchufe 2P+T</name>
+        <name lang="pl">Gniazdo wtyczkowe</name>
+        <name lang="de">Steckdose P+N+PE</name>
+        <name lang="ar">Outlet 2P+T</name>
+        <name lang="cs">Zásuvka jednofázová</name>
+        <name lang="hu">F + N + PE csatlakozó aljzat</name>
+    </names>
+    <elementInformations/>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <arc width="6" angle="-180" x="-3" antialias="true" height="6" style="line-style:normal;line-weight:normal;filling:none;color:black" y="7" start="-180"/>
+        <text font="Sans Serif,4,-1,5,50,0,0,0,0,0" x="-15" text="  L1  PE  N" y="24.3333" rotation="0" color="#000000"/>
+        <dynamic_text Valignment="AlignTop" text_width="-1" Halignment="AlignLeft" font="Sans Serif,9,-1,5,50,0,0,0,0,0" x="22" z="2" text_from="ElementInfo" y="-20" rotation="0" uuid="{fdbfc3dc-94a0-4a78-acd3-3dce45156f2a}" frame="false">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line y1="-10" y2="7" antialias="false" end1="none" length1="1.5" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="0" x2="0" length2="1.5"/>
+        <line y1="-10" y2="7" antialias="false" end1="none" length1="1.5" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="10" x2="10" length2="1.5"/>
+        <arc width="6" angle="-180" x="-13" antialias="true" height="6" style="line-style:normal;line-weight:normal;filling:none;color:black" y="7" start="-180"/>
+        <line y1="-10" y2="7" antialias="false" end1="none" length1="1.5" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-10" x2="-10" length2="1.5"/>
+        <arc width="6" angle="-180" x="7" antialias="true" height="6" style="line-style:normal;line-weight:normal;filling:none;color:black" y="7" start="-180"/>
+        <line y1="6" y2="6" antialias="false" end1="none" length1="1.5" end2="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-4" x2="4" length2="1.5"/>
+        <rect width="38.8763" x="-19.4891" antialias="false" height="15" ry="0" style="line-style:dotted;line-weight:thin;filling:none;color:black" y="2.55095" rx="0"/>
+        <terminal name="" orientation="n" x="-10" y="-9" uuid="{c255b2cf-7205-4aa3-95c8-7093cf80ffc2}"/>
+        <terminal name="" orientation="n" x="0" y="-9" uuid="{16bce652-2178-40e6-9429-1139bfdf7aca}"/>
+        <terminal name="" orientation="n" x="10" y="-9" uuid="{fd85a39c-06c1-42b0-84c1-3d48e37f8153}"/>
+    </description>
+</definition>

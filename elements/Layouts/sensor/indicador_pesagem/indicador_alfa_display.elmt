@@ -1,0 +1,99 @@
+<definition hotspot_y="134" link_type="thumbnail" version="0.100.0" type="element" width="390" height="270" hotspot_x="195">
+    <uuid uuid="{fd1be0ae-00bc-418c-89ff-8dee7324e91a}"/>
+    <names>
+        <name lang="pt">INDICAFOR ALPA 3101</name>
+    </names>
+    <kindInformations/>
+    <elementInformations>
+        <elementInformation show="1" name="comment"></elementInformation>
+        <elementInformation show="1" name="label"></elementInformation>
+        <elementInformation show="1" name="manufacturer_reference"></elementInformation>
+        <elementInformation show="1" name="unity"></elementInformation>
+        <elementInformation show="1" name="description"></elementInformation>
+        <elementInformation show="1" name="supplier"></elementInformation>
+        <elementInformation show="1" name="manufacturer"></elementInformation>
+        <elementInformation show="1" name="designation"></elementInformation>
+        <elementInformation show="1" name="quantity"></elementInformation>
+        <elementInformation show="1" name="machine_manufacturer_reference"></elementInformation>
+        <elementInformation show="1" name="plant"></elementInformation>
+    </elementInformations>
+    <informations></informations>
+    <description>
+        <rect y="-129" ry="6" rx="8" width="380" x="-190" height="260" style="line-style:normal;line-weight:normal;filling:gray;color:black" antialias="false"/>
+        <rect y="-120" ry="10" rx="10" width="360" x="-180" height="240" style="line-style:normal;line-weight:normal;filling:HTMLGrayLightGray;color:black" antialias="false"/>
+        <rect y="-88.5" ry="10" rx="10" width="226" x="-113" height="100.5" style="line-style:normal;line-weight:normal;filling:gray;color:black" antialias="false"/>
+        <dynamic_text y="-62" keep_visual_rotation="false" text_width="-1" text_from="ElementInfo" Halignment="AlignLeft" Valignment="AlignTop" font="Sans Serif,4,-1,5,25,0,0,0,0,0" x="-49" uuid="{e020607e-88bf-4e67-823f-5b10ff90150d}" z="4" frame="false" rotation="0">
+            <text></text>
+            <info_name>manufacturer</info_name>
+        </dynamic_text>
+        <dynamic_text y="-17.5" keep_visual_rotation="false" text_width="-1" text_from="ElementInfo" Halignment="AlignLeft" Valignment="AlignTop" font="Sans Serif,5,-1,5,50,0,0,0,0,0" x="-34" uuid="{41ff577d-2aa2-4cf5-9fc4-979d6d78de82}" z="5" frame="false" rotation="0">
+            <text></text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <rect y="-79" ry="5" rx="5" width="45" x="-166" height="24" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="false"/>
+        <rect y="-79" ry="5" rx="5" width="17" x="-136" height="24" style="line-style:normal;line-weight:normal;filling:yellow;color:black" antialias="false"/>
+        <rect y="-30" ry="6" rx="6" width="45" x="-168" height="24" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="false"/>
+        <rect y="-30" ry="5" rx="5" width="17" x="-136" height="24" style="line-style:normal;line-weight:normal;filling:yellow;color:black" antialias="false"/>
+        <rect y="-80" ry="5" rx="5" width="45" x="120" height="24" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="false"/>
+        <rect y="-80" ry="5" rx="5" width="17" x="120" height="24" style="line-style:normal;line-weight:normal;filling:yellow;color:black" antialias="false"/>
+        <rect y="-30" ry="5" rx="5" width="45" x="120" height="24" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="false"/>
+        <rect y="-30" ry="5" rx="2" width="17" x="120" height="24" style="line-style:normal;line-weight:normal;filling:yellow;color:black" antialias="false"/>
+        <line length1="1.5" end1="none" y2="-73" x1="-150" end2="none" x2="-150" y1="-76" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <polygon x3="-152.075" y3="-74.0747" y2="-74.0747" x1="-150.075" x2="-148.075" y1="-71.0747" style="line-style:normal;line-weight:thin;filling:black;color:black" antialias="false"/>
+        <line length1="1.5" end1="none" y2="-25" x1="-147" end2="none" x2="-150" y1="-25" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <polygon x3="-150.075" y3="-27.0747" y2="-23.0747" x1="-153.075" x2="-150.075" y1="-25.0747" style="line-style:normal;line-weight:thin;filling:black;color:black" antialias="false"/>
+        <line length1="1.5" end1="none" y2="-26" x1="151" end2="none" x2="148" y1="-26" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <polygon x3="154" y3="-26" y2="-24" x1="151" x2="151" y1="-28" style="line-style:normal;line-weight:thin;filling:black;color:black" antialias="false"/>
+        <line length1="1.5" end1="none" y2="-78" x1="149" end2="none" x2="149" y1="-75" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <polygon x3="151" y3="-76" y2="-73" x1="147" x2="149" y1="-76" style="line-style:normal;line-weight:thin;filling:black;color:black" antialias="false"/>
+        <rect y="-63" ry="0" rx="0" width="180" x="-90" height="40" style="line-style:normal;line-weight:hight;filling:HTMLGrayLightSlateGray;color:black" antialias="false"/>
+        <text y="-30" text="1" color="#ffaa00" font="Sans Serif,28,-1,5,50,0,0,0,0,0" x="-77" rotation="0"/>
+        <text y="-30" text="0" color="#ffaa00" font="Sans Serif,28,-1,5,50,0,0,0,0,0" x="-51" rotation="0"/>
+        <text y="-30.4197" text="0" color="#ffaa00" font="Sans Serif,28,-1,5,50,0,0,0,0,0" x="-22" rotation="0"/>
+        <text y="-30" text="0" color="#ffaa00" font="Sans Serif,28,-1,5,50,0,0,0,0,0" x="8" rotation="0"/>
+        <text y="-30.3148" text="0" color="#ffaa00" font="Sans Serif,28,-1,5,50,0,0,0,0,0" x="35" rotation="0"/>
+        <text y="-30" text="0" color="#ffaa00" font="Sans Serif,28,-1,5,50,0,0,0,0,0" x="60" rotation="0"/>
+        <text y="0" text="Kg" color="#000000" font="Sans Serif,13,-1,5,50,0,0,0,0,0" x="91" rotation="0"/>
+        <line length1="1.5" end1="none" y2="-42" x1="-105" end2="none" x2="-100" y1="-42" length2="1.5" style="line-style:normal;line-weight:eleve;filling:none;color:black" antialias="false"/>
+        <circle y="-4" diameter="8" x="-101" style="line-style:normal;line-weight:normal;filling:green;color:black" antialias="false"/>
+        <circle y="-4" diameter="8" x="-86" style="line-style:normal;line-weight:normal;filling:green;color:black" antialias="false"/>
+        <circle y="-4" diameter="8" x="-71" style="line-style:normal;line-weight:normal;filling:green;color:black" antialias="false"/>
+        <circle y="-4" diameter="8" x="-57" style="line-style:normal;line-weight:normal;filling:green;color:black" antialias="false"/>
+        <circle y="-4" diameter="8" x="-44" style="line-style:normal;line-weight:normal;filling:green;color:black" antialias="false"/>
+        <circle y="-77" diameter="8" x="74" style="line-style:normal;line-weight:normal;filling:green;color:black" antialias="false"/>
+        <polygon x3="88" y3="-76" y2="-70" x1="84" x2="88" y1="-73" style="line-style:normal;line-weight:thin;filling:black;color:black" antialias="false"/>
+        <polygon x3="68" y3="-76" y2="-70" x1="72" x2="68" y1="-73" style="line-style:normal;line-weight:thin;filling:black;color:black" antialias="false"/>
+        <line length1="1.5" end1="none" y2="-73" x1="88" end2="none" x2="93" y1="-73" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line length1="1.5" end1="none" y2="-73" x1="64" end2="none" x2="69" y1="-73" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <text y="-55" text="CNFG" color="#000000" font="Sans Serif,7,-1,5,50,0,0,0,0,0" x="-162" rotation="0"/>
+        <text y="-70" text="(3s)" color="#000000" font="Sans Serif,5,-1,5,50,0,0,0,0,0" x="-165" rotation="0"/>
+        <text y="-10" text="IMP" color="#000000" font="Sans Serif,7,-1,5,50,0,0,0,0,0" x="-160" rotation="0"/>
+        <text y="-60" text="ZERO" color="#000000" font="Sans Serif,7,-1,5,50,0,0,0,0,0" x="139" rotation="0"/>
+        <text y="-10" text="TARA" color="#000000" font="Sans Serif,7,-1,5,50,0,0,0,0,0" x="140" rotation="0"/>
+        <text y="-80" text="ZERO" color="#000000" font="Sans Serif,7,-1,5,50,0,0,0,0,0" x="66" rotation="0"/>
+        <rect y="22" ry="10" rx="10" width="180" x="-90" height="50" style="line-style:normal;line-weight:normal;filling:HTMLWhiteLavenderBlush;color:black" antialias="false"/>
+        <text y="42" text="ALFA" color="#000000" font="Arial,15,-1,5,75,1,0,0,0,0,Negrito Itálico" x="-10" rotation="0"/>
+        <text y="40" text="A" color="#000000" font="Arial,20,-1,5,75,1,0,0,0,0,Narrow Bold Italic" x="-30" rotation="0"/>
+        <text y="62" text="INSTRUMENTOS" color="#000000" font="Sans Serif,5,-1,5,50,0,0,0,0,0" x="-10" rotation="0"/>
+        <line length1="1.5" end1="none" y2="52" x1="-28" end2="none" x2="-36" y1="37" length2="1.5" style="line-style:normal;line-weight:eleve;filling:none;color:orange" antialias="false"/>
+        <line length1="1.5" end1="none" y2="52" x1="-38" end2="none" x2="-46" y1="37" length2="1.5" style="line-style:normal;line-weight:eleve;filling:none;color:orange" antialias="false"/>
+        <rect y="80" ry="0" rx="0" width="200" x="-100" height="30" style="line-style:normal;line-weight:normal;filling:gray;color:black" antialias="false"/>
+        <text y="-10" text="50" color="#000000" font="Sans Serif,5,-1,5,50,0,0,0,0,0" x="-102" rotation="0"/>
+        <text y="-10" text="60" color="#000000" font="Sans Serif,5,-1,5,50,0,0,0,0,0" x="-87" rotation="0"/>
+        <text y="-10" text="70" color="#000000" font="Sans Serif,5,-1,5,50,0,0,0,0,0" x="-72" rotation="0"/>
+        <text y="-10" text="80" color="#000000" font="Sans Serif,5,-1,5,50,0,0,0,0,0" x="-57" rotation="0"/>
+        <text y="-10" text="90%" color="#000000" font="Sans Serif,5,-1,5,50,0,0,0,0,0" x="-45" rotation="0"/>
+        <circle y="-13" diameter="8" x="-9" style="line-style:normal;line-weight:normal;filling:green;color:black" antialias="false"/>
+        <circle y="-13" diameter="8" x="8" style="line-style:normal;line-weight:normal;filling:green;color:black" antialias="false"/>
+        <text y="-16" text=">>" color="#000000" font="Sans Serif,5,-1,5,50,0,0,0,0,0" x="8" rotation="0"/>
+        <text y="-16" text=">100" color="#000000" font="Sans Serif,5,-1,5,50,0,0,0,0,0" x="-16" rotation="0"/>
+        <text y="5" text="B" color="#000000" font="Sans Serif,10,-1,5,50,0,0,0,0,0" x="55" rotation="0"/>
+        <text y="5" text="L" color="#000000" font="Sans Serif,10,-1,5,50,0,0,0,0,0" x="92" rotation="0"/>
+        <text y="-13" text="PESO" color="#000000" font="Sans Serif,5,-1,5,50,0,0,0,0,0" x="68" rotation="0"/>
+        <polygon x3="64" y4="-15" y3="-15" y2="-15" x1="59" x4="67" x2="59" closed="false" y1="-11" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <polygon x3="93" y4="-15" y3="-15" y2="-15" x1="96" x4="87" x2="96" closed="false" y1="-11" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <text y="8" text="BRUTO" color="#000000" font="Sans Serif,4,-1,5,50,0,0,0,0,0" x="51" rotation="0"/>
+        <text y="7" text="LIQUIDO" color="#000000" font="Sans Serif,4,-1,5,50,0,0,0,0,0" x="85" rotation="0"/>
+        <text y="68" text="INDICADOR DE PESAGEM 3101" color="#000000" font="Sans Serif,5,-1,5,50,0,0,0,0,0" x="-54" rotation="0"/>
+    </description>
+</definition>

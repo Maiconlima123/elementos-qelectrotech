@@ -1,0 +1,42 @@
+<definition hotspot_x="17" hotspot_y="24" width="50" height="50" link_type="master" type="element" version="0.100.0">
+    <uuid uuid="{0f9ae8e9-64bc-4151-9db0-85dc7b3bf000}"/>
+    <names>
+        <name lang="ru">Обмотка</name>
+        <name lang="it">Bobina</name>
+        <name lang="en">Coil</name>
+        <name lang="fr">Bobine</name>
+        <name lang="ar">ملف</name>
+        <name lang="be">Relais spoel (algemeen)</name>
+        <name lang="es">Bobina</name>
+        <name lang="nl">Spoel</name>
+        <name lang="pl">Cewka</name>
+        <name lang="hu">Tekercs</name>
+        <name lang="cs">Cívka relé</name>
+        <name lang="el">Πηνίο</name>
+        <name lang="de">Spule</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">coil</kindInformation>
+    </kindInformations>
+    <elementInformations/>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <rect width="28" height="16" rx="0" style="line-style:normal;line-weight:normal;filling:none;color:black" y="-8" antialias="false" ry="0" x="-14"/>
+        <line y2="-8" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-20" antialias="false" end2="none" x2="0" length2="1.5" x1="0" end1="none"/>
+        <dynamic_text Halignment="AlignLeft" z="3" text_from="UserText" y="11.3333" uuid="{0a58bdda-9173-48ba-acaa-35f2dc00c4bb}" rotation="0" Valignment="AlignTop" x="2" frame="false" font="Sans Serif,4,-1,5,25,0,0,0,0,0" keep_visual_rotation="false" text_width="-1">
+            <text>A2</text>
+        </dynamic_text>
+        <dynamic_text Halignment="AlignLeft" z="4" text_from="UserText" y="-24.6667" uuid="{7e98ddfe-fde0-4715-a926-9f60cf750078}" rotation="0" Valignment="AlignTop" x="2" frame="false" font="Sans Serif,4,-1,5,25,0,0,0,0,0" keep_visual_rotation="false" text_width="-1">
+            <text>A1</text>
+        </dynamic_text>
+        <line y2="20" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="8" antialias="false" end2="none" x2="0" length2="1.5" x1="0" end1="none"/>
+        <line y2="10" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-10" antialias="false" end2="none" x2="30" length2="1.5" x1="20" end1="none"/>
+        <line y2="10" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-10" antialias="false" end2="none" x2="20" length2="1.5" x1="30" end1="none"/>
+        <line y2="-10" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="-10" antialias="false" end2="none" x2="20" length2="1.5" x1="30" end1="none"/>
+        <line y2="10" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="10" antialias="false" end2="none" x2="20" length2="1.5" x1="30" end1="none"/>
+        <line y2="0" length1="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="0" antialias="false" end2="none" x2="14" length2="1.5" x1="25" end1="none"/>
+        <terminal orientation="s" y="20" uuid="{c5376fd7-bdf1-4c10-985a-0d7d5f52c8f9}" name="A2" type="Generic" x="0"/>
+        <terminal orientation="n" y="-20" uuid="{8d0fa333-2d98-4a75-8a4e-21c81cce7ec3}" name="A1" type="Generic" x="0"/>
+    </description>
+</definition>

@@ -1,0 +1,41 @@
+<definition type="element" width="50" link_type="simple" height="50" version="0.80" hotspot_x="11" hotspot_y="24">
+    <uuid uuid="{038d8bf1-f3ba-46fb-8ff6-c60a2caed00f}"/>
+    <names>
+        <name lang="de">Netzteil 230V L1/N/PE</name>
+    </names>
+    <elementInformations/>
+    <informations></informations>
+    <description>
+        <arc width="5" y="-11.5" height="5" angle="-175" x="3" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" start="0"/>
+        <line length2="1.5" end2="none" x1="20.25" y1="10" length1="1.5" x2="21.75" antialias="false" y2="10" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none"/>
+        <rect width="30" y="-15" ry="0" height="30" x="-5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" rx="0"/>
+        <arc width="5" y="-11.5" height="5" angle="-175" x="-2" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" start="180"/>
+        <dynamic_text text_width="-1" y="-8" Halignment="AlignLeft" Valignment="AlignTop" x="-24" rotation="0" frame="false" text_from="UserText" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" uuid="{a29a0f1d-1829-4f04-aa81-0ff7b544eac1}" z="5">
+            <text>_</text>
+        </dynamic_text>
+        <line length2="1.5" end2="none" x1="17.25" y1="10" length1="1.5" x2="18.75" antialias="false" y2="10" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none"/>
+        <dynamic_text text_width="-1" y="-38" Halignment="AlignLeft" Valignment="AlignTop" x="-1" rotation="0" frame="false" text_from="UserText" font="Sans Serif,5,-1,5,0,0,0,0,0,0,normal" uuid="{e79447d8-24dc-4042-9b29-92c2318e8411}" z="6">
+            <text>_</text>
+        </dynamic_text>
+        <dynamic_text text_width="-1" y="-38" Halignment="AlignLeft" Valignment="AlignTop" x="22" rotation="0" frame="false" text_from="UserText" font="Sans Serif,5,-1,5,0,0,0,0,0,0,normal" uuid="{b880e0bf-f0d0-4303-926b-9d0524a37442}" z="7">
+            <text>_</text>
+        </dynamic_text>
+        <line length2="1.5" end2="none" x1="-4.5551" y1="14.644" length1="1.5" x2="24.7722" antialias="false" y2="-14.5942" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none"/>
+        <dynamic_text text_width="-1" y="13" Halignment="AlignLeft" Valignment="AlignTop" x="-1" rotation="0" frame="false" text_from="UserText" font="Sans Serif,5,-1,5,0,0,0,0,0,0,normal" uuid="{2d715b27-f228-4a11-9cf7-bc6ef566cfd7}" z="8">
+            <text>_</text>
+        </dynamic_text>
+        <line length2="1.5" end2="none" x1="14.25" y1="10" length1="1.5" x2="15.75" antialias="false" y2="10" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none"/>
+        <dynamic_text text_width="-1" y="13" Halignment="AlignLeft" Valignment="AlignTop" x="21" rotation="0" frame="false" text_from="UserText" font="Sans Serif,5,-1,5,0,0,0,0,0,0,normal" uuid="{33de8e09-adf8-4d80-be27-ad0656e08be7}" z="9">
+            <text>_</text>
+        </dynamic_text>
+        <dynamic_text text_width="-1" y="-5" Halignment="AlignLeft" Valignment="AlignTop" x="29" rotation="0" frame="false" text_from="UserText" font="Sans Serif,5,-1,5,0,0,0,0,0,0,normal" uuid="{8fb627e6-3eed-4be0-a70a-f3dacd70edad}" z="10">
+            <text>_</text>
+        </dynamic_text>
+        <line length2="1.5" end2="none" x1="14.25" y1="12" length1="1.5" x2="21.75" antialias="false" y2="12" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none"/>
+        <terminal y="20" orientation="s" name="" x="0" uuid="{4e9cbb80-3285-4cb7-bb26-f7b1b8c51b7b}"/>
+        <terminal y="0" orientation="e" name="" x="30" uuid="{d69c6381-2b17-434e-b2c6-7fb3deec8ec2}"/>
+        <terminal y="-20" orientation="n" name="" x="20" uuid="{f4fae4b9-723a-4a9e-bc60-0edc61501b09}"/>
+        <terminal y="-20" orientation="n" name="" x="0" uuid="{cedfa285-fda7-4070-bd6d-d4c8a94b66b5}"/>
+        <terminal y="20" orientation="s" name="" x="20" uuid="{c9866b0a-8dba-4c31-b4a5-9c3077a04ba7}"/>
+    </description>
+</definition>

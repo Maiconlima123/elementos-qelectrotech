@@ -1,0 +1,31 @@
+<definition width="50" height="20" type="element" version="0.80" hotspot_y="16" link_type="simple" hotspot_x="24">
+    <uuid uuid="{dd56e931-bf45-470e-b0d4-7e22ed0f9ef4}"/>
+    <names>
+        <name lang="de">Wechselstrom senkrecht L1/N/PE</name>
+    </names>
+    <elementInformations/>
+    <informations></informations>
+    <description>
+        <line end2="none" length1="1.5" antialias="false" x2="-20" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="0" x1="-20" end1="none" length2="1.5" y2="-5"/>
+        <line end2="none" length1="1.5" antialias="false" x2="0" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="0" x1="0" end1="none" length2="1.5" y2="-5"/>
+        <line end2="none" length1="1.5" antialias="false" x2="20" style="line-style:normal;line-weight:normal;filling:none;color:black" y1="0" x1="20" end1="none" length2="1.5" y2="-5"/>
+        <dynamic_text rotation="0" x="-27" uuid="{7536e28e-d07b-4f18-ab0b-e970ed2011e9}" Halignment="AlignLeft" z="4" y="5" font="Sans Serif,5,-1,5,0,0,0,0,0,0,normal" frame="false" text_from="UserText" Valignment="AlignTop" text_width="-1">
+            <text>L1</text>
+        </dynamic_text>
+        <dynamic_text rotation="0" x="-6" uuid="{b41d8516-0a95-420e-bba4-4ab3319cd367}" Halignment="AlignLeft" z="5" y="5" font="Sans Serif,5,-1,5,0,0,0,0,0,0,normal" frame="false" text_from="UserText" Valignment="AlignTop" text_width="-1">
+            <text>N</text>
+        </dynamic_text>
+        <dynamic_text rotation="0" x="12" uuid="{c124cd99-28a9-422a-bfa0-2ada80520161}" Halignment="AlignLeft" z="6" y="5" font="Sans Serif,5,-1,5,0,0,0,0,0,0,normal" frame="false" text_from="UserText" Valignment="AlignTop" text_width="-1">
+            <text>PE</text>
+        </dynamic_text>
+        <dynamic_text rotation="0" x="-24" uuid="{98a6e226-0ac2-472c-870e-132063aac125}" Halignment="AlignLeft" z="7" y="28.6188" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" frame="false" text_from="UserText" Valignment="AlignTop" text_width="-1">
+            <text></text>
+        </dynamic_text>
+        <dynamic_text rotation="0" x="-24.5036" uuid="{98a6e226-0ac2-472c-870e-132063aac125}" Halignment="AlignLeft" z="7" y="53.7231" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" frame="false" text_from="UserText" Valignment="AlignTop" text_width="-1">
+            <text></text>
+        </dynamic_text>
+        <terminal x="0" orientation="n" uuid="{949745e2-304b-42dd-a8aa-7faeb59ad85f}" name="" y="-10"/>
+        <terminal x="-20" orientation="n" uuid="{498d8bf3-d72f-4f57-becb-4b064b89f9d0}" name="" y="-10"/>
+        <terminal x="20" orientation="n" uuid="{afbd6451-8c83-4946-a714-e652f9bf6830}" name="" y="-10"/>
+    </description>
+</definition>

@@ -1,0 +1,34 @@
+<definition height="800" link_type="simple" width="820" hotspot_x="615" type="element" hotspot_y="400" version="0.100.0">
+    <uuid uuid="{963511fe-f247-4d6d-80d4-ee9d597dd4c4}"/>
+    <names>
+        <name lang="pt">Painel 800 x400 cpm placa</name>
+    </names>
+    <elementInformations>
+        <elementInformation name="plant" show="1"></elementInformation>
+        <elementInformation name="designation" show="1"></elementInformation>
+        <elementInformation name="description" show="1"></elementInformation>
+        <elementInformation name="comment" show="1"></elementInformation>
+        <elementInformation name="quantity" show="1"></elementInformation>
+        <elementInformation name="label" show="1"></elementInformation>
+        <elementInformation name="machine_manufacturer_reference" show="1"></elementInformation>
+        <elementInformation name="manufacturer" show="1"></elementInformation>
+        <elementInformation name="supplier" show="1"></elementInformation>
+        <elementInformation name="unity" show="1"></elementInformation>
+        <elementInformation name="manufacturer_reference" show="1"></elementInformation>
+    </elementInformations>
+    <informations></informations>
+    <description>
+        <rect height="790" style="line-style:normal;line-weight:eleve;filling:HTMLGrayGainsboro;color:black" width="400" ry="2" antialias="false" y="-395" x="-610" rx="2"/>
+        <rect height="790" style="line-style:normal;line-weight:eleve;filling:HTMLGrayGainsboro;color:black" width="400" ry="2" antialias="false" y="-395" x="-200" rx="2"/>
+        <rect height="50" style="line-style:normal;line-weight:normal;filling:black;color:black" width="14" ry="0" antialias="false" y="-220" x="-212" rx="0"/>
+        <rect height="730" style="line-style:normal;line-weight:eleve;filling:HTMLOrangeDarkOrange;color:black" width="350" ry="2" antialias="false" y="-365" x="-175" rx="2"/>
+        <rect height="50" style="line-style:normal;line-weight:normal;filling:black;color:black" width="14" ry="0" antialias="false" y="165" x="-212" rx="0"/>
+        <circle style="line-style:normal;line-weight:normal;filling:black;color:black" diameter="2" antialias="false" y="-170" x="-206"/>
+        <circle style="line-style:normal;line-weight:eleve;filling:black;color:black" diameter="30" antialias="false" y="-13.5" x="-565"/>
+        <circle style="line-style:normal;line-weight:normal;filling:black;color:black" diameter="2" antialias="false" y="215" x="-206"/>
+        <circle style="line-style:normal;line-weight:normal;filling:white;color:white" diameter="20" antialias="false" y="-8.5" x="-560"/>
+        <circle style="line-style:normal;line-weight:normal;filling:black;color:black" diameter="2" antialias="false" y="163" x="-206"/>
+        <rect height="5" style="line-style:normal;line-weight:normal;filling:black;color:black" width="40" ry="0" antialias="false" y="0" x="-565" rx="0"/>
+        <circle style="line-style:normal;line-weight:normal;filling:black;color:black" diameter="2" antialias="false" y="-222" x="-206"/>
+    </description>
+</definition>

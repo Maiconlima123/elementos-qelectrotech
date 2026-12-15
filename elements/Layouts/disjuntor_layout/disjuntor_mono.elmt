@@ -1,0 +1,52 @@
+<definition width="30" hotspot_x="15" type="element" height="90" version="0.100.0" link_type="thumbnail" hotspot_y="46">
+    <uuid uuid="{12e9bb9a-b529-4139-a800-d55f6308888f}"/>
+    <names>
+        <name lang="pt">Disjuntor mono</name>
+    </names>
+    <kindInformations/>
+    <elementInformations>
+        <elementInformation show="1" name="manufacturer_reference"></elementInformation>
+        <elementInformation show="1" name="label"></elementInformation>
+        <elementInformation show="1" name="quantity"></elementInformation>
+        <elementInformation show="1" name="unity"></elementInformation>
+        <elementInformation show="1" name="machine_manufacturer_reference"></elementInformation>
+        <elementInformation show="1" name="manufacturer"></elementInformation>
+        <elementInformation show="1" name="plant"></elementInformation>
+        <elementInformation show="1" name="designation"></elementInformation>
+        <elementInformation show="1" name="supplier"></elementInformation>
+        <elementInformation show="1" name="comment"></elementInformation>
+        <elementInformation show="1" name="description"></elementInformation>
+    </elementInformations>
+    <informations/>
+    <description>
+        <rect width="17" ry="0" height="80" style="line-style:normal;line-weight:normal;filling:gray;color:black" y="-41.985" antialias="false" x="-8.90786" rx="0"/>
+        <dynamic_text text_width="-1" uuid="{73f62674-ab20-404d-bd0a-82a0bd75b967}" font="Sans Serif,9,-1,5,50,0,0,0,0,0" text_from="ElementInfo" z="2" y="-70" rotation="0" Halignment="AlignLeft" keep_visual_rotation="false" Valignment="AlignTop" x="-10" frame="false">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <line end2="none" y1="36.4447" end1="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" x2="-3.02357" y2="38.9665" x1="-3.02357" antialias="false" length1="1.5"/>
+        <rect width="15" ry="0" height="45.3917" style="line-style:normal;line-weight:hight;filling:HTMLGraySilver;color:black" y="-25.0864" antialias="false" x="-8" rx="0"/>
+        <rect width="8.14048" ry="0" height="12.1044" style="line-style:normal;line-weight:normal;filling:black;color:black" y="0.13117" antialias="false" x="-4.65167" rx="0"/>
+        <line end2="none" y1="36.4447" end1="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" x2="1.86071" y2="38.9665" x1="1.86071" antialias="false" length1="1.5"/>
+        <arc width="8.95452" start="60" height="11.0957" style="line-style:normal;line-weight:thin;filling:none;color:black" y="-42.7387" antialias="true" angle="-300" x="-5.05869"/>
+        <arc width="8.95452" start="-120" height="11.0957" style="line-style:normal;line-weight:thin;filling:none;color:black" y="26.8618" antialias="true" angle="-300" x="-5.05869"/>
+        <ellipse width="5.69833" height="7.06093" style="line-style:normal;line-weight:normal;filling:white;color:black" y="28.8792" antialias="true" x="-3.4306"/>
+        <ellipse width="5.69833" height="7.06093" style="line-style:normal;line-weight:normal;filling:white;color:black" y="-40.7213" antialias="true" x="-3.4306"/>
+        <line end2="none" y1="32.4097" end1="none" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="1.86071" y2="32.4097" x1="-3.02357" antialias="false" length1="1.5"/>
+        <line end2="none" y1="30.3462" end1="none" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-0.581429" y2="34.3928" x1="-0.581429" antialias="false" length1="1.5"/>
+        <line end2="none" y1="-37.1909" end1="none" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="1.86071" y2="-37.1909" x1="-3.02357" antialias="false" length1="1.5"/>
+        <line end2="none" y1="-39.2083" end1="none" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-0.581429" y2="-35.1735" x1="-0.581429" antialias="false" length1="1.5"/>
+        <rect width="11.3967" ry="0" height="3.02611" style="line-style:normal;line-weight:thin;filling:black;color:white" y="-1.88626" antialias="false" x="-6.27976" rx="0"/>
+        <line end2="none" y1="15.2617" end1="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" x2="5.93095" y2="15.2617" x1="-7.09381" antialias="false" length1="1.5"/>
+        <line end2="none" y1="17.2791" end1="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" x2="5.98522" y2="17.2791" x1="-7.14391" antialias="false" length1="1.5"/>
+        <polygon x3="1.86071" x5="1.86071" y1="38.4708" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-3.02357" y2="39.4796" y5="39.4796" x1="-3.02357" antialias="false" closed="false" y3="39.4796" y4="37.4621" x4="1.86071"/>
+        <line end2="none" y1="-0.87755" end1="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:white" x2="5.1169" y2="-0.87755" x1="-6.27976" antialias="false" length1="1.5"/>
+        <line end2="none" y1="8.2008" end1="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:white" x2="-3.83762" y2="10.2182" x1="-3.83762" antialias="false" length1="1.5"/>
+        <line end2="none" y1="9.2095" end1="none" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:white" x2="-2.03828" y2="9.2095" x1="-2.30497" antialias="false" length1="1.5"/>
+        <ellipse width="1.6281" height="2.01741" style="line-style:normal;line-weight:thin;filling:none;color:white" y="8.2008" antialias="true" x="-0.581429"/>
+        <polygon x3="1.58241" x5="1.58241" y1="8.2008" style="line-style:normal;line-weight:thin;filling:none;color:white" x2="2.67476" y2="10.2182" y5="10.2182" x1="2.67476" antialias="false" closed="false" y3="8.2008" y4="10.2182" x4="1.58241"/>
+        <dynamic_text text_width="-1" uuid="{0b7568cd-41c6-4006-ac54-1c4465987c91}" font="Sans Serif,4,-1,5,25,0,0,0,0,0" text_from="UserText" z="26" y="-25.0864" rotation="0" Halignment="AlignLeft" keep_visual_rotation="false" Valignment="AlignTop" x="-7.09381" frame="false">
+            <text>_A</text>
+        </dynamic_text>
+    </description>
+</definition>

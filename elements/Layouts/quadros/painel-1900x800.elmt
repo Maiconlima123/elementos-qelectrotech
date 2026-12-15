@@ -1,0 +1,22 @@
+<definition type="element" hotspot_x="405" link_type="thumbnail" width="810" height="2010" hotspot_y="955" version="0.100.0">
+    <uuid uuid="{54613ff0-9173-4b07-974c-2afbe2ce1b8a}"/>
+    <names>
+        <name lang="pt">Quadro 1900x800</name>
+    </names>
+    <elementInformations>
+        <elementInformation show="1" name="description">Plaque pleine pour coffret Atlantic , Atlantic Inox et Marina hauteur 500 x largeur 400</elementInformation>
+        <elementInformation show="1" name="designation">036055</elementInformation>
+        <elementInformation show="1" name="manufacturer">Legrand</elementInformation>
+    </elementInformations>
+    <informations/>
+    <description>
+        <rect y="-950" ry="5" style="line-style:normal;line-weight:normal;filling:HTMLGraySilver;color:black" x="-400" antialias="false" width="800" height="1900" rx="5"/>
+        <rect y="-940" ry="5" style="line-style:normal;line-weight:normal;filling:HTMLGraySilver;color:black" x="-395" antialias="false" width="790" height="1880" rx="5"/>
+        <rect y="-100" ry="7" style="line-style:normal;line-weight:normal;filling:black;color:black" x="340" antialias="false" width="40" height="190" rx="7"/>
+        <rect y="950" ry="5" style="line-style:normal;line-weight:normal;filling:HTMLGrayBlack;color:black" x="-390" antialias="false" width="780" height="100" rx="5"/>
+        <rect y="-80" ry="10" style="line-style:normal;line-weight:normal;filling:none;color:white" x="350" antialias="false" width="20" height="150" rx="10"/>
+        <circle diameter="15" y="45" style="line-style:normal;line-weight:normal;filling:none;color:white" x="352.5" antialias="false"/>
+        <rect y="45" ry="0" style="line-style:normal;line-weight:normal;filling:white;color:white" x="359" antialias="false" width="2" height="15" rx="0"/>
+        <circle diameter="20" y="-80" style="line-style:normal;line-weight:normal;filling:none;color:white" x="350" antialias="false"/>
+    </description>
+</definition>

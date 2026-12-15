@@ -1,0 +1,28 @@
+<definition link_type="thumbnail" height="560" hotspot_x="455" hotspot_y="280" type="element" width="910" version="0.100.0">
+    <uuid uuid="{f26917b4-297a-4688-8b86-94fb7f4acbf8}"/>
+    <names>
+        <name lang="pt">placa de montagem 900 x 550</name>
+    </names>
+    <kindInformations/>
+    <elementInformations>
+        <elementInformation name="machine_manufacturer_reference" show="1"></elementInformation>
+        <elementInformation name="description" show="1">Plaque pleine pour coffret Atlantic , Atlantic Inox et Marina hauteur 500 x largeur 400</elementInformation>
+        <elementInformation name="unity" show="1"></elementInformation>
+        <elementInformation name="comment" show="1"></elementInformation>
+        <elementInformation name="quantity" show="1"></elementInformation>
+        <elementInformation name="designation" show="1">036055</elementInformation>
+        <elementInformation name="label" show="1"></elementInformation>
+        <elementInformation name="plant" show="1"></elementInformation>
+        <elementInformation name="manufacturer_reference" show="1"></elementInformation>
+        <elementInformation name="manufacturer" show="1">Legrand</elementInformation>
+        <elementInformation name="supplier" show="1"></elementInformation>
+    </elementInformations>
+    <informations/>
+    <description>
+        <rect rx="0" ry="0" y="-275" height="550" width="900" style="line-style:normal;line-weight:eleve;filling:HTMLOrangeOrange;color:black" x="-450" antialias="false"/>
+        <rect rx="4" ry="2.5" y="-265" height="15" width="8" style="line-style:normal;line-weight:hight;filling:white;color:black" x="432" antialias="false"/>
+        <rect rx="10" ry="2.5" y="250" height="15" width="8" style="line-style:normal;line-weight:hight;filling:white;color:black" x="-440" antialias="false"/>
+        <rect rx="10" ry="2.5" y="250" height="15" width="8" style="line-style:normal;line-weight:hight;filling:white;color:black" x="432" antialias="false"/>
+        <rect rx="10" ry="2.5" y="-265" height="15" width="8" style="line-style:normal;line-weight:hight;filling:white;color:black" x="-440" antialias="false"/>
+    </description>
+</definition>

@@ -1,0 +1,27 @@
+<definition width="60" hotspot_x="55" type="element" height="160" version="0.100.0" link_type="thumbnail" hotspot_y="5">
+    <uuid uuid="{1d7c7382-7ef3-4ffe-add9-e18332902bb4}"/>
+    <names>
+        <name lang="pt">Canaleta 50 canto esquerdo</name>
+    </names>
+    <kindInformations/>
+    <elementInformations>
+        <elementInformation show="1" name="manufacturer_reference"></elementInformation>
+        <elementInformation show="1" name="label"></elementInformation>
+        <elementInformation show="1" name="quantity"></elementInformation>
+        <elementInformation show="1" name="unity"></elementInformation>
+        <elementInformation show="1" name="machine_manufacturer_reference"></elementInformation>
+        <elementInformation show="1" name="manufacturer"></elementInformation>
+        <elementInformation show="1" name="plant"></elementInformation>
+        <elementInformation show="1" name="designation"></elementInformation>
+        <elementInformation show="1" name="supplier"></elementInformation>
+        <elementInformation show="1" name="comment"></elementInformation>
+        <elementInformation show="1" name="description"></elementInformation>
+    </elementInformations>
+    <informations></informations>
+    <description>
+        <polygon x3="5.68434e-14" x5="-50" y1="50" x6="-50" y6="50" style="line-style:normal;line-weight:hight;filling:gray;color:gray" x2="-50" y2="150" y5="50" x1="-50" antialias="false" y3="150" y4="-2.84217e-14" x4="0"/>
+        <line end2="none" y1="0" end1="none" length2="1.5" style="line-style:normal;line-weight:hight;filling:none;color:black" x2="-50" y2="50" x1="0" antialias="false" length1="1.5"/>
+        <line end2="none" y1="50" end1="none" length2="1.5" style="line-style:normal;line-weight:hight;filling:none;color:black" x2="-50" y2="150" x1="-50" antialias="false" length1="1.5"/>
+        <line end2="none" y1="0" end1="none" length2="1.5" style="line-style:normal;line-weight:hight;filling:none;color:black" x2="0" y2="150" x1="0" antialias="false" length1="1.5"/>
+    </description>
+</definition>

@@ -1,0 +1,27 @@
+<definition height="20" hotspot_y="15" type="element" link_type="thumbnail" width="20" hotspot_x="3" version="0.100.0">
+    <uuid uuid="{3f98a606-9671-436a-86c7-97bf039ebee0}"/>
+    <names>
+        <name lang="pt">Cota de informação</name>
+    </names>
+    <kindInformations/>
+    <elementInformations>
+        <elementInformation name="quantity" show="1"></elementInformation>
+        <elementInformation name="designation" show="1"></elementInformation>
+        <elementInformation name="machine_manufacturer_reference" show="1"></elementInformation>
+        <elementInformation name="description" show="1"></elementInformation>
+        <elementInformation name="label" show="1"></elementInformation>
+        <elementInformation name="unity" show="1"></elementInformation>
+        <elementInformation name="manufacturer_reference" show="1"></elementInformation>
+        <elementInformation name="plant" show="1"></elementInformation>
+        <elementInformation name="comment" show="1"></elementInformation>
+        <elementInformation name="supplier" show="1"></elementInformation>
+        <elementInformation name="manufacturer" show="1"></elementInformation>
+    </elementInformations>
+    <informations/>
+    <description>
+        <line length1="1.5" x1="0" length2="1.5" end2="none" x2="0" end1="none" y1="-10" style="line-style:normal;line-weight:normal;filling:none;color:red" y2="0" antialias="false"/>
+        <polygon y3="-7.5" x1="7" x2="0" y1="-2.5" style="line-style:normal;line-weight:normal;filling:red;color:red" x3="7" y2="-5" antialias="false"/>
+        <line length1="1.5" x1="7.35" length2="1.5" end2="none" x2="10.5" end1="none" y1="-5" style="line-style:normal;line-weight:normal;filling:none;color:red" y2="-5" antialias="false"/>
+        <terminal y="-5" name="" type="Generic" uuid="{cbdb8aef-dba9-4941-aa34-f35e282f51a3}" x="11" orientation="e"/>
+    </description>
+</definition>

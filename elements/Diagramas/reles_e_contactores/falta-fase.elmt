@@ -1,0 +1,65 @@
+<definition hotspot_x="65" version="0.100.0" hotspot_y="59" height="120" link_type="simple" type="element" width="140">
+    <uuid uuid="{95578b27-6dcb-4bf0-be1e-96e0bdebc221}"/>
+    <names>
+        <name lang="pt">RELE FALTA DE FASE</name>
+    </names>
+    <elementInformations>
+        <elementInformation show="1" name="machine_manufacturer_reference"></elementInformation>
+        <elementInformation show="1" name="comment"></elementInformation>
+        <elementInformation show="1" name="designation"></elementInformation>
+        <elementInformation show="1" name="supplier"></elementInformation>
+        <elementInformation show="1" name="label"></elementInformation>
+        <elementInformation show="1" name="manufacturer">WEG</elementInformation>
+        <elementInformation show="1" name="description">RELÉ MONITORAMENTO FASE</elementInformation>
+        <elementInformation show="1" name="plant"></elementInformation>
+        <elementInformation show="1" name="quantity"></elementInformation>
+        <elementInformation show="1" name="manufacturer_reference"></elementInformation>
+        <elementInformation show="1" name="unity"></elementInformation>
+    </elementInformations>
+    <informations></informations>
+    <description>
+        <line x1="4" style="line-style:dashed;line-weight:normal;filling:none;color:black" y2="-50" y1="-50" x2="28" end1="none" length1="1.5" length2="1.5" antialias="false" end2="none"/>
+        <line x1="3" style="line-style:dashed;line-weight:normal;filling:none;color:black" y2="50" y1="50" x2="27" end1="none" length1="1.5" length2="1.5" antialias="false" end2="none"/>
+        <text y="45" font="Sans Serif,7,-1,5,50,0,0,0,0,0" x="-5" rotation="0" color="#000000" text="15"/>
+        <circle y="47.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x="-2.5" diameter="5" antialias="false"/>
+        <text y="-37" font="Sans Serif,7,-1,5,50,0,0,0,0,0" x="-4" rotation="0" color="#000000" text="L2"/>
+        <circle y="-52.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x="-2.5" diameter="5" antialias="false"/>
+        <text y="44" font="Sans Serif,7,-1,5,50,0,0,0,0,0" x="-35" rotation="0" color="#000000" text="16"/>
+        <text y="43" font="Sans Serif,7,-1,5,50,0,0,0,0,0" x="25" rotation="0" color="#000000" text="18"/>
+        <text y="-37" font="Sans Serif,7,-1,5,50,0,0,0,0,0" x="26" rotation="0" color="#000000" text="L3"/>
+        <circle y="47.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x="-32.5" diameter="5" antialias="false"/>
+        <circle y="47.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x="27.5" diameter="5" antialias="false"/>
+        <circle y="-52.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x="27.5" diameter="5" antialias="false"/>
+        <circle y="-52.5" style="line-style:normal;line-weight:normal;filling:none;color:black" x="-32.5" diameter="5" antialias="false"/>
+        <text y="-38" font="Sans Serif,7,-1,5,50,0,0,0,0,0" x="-35" rotation="0" color="#000000" text="L1"/>
+        <dynamic_text Halignment="AlignLeft" text_from="ElementInfo" y="23" keep_visual_rotation="false" font="Sans Serif,9,-1,5,50,0,0,0,0,0" z="17" x="76" uuid="{f7199010-b7ad-4336-b9ee-0c9c18b6f00e}" frame="false" rotation="0" text_width="-1" Valignment="AlignTop">
+            <text></text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <dynamic_text Halignment="AlignLeft" text_from="ElementInfo" y="-47" keep_visual_rotation="false" font="Sans Serif,9,-1,5,50,0,0,0,0,0" z="17" x="76" uuid="{f7199010-b7ad-4336-b9ee-0c9c18b6f00e}" frame="false" rotation="0" text_width="-1" Valignment="AlignTop">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text Halignment="AlignLeft" text_from="ElementInfo" y="-30" keep_visual_rotation="false" font="Sans Serif,7,-1,5,50,0,0,0,0,0" z="17" x="-60" uuid="{f7199010-b7ad-4336-b9ee-0c9c18b6f00e}" frame="false" rotation="0" text_width="-1" Valignment="AlignTop">
+            <text>RELÉ MONITORAMENTO FASE</text>
+            <info_name>description</info_name>
+        </dynamic_text>
+        <dynamic_text Halignment="AlignLeft" text_from="ElementInfo" y="-10" keep_visual_rotation="false" font="Sans Serif,7,-1,5,50,0,0,0,0,0" z="17" x="-60" uuid="{f7199010-b7ad-4336-b9ee-0c9c18b6f00e}" frame="false" rotation="0" text_width="-1" Valignment="AlignTop">
+            <text>WEG</text>
+            <info_name>manufacturer</info_name>
+        </dynamic_text>
+        <polygon x1="-33" x3="-60" style="line-style:dashed;line-weight:normal;filling:none;color:black" y2="50" y1="50" x2="-60" y3="-50" x4="-33" y4="-50" closed="false" antialias="false"/>
+        <line x1="-26" style="line-style:dashed;line-weight:normal;filling:none;color:black" y2="-50" y1="-50" x2="-2" end1="none" length1="1.5" length2="1.5" antialias="false" end2="none"/>
+        <polygon x1="-30" x3="-10" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="10" y1="35" x2="-30" y3="10" closed="false" antialias="false"/>
+        <polygon x1="30" x3="10" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="10" y1="29" x2="30" y3="10" closed="false" antialias="false"/>
+        <polygon x1="0" x3="-12" style="line-style:normal;line-weight:normal;filling:none;color:black" y2="22" y1="35" x2="0" y3="6" closed="false" antialias="false"/>
+        <line x1="-27" style="line-style:dashed;line-weight:normal;filling:none;color:black" y2="50" y1="50" x2="-3" end1="none" length1="1.5" length2="1.5" antialias="false" end2="none"/>
+        <polygon x1="33" x3="70" style="line-style:dashed;line-weight:normal;filling:none;color:black" y2="50" y1="50" x2="70" y3="-50" x4="33" y4="-50" closed="false" antialias="false"/>
+        <terminal y="-52" orientation="n" x="-30" uuid="{86bb0552-b7d8-4802-9ab5-b04b0543dc9f}" name="" type="Generic"/>
+        <terminal y="52" orientation="s" x="30" uuid="{9d04cba4-f68e-4aeb-a91c-9eb7fb9c440f}" name="" type="Generic"/>
+        <terminal y="-52" orientation="n" x="30" uuid="{a92408e3-2c94-4eaa-8a59-f7d83e6542b8}" name="" type="Generic"/>
+        <terminal y="48" orientation="n" x="0" uuid="{b82f5dc6-553c-466c-a71d-11a2f7d91db1}" name="" type="Generic"/>
+        <terminal y="52" orientation="s" x="-30" uuid="{96566371-e0f1-43b2-9096-65b9e847c13c}" name="" type="Generic"/>
+        <terminal y="-52" orientation="n" x="0" uuid="{fbb1a30a-968f-4cea-9003-b41ff02751f6}" name="" type="Generic"/>
+    </description>
+</definition>

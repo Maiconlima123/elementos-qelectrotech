@@ -1,0 +1,49 @@
+<definition link_type="terminal" height="40" hotspot_x="9" type="element" width="20" version="0.100.0" hotspot_y="19">
+    <uuid uuid="{aed5cba0-6a0d-4abb-a739-a3980f00d720}"/>
+    <names>
+        <name lang="pt">Borne passagem</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">generic</kindInformation>
+        <kindInformation name="function">generic</kindInformation>
+    </kindInformations>
+    <elementInformations>
+        <elementInformation name="plant" show="1"></elementInformation>
+        <elementInformation name="machine_manufacturer_reference" show="1"></elementInformation>
+        <elementInformation name="label" show="1"></elementInformation>
+        <elementInformation name="unity" show="1"></elementInformation>
+        <elementInformation name="quantity" show="1"></elementInformation>
+        <elementInformation name="comment" show="1"></elementInformation>
+        <elementInformation name="designation" show="1"></elementInformation>
+        <elementInformation name="supplier" show="1"></elementInformation>
+        <elementInformation name="manufacturer_reference" show="1"></elementInformation>
+        <elementInformation name="description" show="1"></elementInformation>
+        <elementInformation name="manufacturer" show="1"></elementInformation>
+    </elementInformations>
+    <informations></informations>
+    <description>
+        <dynamic_text x="20" y="-13" text_width="-1" text_from="ElementInfo" rotation="90" frame="false" Halignment="AlignLeft" Valignment="AlignTop" font="MS Shell Dlg 2,4,-1,5,75,0,0,0,0,0,Gras" keep_visual_rotation="true" uuid="{87086c7c-763a-4651-8802-11e909444562}" z="1">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <ellipse x="-1.075" y="-7.1" height="2.1" style="line-style:normal;line-weight:normal;filling:none;color:black" width="3.15" antialias="true"/>
+        <ellipse x="-1.075" y="5.2" height="2.1" style="line-style:normal;line-weight:normal;filling:none;color:black" width="3.15" antialias="true"/>
+        <line end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="1.4" y1="5.65" length2="1.5" antialias="false" length1="1.5" end2="none" x2="-0.4" y2="6.85"/>
+        <line end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="1.4" y1="-6.65" length2="1.5" antialias="false" length1="1.5" end2="none" x2="-0.4" y2="-5.45"/>
+        <line end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-0.4" y1="5.65" length2="1.5" antialias="false" length1="1.5" end2="none" x2="1.4" y2="6.85"/>
+        <line end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-0.4" y1="-6.65" length2="1.5" antialias="false" length1="1.5" end2="none" x2="1.4" y2="-5.45"/>
+        <rect x="-4" y="-11.75" height="24" ry="0" style="line-style:normal;line-weight:hight;filling:none;color:black" width="9" antialias="false" rx="0"/>
+        <line end1="none" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="0.5" y1="5.35" length2="1.5" antialias="false" length1="1.5" end2="none" x2="0.5" y2="7.15"/>
+        <line end1="none" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="0.5" y1="-6.95" length2="1.5" antialias="false" length1="1.5" end2="none" x2="0.5" y2="-5.15"/>
+        <rect x="-3.1" y="-3.35" height="7.2" ry="0" style="line-style:normal;line-weight:thin;filling:gray;color:black" width="7.2" antialias="false" rx="0"/>
+        <line end1="none" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="-0.85" y1="6.25" length2="1.5" antialias="false" length1="1.5" end2="none" x2="1.85" y2="6.25"/>
+        <line end1="none" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="-0.85" y1="-6.05" length2="1.5" antialias="false" length1="1.5" end2="none" x2="1.85" y2="-6.05"/>
+        <dynamic_text x="-5" y="-13" text_width="-1" text_from="ElementInfo" rotation="90" frame="false" Halignment="AlignLeft" Valignment="AlignTop" font="MS Shell Dlg 2,4,-1,5,75,0,0,0,0,0,Gras" keep_visual_rotation="true" uuid="{0a7ec1aa-56f5-4d4e-85fa-f35ad1211760}" z="15">
+            <text></text>
+            <info_name>comment</info_name>
+            <color>#ff00ff</color>
+        </dynamic_text>
+        <terminal x="0" y="-14" name="" type="Generic" uuid="{70dcb626-fe49-48a9-9659-3e64a294e844}" orientation="n"/>
+        <terminal x="0" y="15" name="" type="Generic" uuid="{81771756-877d-4a79-878a-a2eb119f87b4}" orientation="s"/>
+    </description>
+</definition>

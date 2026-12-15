@@ -1,0 +1,70 @@
+<definition height="60" type="element" hotspot_x="5" link_type="simple" version="0.100.0" width="170" hotspot_y="3">
+    <uuid uuid="{71bd9aa0-2433-4153-88d6-bfce567f07f0}"/>
+    <names>
+        <name lang="PT">Controlador NTC</name>
+    </names>
+    <elementInformations/>
+    <informations/>
+    <description>
+        <text x="91" y="49" text="NO" color="#000000" rotation="0" font="Sans Serif,4,-1,5,50,0,0,0,0,0"/>
+        <text x="72" y="48" text="NC" color="#000000" rotation="0" font="Sans Serif,4,-1,5,50,0,0,0,0,0"/>
+        <text x="55" y="49" text="C" color="#000000" rotation="0" font="Sans Serif,4,-1,5,50,0,0,0,0,0"/>
+        <line y2="50" x2="97" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="50" x1="83" length1="1.5"/>
+        <line y2="50" x2="127.05" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="50" x1="102.96" length1="1.5"/>
+        <text x="28" y="37" text="2" color="#000000" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0"/>
+        <line y2="50" x2="147" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="50" x1="133" length1="1.5"/>
+        <text x="141" y="47" text="13" color="#000000" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0"/>
+        <text x="121" y="46" text="12" color="#000000" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0"/>
+        <text x="55" y="39" text="3" color="#000000" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0"/>
+        <text x="101" y="38" text="5" color="#000000" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0"/>
+        <text x="76" y="39" text="4" color="#000000" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0"/>
+        <line y2="50" x2="27" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="50" x1="13" length1="1.5"/>
+        <circle antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" x="127.5" y="47.5" diameter="5"/>
+        <circle antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" x="97.5" y="47.5" diameter="5"/>
+        <circle antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" x="77.5" y="47.5" diameter="5"/>
+        <circle antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" x="7.5" y="47.5" diameter="5"/>
+        <circle antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" x="27.5" y="47.5" diameter="5"/>
+        <line y2="50" x2="160" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="0" x1="160" length1="1.5"/>
+        <line y2="0" x2="159.08" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="0" x1="-0.08" length1="1.5"/>
+        <circle antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" x="147.5" y="47.5" diameter="5"/>
+        <line y2="50" x2="0" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="0" x1="0" length1="1.5"/>
+        <circle antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" x="57.5" y="47.5" diameter="5"/>
+        <line y2="50" x2="7" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="50" x1="0" length1="1.5"/>
+        <line y2="50" x2="159" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="50" x1="153" length1="1.5"/>
+        <line y2="50" x2="77" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="50" x1="63" length1="1.5"/>
+        <line y2="50" x2="57" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="50" x1="33" length1="1.5"/>
+        <line y2="30" x2="60" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="47" x1="60" length1="1.5"/>
+        <line y2="40" x2="80" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="47" x1="80" length1="1.5"/>
+        <line y2="30" x2="90" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="30" x1="60" length1="1.5"/>
+        <line y2="40" x2="100" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="47" x1="100" length1="1.5"/>
+        <line y2="36" x2="90" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="30" x1="90" length1="1.5"/>
+        <line y2="43" x2="87" end2="none" length2="1.5" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="36" x1="90" length1="1.5"/>
+        <line y2="40" x2="89" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="40" x1="80" length1="1.5"/>
+        <line y2="40" x2="93" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="40" x1="100" length1="1.5"/>
+        <line y2="40" x2="10" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="47" x1="10" length1="1.5"/>
+        <line y2="40" x2="30" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="47" x1="30" length1="1.5"/>
+        <line y2="20" x2="130" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="47" x1="130" length1="1.5"/>
+        <line y2="40" x2="150" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="47" x1="150" length1="1.5"/>
+        <rect height="16" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" x="146" y="24" rx="0" ry="0" width="7"/>
+        <line y2="39" x2="143" end2="none" length2="1.5" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="25" x1="156" length1="1.5"/>
+        <line y2="20" x2="149" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="20" x1="130" length1="1.5"/>
+        <line y2="24" x2="150" end2="none" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" end1="none" y1="20" x1="150" length1="1.5"/>
+        <dynamic_text Valignment="AlignTop" text_from="UserText" text_width="-1" x="125" y="0" Halignment="AlignLeft" frame="false" z="43" keep_visual_rotation="false" rotation="0" uuid="{cb398234-54be-4eef-bb33-bcbc826934f2}" font="Sans Serif,8,-1,5,50,0,0,0,0,0">
+            <text>NTC</text>
+        </dynamic_text>
+        <dynamic_text Valignment="AlignTop" text_from="ElementInfo" text_width="-1" x="12" y="10.5" Halignment="AlignLeft" frame="false" z="44" keep_visual_rotation="false" rotation="0" uuid="{700bc354-6f96-4517-8656-9a0cd0f8eaf9}" font="Sans Serif,7,-1,5,50,0,0,0,0,0">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <text x="8" y="37" text="1" color="#000000" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0"/>
+        <text x="15" y="10" text="Controlador" color="#000000" rotation="0" font="Sans Serif,8,-1,5,50,0,0,0,0,0"/>
+        <text x="12" y="49" text="220V" color="#000000" rotation="0" font="Sans Serif,5,-1,5,50,0,0,0,0,0"/>
+        <terminal type="Generic" x="60" y="52" name="" uuid="{ee1701ba-32a0-409d-a024-2b58add61c2c}" orientation="s"/>
+        <terminal type="Generic" x="80" y="52" name="" uuid="{cdcf3c80-0e6f-433a-8b57-37ad7fe985b0}" orientation="s"/>
+        <terminal type="Generic" x="100" y="52" name="" uuid="{531895e4-1206-466f-9a42-f92683119182}" orientation="s"/>
+        <terminal type="Generic" x="30" y="52" name="" uuid="{fbce819b-6689-432f-846a-36eb01a6158c}" orientation="s"/>
+        <terminal type="Generic" x="10" y="52" name="" uuid="{92155e94-500d-481f-b196-a80c10447813}" orientation="s"/>
+        <terminal type="Generic" x="130" y="52" name="" uuid="{f66ccd9b-8fe8-487e-bf81-5f0717422af6}" orientation="s"/>
+        <terminal type="Generic" x="150" y="52" name="" uuid="{96164250-01f0-4289-b5a5-f0d78860d2a3}" orientation="s"/>
+    </description>
+</definition>

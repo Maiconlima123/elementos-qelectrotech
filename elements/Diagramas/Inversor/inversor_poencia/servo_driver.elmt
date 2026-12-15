@@ -1,0 +1,52 @@
+<definition width="90" version="0.90" hotspot_y="64" type="element" height="140" hotspot_x="46" link_type="slave">
+    <uuid uuid="{0abfa3d3-c216-439d-b10e-fd5cdee08f55}"/>
+    <names>
+        <name lang="pt">Servo Driver</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">simple</kindInformation>
+        <kindInformation name="state">NO</kindInformation>
+        <kindInformation name="number">1</kindInformation>
+    </kindInformations>
+    <informations></informations>
+    <description>
+        <rect y="40" width="60" antialias="false" rx="0" ry="0" x="-30" height="20" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <text rotation="0" y="13" font="Sans Serif,25,-1,5,50,0,0,0,0,0" x="-12" color="#000000" text="="/>
+        <text rotation="0" y="50" font="Sans Serif,5,-1,5,50,0,0,0,0,0" x="-22" color="#000000" text="U"/>
+        <text rotation="0" y="60" font="Sans Serif,5,-1,5,50,0,0,0,0,0" x="-40" color="#000000" text="PE"/>
+        <rect y="-56" width="80" antialias="false" rx="0" ry="0" x="-40" height="121" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <text rotation="0" y="50" font="Sans Serif,5,-1,5,50,0,0,0,0,0" x="-2" color="#000000" text="V"/>
+        <text rotation="0" y="50" font="Sans Serif,5,-1,5,50,0,0,0,0,0" x="17" color="#000000" text="W"/>
+        <text rotation="0" y="-39" font="Sans Serif,5,-1,5,50,0,0,0,0,0" x="-23" color="#000000" text="L1"/>
+        <text rotation="0" y="-39" font="Sans Serif,5,-1,5,50,0,0,0,0,0" x="-3" color="#000000" text="L2"/>
+        <text rotation="0" y="-39" font="Sans Serif,5,-1,5,50,0,0,0,0,0" x="18" color="#000000" text="L3"/>
+        <text rotation="0" y="-41" font="Sans Serif,5,-1,5,50,0,0,0,0,0" x="-39" color="#000000" text="PE"/>
+        <rect y="-50" width="60" antialias="false" rx="0" ry="0" x="-30" height="20" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <circle diameter="20" y="10" antialias="false" x="-10" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <line y1="30" y2="40" length2="1.5" antialias="false" x1="-10" end2="none" length1="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="-20"/>
+        <line y1="30" y2="40" length2="1.5" antialias="false" x1="10" end2="none" length1="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="20"/>
+        <line y1="30" y2="40" length2="1.5" antialias="false" x1="0" end2="none" length1="1.5" end1="none" style="line-style:normal;line-weight:normal;filling:none;color:black" x2="0"/>
+        <dynamic_text rotation="270" Valignment="AlignTop" y="60" Halignment="AlignLeft" uuid="{bf61a7bc-1784-423f-9f72-3f9bc9718492}" frame="false" text_width="-1" font="Sans Serif,5,-1,5,0,0,0,0,0,0,normal" keep_visual_rotation="false" x="40" text_from="ElementInfo" z="18">
+            <text></text>
+            <info_name>description</info_name>
+        </dynamic_text>
+        <dynamic_text rotation="90" Valignment="AlignTop" y="-43" Halignment="AlignLeft" uuid="{c6266663-b485-4031-9e92-723a2d6bfd47}" frame="false" text_width="-1" font="Sans Serif,5,-1,5,0,0,0,0,0,0,normal" keep_visual_rotation="false" x="-24" text_from="ElementInfo" z="19">
+            <text></text>
+            <info_name>manufacturer</info_name>
+        </dynamic_text>
+        <dynamic_text rotation="0" Valignment="AlignTop" y="-60" Halignment="AlignLeft" uuid="{c42cae03-43d6-443c-bd74-62634ec21d1d}" frame="false" text_width="-1" font="Sans Serif,6,-1,5,0,0,0,0,0,0,normal" keep_visual_rotation="false" x="40" text_from="ElementInfo" z="20">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <text rotation="0" y="25" font="Sans Serif,9,-1,5,50,0,0,0,0,0" x="-3" color="#000000" text="3"/>
+        <text rotation="0" y="-5" font="Sans Serif,30,-1,5,50,0,0,0,0,0" x="-15" color="#000000" text="~"/>
+        <terminal y="-60" uuid="{caa4123b-7767-4b14-ad71-9cd60cd4811c}" orientation="n" type="Generic" x="20" name=""/>
+        <terminal y="-60" uuid="{d8983ffd-267b-4736-b326-c1841e833e8f}" orientation="n" type="Generic" x="0" name=""/>
+        <terminal y="70" uuid="{2a5ae1ed-773e-40b5-9d55-ce6c0cc889fc}" orientation="s" type="Generic" x="0" name=""/>
+        <terminal y="70" uuid="{1966e344-d998-4448-89cd-59f1e659b698}" orientation="s" type="Generic" x="20" name=""/>
+        <terminal y="-60" uuid="{36a04268-d934-4ebc-abfe-53f3cea749ad}" orientation="n" type="Generic" x="-20" name=""/>
+        <terminal y="-60" uuid="{fb1262c9-7af9-4e6f-a296-90ebe1a25b5f}" orientation="n" type="Generic" x="-40" name=""/>
+        <terminal y="70" uuid="{2f66f8fa-a359-4e03-930c-b3cb59b31a39}" orientation="s" type="Generic" x="-40" name=""/>
+        <terminal y="70" uuid="{0d476e21-c301-4c47-a88b-ab7bc2ac1b9e}" orientation="s" type="Generic" x="-20" name=""/>
+    </description>
+</definition>

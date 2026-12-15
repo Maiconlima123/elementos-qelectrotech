@@ -1,0 +1,216 @@
+<definition hotspot_y="114" link_type="thumbnail" version="0.100.0" type="element" width="80" height="270" hotspot_x="45">
+    <uuid uuid="{520df2af-620d-4f95-a4b9-1d4c1e25cf27}"/>
+    <names>
+        <name lang="pt">Fonte chaveada carcaça media</name>
+    </names>
+    <kindInformations/>
+    <elementInformations>
+        <elementInformation show="1" name="comment"></elementInformation>
+        <elementInformation show="1" name="label"></elementInformation>
+        <elementInformation show="1" name="manufacturer_reference"></elementInformation>
+        <elementInformation show="1" name="unity"></elementInformation>
+        <elementInformation show="1" name="description"></elementInformation>
+        <elementInformation show="1" name="supplier"></elementInformation>
+        <elementInformation show="1" name="manufacturer"></elementInformation>
+        <elementInformation show="1" name="designation"></elementInformation>
+        <elementInformation show="1" name="quantity"></elementInformation>
+        <elementInformation show="1" name="machine_manufacturer_reference"></elementInformation>
+        <elementInformation show="1" name="plant"></elementInformation>
+    </elementInformations>
+    <informations/>
+    <description>
+        <rect y="-109" ry="0" rx="0" width="70" x="-40" height="259" style="line-style:normal;line-weight:normal;filling:gray;color:black" antialias="false"/>
+        <ellipse y="107.763" width="6.26985" height="6.63919" x="22.62" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="107.634" width="6.26985" height="6.63919" x="13.313" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-73.2874" width="6.26985" height="6.63919" x="-36.809" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="107.634" width="6.26985" height="6.63919" x="3.866" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="107.634" width="6.26985" height="6.63919" x="-5.581" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="17.7126" width="6.26985" height="6.63919" x="-35.809" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="107.634" width="6.26985" height="6.63919" x="-15.028" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="107.634" width="6.26985" height="6.63919" x="-24.475" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-88.3658" width="6.26985" height="6.63919" x="-36.922" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="2.6342" width="6.26985" height="6.63919" x="-35.922" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="107.634" width="6.26985" height="6.63919" x="-33.922" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="100.398" width="6.26985" height="6.63919" x="18.119" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-103.434" width="6.26985" height="6.63919" x="-37.149" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="100.398" width="6.26985" height="6.63919" x="8.672" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-12.4337" width="6.26985" height="6.63919" x="-36.149" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="100.398" width="6.26985" height="6.63919" x="-0.775" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="100.398" width="6.26985" height="6.63919" x="-10.222" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-27.7395" width="6.26985" height="6.63919" x="-36.262" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="100.398" width="6.26985" height="6.63919" x="-19.669" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="100.398" width="6.26985" height="6.63919" x="-29.116" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-43.0171" width="6.26985" height="6.63919" x="-36.485" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-58.2043" width="6.26985" height="6.63919" x="-36.713" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="92.763" width="6.26985" height="6.63919" x="22.62" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="92.6342" width="6.26985" height="6.63919" x="13.313" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="92.6342" width="6.26985" height="6.63919" x="3.866" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="92.6342" width="6.26985" height="6.63919" x="-5.581" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="92.6342" width="6.26985" height="6.63919" x="-15.028" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="92.6342" width="6.26985" height="6.63919" x="-24.475" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="92.6342" width="6.26985" height="6.63919" x="-33.922" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="85.3985" width="6.26985" height="6.63919" x="18.119" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="85.3985" width="6.26985" height="6.63919" x="8.672" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="85.3985" width="6.26985" height="6.63919" x="-0.775" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="85.3985" width="6.26985" height="6.63919" x="-10.222" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="85.3985" width="6.26985" height="6.63919" x="-19.669" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="85.3985" width="6.26985" height="6.63919" x="-29.116" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="77.6951" width="6.26985" height="6.63919" x="22.394" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="77.5663" width="6.26985" height="6.63919" x="13.086" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="77.5663" width="6.26985" height="6.63919" x="3.639" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="77.5663" width="6.26985" height="6.63919" x="-5.808" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="77.5663" width="6.26985" height="6.63919" x="-15.255" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="77.5663" width="6.26985" height="6.63919" x="-24.702" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="77.5663" width="6.26985" height="6.63919" x="-34.149" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="70.3305" width="6.26985" height="6.63919" x="17.892" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="70.3305" width="6.26985" height="6.63919" x="8.445" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="70.3305" width="6.26985" height="6.63919" x="-1.001" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="70.3305" width="6.26985" height="6.63919" x="-10.448" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="70.3305" width="6.26985" height="6.63919" x="-19.895" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="70.3305" width="6.26985" height="6.63919" x="-29.343" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="62.3893" width="6.26985" height="6.63919" x="22.281" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="62.2605" width="6.26985" height="6.63919" x="12.974" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="62.2605" width="6.26985" height="6.63919" x="3.526" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="62.2605" width="6.26985" height="6.63919" x="-5.921" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="62.2605" width="6.26985" height="6.63919" x="-15.368" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="62.2605" width="6.26985" height="6.63919" x="-24.815" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="62.2605" width="6.26985" height="6.63919" x="-34.261" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="55.0248" width="6.26985" height="6.63919" x="17.78" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="55.0248" width="6.26985" height="6.63919" x="8.333" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="55.0248" width="6.26985" height="6.63919" x="-1.114" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="55.0248" width="6.26985" height="6.63919" x="-10.561" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="55.0248" width="6.26985" height="6.63919" x="-20.008" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="55.0248" width="6.26985" height="6.63919" x="-29.455" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="47.1117" width="6.26985" height="6.63919" x="22.057" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="46.9829" width="6.26985" height="6.63919" x="12.75" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="46.9829" width="6.26985" height="6.63919" x="3.303" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="46.9829" width="6.26985" height="6.63919" x="-6.144" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="46.9829" width="6.26985" height="6.63919" x="-15.591" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="46.9829" width="6.26985" height="6.63919" x="-25.038" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="46.9829" width="6.26985" height="6.63919" x="-34.485" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="39.7471" width="6.26985" height="6.63919" x="17.556" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="39.7471" width="6.26985" height="6.63919" x="8.109" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="39.7471" width="6.26985" height="6.63919" x="-1.338" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="39.7471" width="6.26985" height="6.63919" x="-10.785" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="39.7471" width="6.26985" height="6.63919" x="-20.232" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="39.7471" width="6.26985" height="6.63919" x="-29.679" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="31.9244" width="6.26985" height="6.63919" x="21.829" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="31.7957" width="6.26985" height="6.63919" x="12.522" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="31.7957" width="6.26985" height="6.63919" x="3.075" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="31.7957" width="6.26985" height="6.63919" x="-6.372" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="31.7957" width="6.26985" height="6.63919" x="-15.819" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="31.7957" width="6.26985" height="6.63919" x="-25.266" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="31.7957" width="6.26985" height="6.63919" x="-34.713" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="24.5599" width="6.26985" height="6.63919" x="17.328" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="24.5599" width="6.26985" height="6.63919" x="7.881" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="24.5599" width="6.26985" height="6.63919" x="-1.566" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="24.5599" width="6.26985" height="6.63919" x="-11.013" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="24.5599" width="6.26985" height="6.63919" x="-20.46" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="24.5599" width="6.26985" height="6.63919" x="-29.907" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="16.1375" width="6.26985" height="6.63919" x="21.605" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="16.0088" width="6.26985" height="6.63919" x="12.297" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="16.0088" width="6.26985" height="6.63919" x="2.85" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="16.0088" width="6.26985" height="6.63919" x="-6.597" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="16.0088" width="6.26985" height="6.63919" x="-16.044" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="16.0088" width="6.26985" height="6.63919" x="-25.491" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="8.773" width="6.26985" height="6.63919" x="17.103" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="8.773" width="6.26985" height="6.63919" x="7.656" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="8.773" width="6.26985" height="6.63919" x="-1.791" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="8.773" width="6.26985" height="6.63919" x="-11.238" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="8.773" width="6.26985" height="6.63919" x="-20.685" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="8.773" width="6.26985" height="6.63919" x="-30.132" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="1.1548" width="6.26985" height="6.63919" x="21.614" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="1.026" width="6.26985" height="6.63919" x="12.307" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="1.026" width="6.26985" height="6.63919" x="2.86" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="1.026" width="6.26985" height="6.63919" x="-6.587" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="1.026" width="6.26985" height="6.63919" x="-16.034" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="1.026" width="6.26985" height="6.63919" x="-25.481" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-6.2098" width="6.26985" height="6.63919" x="17.113" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-6.2098" width="6.26985" height="6.63919" x="7.666" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-6.2098" width="6.26985" height="6.63919" x="-1.781" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-6.2098" width="6.26985" height="6.63919" x="-11.228" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-6.2098" width="6.26985" height="6.63919" x="-20.675" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-6.2098" width="6.26985" height="6.63919" x="-30.122" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-13.9974" width="6.26985" height="6.63919" x="21.322" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-14.1262" width="6.26985" height="6.63919" x="12.015" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-14.1262" width="6.26985" height="6.63919" x="2.568" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-14.1262" width="6.26985" height="6.63919" x="-6.879" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-14.1262" width="6.26985" height="6.63919" x="-16.326" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-14.1262" width="6.26985" height="6.63919" x="-25.773" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-21.3619" width="6.26985" height="6.63919" x="16.821" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-21.3619" width="6.26985" height="6.63919" x="7.374" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-21.3619" width="6.26985" height="6.63919" x="-2.073" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-21.3619" width="6.26985" height="6.63919" x="-11.52" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-21.3619" width="6.26985" height="6.63919" x="-20.967" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-21.3619" width="6.26985" height="6.63919" x="-30.414" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-29.1899" width="6.26985" height="6.63919" x="21.211" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-29.3186" width="6.26985" height="6.63919" x="11.904" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-29.3186" width="6.26985" height="6.63919" x="2.457" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-29.3186" width="6.26985" height="6.63919" x="-6.99" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-29.3186" width="6.26985" height="6.63919" x="-16.437" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-29.3186" width="6.26985" height="6.63919" x="-25.884" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-36.5544" width="6.26985" height="6.63919" x="16.71" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-36.5544" width="6.26985" height="6.63919" x="7.263" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-36.5544" width="6.26985" height="6.63919" x="-2.184" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-36.5544" width="6.26985" height="6.63919" x="-11.631" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-36.5544" width="6.26985" height="6.63919" x="-21.078" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-36.5544" width="6.26985" height="6.63919" x="-30.525" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-44.2682" width="6.26985" height="6.63919" x="21.098" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-44.3969" width="6.26985" height="6.63919" x="11.791" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-44.3969" width="6.26985" height="6.63919" x="2.344" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-44.3969" width="6.26985" height="6.63919" x="-7.103" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-44.3969" width="6.26985" height="6.63919" x="-16.55" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-44.3969" width="6.26985" height="6.63919" x="-25.997" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-51.6327" width="6.26985" height="6.63919" x="16.597" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-51.6327" width="6.26985" height="6.63919" x="7.15" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-51.6327" width="6.26985" height="6.63919" x="-2.297" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-51.6327" width="6.26985" height="6.63919" x="-11.744" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-51.6327" width="6.26985" height="6.63919" x="-21.191" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-51.6327" width="6.26985" height="6.63919" x="-30.638" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-59.3361" width="6.26985" height="6.63919" x="20.871" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-59.4649" width="6.26985" height="6.63919" x="11.564" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-59.4649" width="6.26985" height="6.63919" x="2.117" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-59.4649" width="6.26985" height="6.63919" x="-7.33" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-59.4649" width="6.26985" height="6.63919" x="-16.777" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-59.4649" width="6.26985" height="6.63919" x="-26.224" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-66.7007" width="6.26985" height="6.63919" x="16.37" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-66.7007" width="6.26985" height="6.63919" x="6.923" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-66.7007" width="6.26985" height="6.63919" x="-2.524" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-66.7007" width="6.26985" height="6.63919" x="-11.971" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-66.7007" width="6.26985" height="6.63919" x="-21.418" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-66.7007" width="6.26985" height="6.63919" x="-30.865" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-74.6419" width="6.26985" height="6.63919" x="20.758" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-74.7707" width="6.26985" height="6.63919" x="11.451" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-74.7707" width="6.26985" height="6.63919" x="2.004" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-74.7707" width="6.26985" height="6.63919" x="-7.443" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-74.7707" width="6.26985" height="6.63919" x="-16.89" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-74.7707" width="6.26985" height="6.63919" x="-26.337" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-82.0064" width="6.26985" height="6.63919" x="16.257" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-82.0064" width="6.26985" height="6.63919" x="6.81" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-82.0064" width="6.26985" height="6.63919" x="-2.637" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-82.0064" width="6.26985" height="6.63919" x="-12.084" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-82.0064" width="6.26985" height="6.63919" x="-21.531" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-82.0064" width="6.26985" height="6.63919" x="-30.978" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-89.92" width="6.26985" height="6.63919" x="20.535" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-90.048" width="6.26985" height="6.63919" x="11.227" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-90.048" width="6.26985" height="6.63919" x="1.78" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-90.048" width="6.26985" height="6.63919" x="-7.667" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-90.048" width="6.26985" height="6.63919" x="-17.114" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-90.048" width="6.26985" height="6.63919" x="-26.561" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-97.284" width="6.26985" height="6.63919" x="16.033" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-97.284" width="6.26985" height="6.63919" x="6.586" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-97.284" width="6.26985" height="6.63919" x="-2.861" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-97.284" width="6.26985" height="6.63919" x="-12.308" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-97.284" width="6.26985" height="6.63919" x="-21.755" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-97.284" width="6.26985" height="6.63919" x="-31.202" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-105.107" width="6.26985" height="6.63919" x="20.306" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-105.236" width="6.26985" height="6.63919" x="10.999" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-105.236" width="6.26985" height="6.63919" x="1.552" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-105.236" width="6.26985" height="6.63919" x="-7.895" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-105.236" width="6.26985" height="6.63919" x="-17.342" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <ellipse y="-105.236" width="6.26985" height="6.63919" x="-26.789" style="line-style:normal;line-weight:thin;filling:white;color:black" antialias="false"/>
+        <rect y="125" ry="0" rx="0" width="60" x="-30" height="25" style="line-style:normal;line-weight:normal;filling:white;color:black" antialias="false"/>
+        <rect y="126" ry="0" rx="0" width="30" x="-30" height="20" style="line-style:normal;line-weight:normal;filling:black;color:black" antialias="false"/>
+        <circle y="138" diameter="6" x="15" style="line-style:normal;line-weight:hight;filling:none;color:black" antialias="false"/>
+    </description>
+</definition>

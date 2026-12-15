@@ -1,0 +1,28 @@
+<definition type="element" hotspot_x="605" link_type="thumbnail" width="1210" height="2010" hotspot_y="955" version="0.100.0">
+    <uuid uuid="{1e87ac01-a56e-4562-aa77-0d68143941ac}"/>
+    <names>
+        <name lang="pt">Quadro 1900x1200</name>
+    </names>
+    <elementInformations>
+        <elementInformation show="1" name="description">Plaque pleine pour coffret Atlantic , Atlantic Inox et Marina hauteur 500 x largeur 400</elementInformation>
+        <elementInformation show="1" name="designation">036055</elementInformation>
+        <elementInformation show="1" name="manufacturer">Legrand</elementInformation>
+    </elementInformations>
+    <informations/>
+    <description>
+        <rect y="-950" ry="5" style="line-style:normal;line-weight:normal;filling:HTMLGraySilver;color:black" x="-600" antialias="false" width="1200" height="1900" rx="5"/>
+        <rect y="-940" ry="5" style="line-style:normal;line-weight:normal;filling:HTMLGraySilver;color:black" x="-587" antialias="false" width="582" height="1880" rx="5"/>
+        <rect y="-940" ry="5" style="line-style:normal;line-weight:normal;filling:HTMLGraySilver;color:black" x="5" antialias="false" width="585" height="1880" rx="5"/>
+        <rect y="-100" ry="7" style="line-style:normal;line-weight:normal;filling:black;color:black" x="20" antialias="false" width="40" height="190" rx="7"/>
+        <rect y="-100" ry="7" style="line-style:normal;line-weight:normal;filling:black;color:black" x="-60" antialias="false" width="40" height="190" rx="7"/>
+        <circle diameter="20" y="-80" style="line-style:normal;line-weight:normal;filling:none;color:white" x="30" antialias="false"/>
+        <rect y="950" ry="5" style="line-style:normal;line-weight:normal;filling:HTMLGrayBlack;color:black" x="-575" antialias="false" width="1150" height="100" rx="5"/>
+        <rect y="-80" ry="10" style="line-style:normal;line-weight:normal;filling:none;color:white" x="30" antialias="false" width="20" height="150" rx="10"/>
+        <circle diameter="15" y="45" style="line-style:normal;line-weight:normal;filling:none;color:white" x="32.5" antialias="false"/>
+        <rect y="45" ry="0" style="line-style:normal;line-weight:normal;filling:white;color:white" x="39" antialias="false" width="2" height="15" rx="0"/>
+        <circle diameter="20" y="-80" style="line-style:normal;line-weight:normal;filling:none;color:white" x="-50" antialias="false"/>
+        <rect y="-80" ry="10" style="line-style:normal;line-weight:normal;filling:none;color:white" x="-50" antialias="false" width="20" height="150" rx="10"/>
+        <circle diameter="15" y="45" style="line-style:normal;line-weight:normal;filling:none;color:white" x="-47.5" antialias="false"/>
+        <rect y="45" ry="0" style="line-style:normal;line-weight:normal;filling:white;color:white" x="-41" antialias="false" width="2" height="15" rx="0"/>
+    </description>
+</definition>
